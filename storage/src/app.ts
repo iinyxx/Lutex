@@ -7,8 +7,6 @@ import cors from 'cors';
 import mime from 'mime-types';
 import fs from "fs"
 import config from '@config';
-// import compression from 'compression';
-// import helmet from 'helmet';
 
 const __dirname = path.resolve();
 
@@ -33,11 +31,7 @@ app.use(cors({
 }));
 
 app.set('trust proxy', 'loopback, linklocal, uniquelocal');
-// app.use(express.json({ limit: "5mb" }));
 app.use(express.urlencoded({ limit: "10kb", extended: true }));
-
-// app.use(compression());
-// app.use(helmet());
 
 const serveImageWithoutExtension = (folderPath: string) => {
     return (req: Request, res: Response, _next: NextFunction): void => {
@@ -71,18 +65,10 @@ const serveImageWithoutExtension = (folderPath: string) => {
 
 const defaultDir = config.mode === "production" ? "/app/data" : "public"
 
-app.use('/ba/:imageName', serveImageWithoutExtension(path.join(defaultDir, `users/banks/avatars`)));
-app.use('/bb/:imageName', serveImageWithoutExtension(path.join(defaultDir, `users/banks/banners`)));
-app.use('/cba/:imageName', serveImageWithoutExtension(path.join(defaultDir, `bots/avatars`)));
-app.use('/cbb/:imageName', serveImageWithoutExtension(path.join(defaultDir, `bots/banners`)));
 app.use('/r/:imageName', serveImageWithoutExtension(path.join(__dirname, 'public/bot/ranks')));
 
 app.use('/e', express.static(path.join(defaultDir, `server/embeds`)));
 app.use('/w', express.static(path.join(defaultDir, `server/welcomer`)));
-app.use('/ba', express.static(path.join(defaultDir, `users/banks/avatars`)));
-app.use('/bb', express.static(path.join(defaultDir, `users/banks/banners`)));
-app.use('/cba', express.static(path.join(defaultDir, `bots/avatars`)));
-app.use('/cbb', express.static(path.join(defaultDir, `bots/banners`)));
 app.use('/r', express.static(path.join(__dirname, 'public/bot/ranks')));
 
 app.get('/health/live', (_req, res) => {

@@ -42,18 +42,10 @@ const storage = multer.diskStorage({
 });
 
 
-declare global {
-    namespace Express {
-        interface Request {
-            fileCounter?: number;
-            fileValidationError?: string;
-        }
-    }
-}
 const WelcomerUpload = multer({
     storage,
     limits: { fileSize: 1 * 1024 * 1024 },
-    fileFilter: (req, file, cb) => {
+    fileFilter: (_req, file, cb) => {
         const allowedTypes = /jpeg|jpg|png|webp/;
         const extname = allowedTypes.test(path.extname(file.originalname).toLowerCase());
         const mimetype = allowedTypes.test(file.mimetype);
@@ -62,7 +54,6 @@ const WelcomerUpload = multer({
             cb(null, true);
         } else {
             cb(null, false);
-            req.fileValidationError = "Only image files (JPEG, PNG, JPG) are allowed!";
         }
     },
 });

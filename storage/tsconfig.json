@@ -14,32 +14,14 @@
       "controllers/*": [
         "./src/controllers/*"
       ],
-      "@interfaces/*": [
-        "./src/interfaces/*"
-      ],
-      "@functions/*": [
-        "./src/functions/*"
-      ],
       "@config": [
         "./src/config.ts"
-      ],
-      "@app": [
-        "./src/app.ts"
-      ],
-      "@server": [
-        "./src/server.ts"
       ],
       "@router/*": [
         "./src/router/*"
       ],
-      "@controller/*": [
-        "./src/controller/*"
-      ],
       "@storages/*": [
         "./src/storages/*"
-      ],
-      "@uploads/*": [
-        "./src/../uploads/*"
       ]
     }
   },
