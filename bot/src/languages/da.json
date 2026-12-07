@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Link",
+    "timeoutMessages": [
+      "Whoa, tag det roligt! Prøv den kommando igen",
+      "Vent lidt! Du kan prøve igen",
+      "Hold fast! Du kan bruge kommandoen snart igen"
+    ],
+    "warning": {
+      "content": "Hej [user], du er blevet advaret!",
+      "issuer": "Udgiver",
+      "date": "Dato",
+      "reason": "Årsag"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Jeg blev nævnt?",
+        "description": "Hejsa! Mit præfiks på denne server er [prefix]\n:pushpin: Hvis du har brug for hjælp, kan du joine vores supportserver via knappen nedenunder"
+      },
+      "button": {
+        "invite": "Tilføj mig",
+        "support": "Supportserver",
+        "dashboard": "Dashboard"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Denne kommando er kun tilgængelig på servere. Prøv igen i en server.",
+        "Beklager! Denne kommando kan kun bruges på servere, ikke i privatbeskeder.",
+        "Af sikkerhedsmæssige årsager kan denne kommando kun bruges på servere."
+      ],
+      "command_not_found": [
+        "Denne kommando findes ikke. Tjek for tastefejl eller se hjælpemenuen.",
+        "Ups! Vi kunne ikke finde kommandoen. Kontakt supporten, hvis dette er en fejl.",
+        "Ukendt kommando. Brug den korrekte syntaks eller tjek listen over kommandoer.",
+        "Denne kommando er ikke tilgængelig. Se listen over gyldige muligheder.",
+        "Kommandoen kunne ikke findes. Udviklerne arbejder muligvis på den."
+      ],
+      "plugin_not_enabled": [
+        "Denne plugin er deaktiveret. Du kan aktivere den via {link}.",
+        "Funktionen er ikke tilgængelig! Aktivér pluginet via {link} for at bruge kommandoen.",
+        "Denne funktion kræver en aktiv plugin. Aktivér den på {link}."
+      ],
+      "command_disabled": [
+        "Denne kommando er deaktiveret af serverejeren.",
+        "Serveradministratoren har slået denne kommando fra.",
+        "Denne funktion er deaktiveret. Kontakt en administrator, hvis dette er en fejl.",
+        "Adgang nægtet! Serverejeren har deaktiveret denne kommando."
+      ],
+      "has_no_enabled_role": [
+        "Du har ikke den nødvendige rolle til denne kommando.",
+        "Adgang nægtet! Kun specifikke roller kan bruge denne kommando.",
+        "Dine roller giver ikke adgang til denne kommando.",
+        "Kun roller med specielle tilladelser kan bruge denne kommando."
+      ],
+      "has_disabled_role": [
+        "Adgang begrænset! Din rolle har ikke tilladelse til denne kommando.",
+        "Du har ikke autorisation til at bruge denne kommando.",
+        "Din rolle har ikke de nødvendige tilladelser.",
+        "Din rolle er blokeret fra at bruge denne kommando."
+      ],
+      "no_permission": [
+        "Du har ikke de nødvendige tilladelser.",
+        "Adgang nægtet! Manglende privilegier til at udføre kommandoen."
+      ],
+      "not_enabled_channel": [
+        "Denne kommando er ikke aktiveret i denne kanal.",
+        "Denne kanal understøtter ikke kommandoen.",
+        "Kommandoen kan ikke bruges i denne kanal."
+      ],
+      "disabled_channel": [
+        "Denne kommando er blokeret i denne kanal.",
+        "Kanalindstillingerne forhindrer brugen af denne kommando.",
+        "Kommandoen er deaktiveret i denne kanal."
+      ],
+      "button_not_found": "Denne knap findes ikke længere. Den kan være opdateret eller fjernet."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Ser frisk ud!",
+          "Titel opdateret!",
+          "Nyt look!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Brug for hjælp? Vi er her!",
+          "Vi er klar til at hjælpe!",
+          "Lad os hjælpe dig på vej!"
+        ],
+        "helpDescription": "Her er nogle nyttige ressourcer:",
+        "helpLinksDash": "Gå til dashboardet for at styre indstillinger",
+        "helpLinksCommands": "Se alle kommandoer her",
+        "helpLinksSupport": "Få hjælp fra vores supportteam"
+      },
+      "banner": {
+        "no_banner": "Ingen banner tilgængelig"
+      },
+      "user": {
+        "username": "Brugernavn",
+        "globalname": "Visningsnavn",
+        "id": "ID",
+        "nickname": "Kaldenavn",
+        "roles": "Antal roller",
+        "joined_discord": "Tiltrådt Discord",
+        "joined_server": "Tiltrådt server",
+        "acknowledgements": {
+          "title": "Anerkendelser",
+          "member": "Medlem",
+          "moderator": "Moderator",
+          "manager": "Manager",
+          "admin": "Admin",
+          "owner": "Ejer"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Bot-forsinkelse",
+        "api": "API-forsinkelse",
+        "database": "Databaseforsinkelse",
+        "socket": "Socketforsinkelse",
+        "offline": "Offline",
+        "error": "Fejl"
+      },
+      "server": {
+        "full_name": "Servernavn",
+        "identification": "ID",
+        "roles": "Roller",
+        "created": "Oprettet",
+        "member_count": "Medlemmer",
+        "bots_count": "Bots",
+        "verification_level": "Verifikationsniveau",
+        "boosts_count": "Boosts",
+        "emoji_count": "Emojis",
+        "sticker_count": "Stickers",
+        "owner": "Serverens ejer",
+        "channels": "Kanaler",
+        "text_channels": "Tekstkanaler",
+        "voice_channels": "Stemmekanaler",
+        "locale": "Sprog",
+        "invites_created": "Oprettede invitationer",
+        "description": "Serverbeskrivelse",
+        "no_description": "Ingen beskrivelse"
+      },
+      "invite": {
+        "description": "Klar til at forbedre din server med Lutex? Klik nedenfor for en unik botoplevelse!",
+        "add": "Tilføj nu!"
+      },
+      "invites": {
+        "title": "Sporet af Lutex",
+        "fake": "Falske invitationer",
+        "left": "Forladte invitationer",
+        "joined": "Samlede joins",
+        "total": "[user]s totale invitationer på [guild]:",
+        "total1": "Samlede invitationer på [guild]:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "Nævn en bruger at smide ud",
+        "invalid_permissions": "Du har ikke tilladelse til at smide denne bruger ud",
+        "self_invalid_permissions": "Jeg har ikke tilladelse til at smide denne bruger ud",
+        "kicked": "[user] er smidt ud | **Årsag**: [reason]",
+        "no_reason": "Ingen årsag angivet"
+      },
+      "ban": {
+        "no_target": "Nævn en bruger at banlyse",
+        "invalid_permissions": "Du har ikke tilladelse til at banlyse denne bruger",
+        "self_invalid_permissions": "Jeg har ikke tilladelse til at banlyse denne bruger",
+        "banned": "[user] er banlyst | **Årsag**: [reason]",
+        "no_reason": "Ingen årsag angivet"
+      },
+      "unban": {
+        "no_target": "Nævn en bruger at fjerne banlysning fra",
+        "invalid_permissions": "Du har ikke tilladelse til at fjerne banlysningen",
+        "self_invalid_permissions": "Jeg har ikke tilladelse til at fjerne banlysningen",
+        "unbanned": "[user] er ikke længere banlyst",
+        "no_reason": "Ingen årsag angivet",
+        "failed": "Kunne ikke fjerne banlysning for [user]",
+        "invalid_user": "Ugyldigt bruger-ID"
+      },
+      "mute": {
+        "no_target": "Nævn en bruger at mute",
+        "invalid_permissions": "Du har ikke tilladelse til at mute denne bruger",
+        "self_invalid_permissions": "Jeg har ikke tilladelse til at mute denne bruger",
+        "muted": "[user] er muted | **Årsag**: [reason]",
+        "no_reason": "Ingen årsag angivet",
+        "failed": "Kunne ikke mute brugeren",
+        "self_mute": "Du kan ikke mute dig selv!"
+      },
+      "mute-check": {
+        "not_muted": "[user] er ikke muted",
+        "title": "Mute-check",
+        "user": "Muted af",
+        "time": "Resterende tid",
+        "reason": "Årsag",
+        "unlimited": "Ubegrænset",
+        "unknown": "Ukendt",
+        "type": "Type"
+      },
+      "timeout": {
+        "no_target": "Nævn en bruger at timeout",
+        "invalid_permissions": "Du har ikke tilladelse til at timeout denne bruger",
+        "self_invalid_permissions": "Jeg har ikke tilladelse til at timeout denne bruger",
+        "timed_out": "[user] er i timeout | **Årsag**: [reason]",
+        "no_reason": "Ingen årsag angivet",
+        "failed": "Kunne ikke sætte timeout",
+        "invalid_time": "Ugyldigt tidsformat",
+        "long_time": "Timeout må maks være 28 dage"
+      },
+      "nickname": {
+        "no_target": "Nævn en bruger at omdøbe",
+        "error": "Fejl under behandling",
+        "changed": [
+          "[user] hedder nu [new]!",
+          "[user] skal nu kaldes [new]!",
+          "[user]s nye kaldenavn: [new]",
+          "[user] har skiftet navn til [new]",
+          "[user] er nu [new]"
+        ],
+        "reset": "[user]s kaldenavn er nulstillet",
+        "failed": "Kunne ikke ændre kaldenavn. Tjek mine tilladelser.",
+        "invalid_permissions": "Du kan ikke ændre [user]s kaldenavn"
+      },
+      "vkick": {
+        "no_target": "Nævn en bruger at smide ud af stemme",
+        "no_vc": "[user] er ikke i en stemmekanal",
+        "failed": "Kunne ikke smide ud. Tjek tilladelser.",
+        "kicked": "[user] smidt ud af [channel]",
+        "invalid_permissions": "Du kan ikke smide [user] ud",
+        "self_kick": "Du kan ikke smide dig selv ud! Forlad kanalen."
+      },
+      "voice-mute": {
+        "no_target": "Nævn en bruger at mute i stemme",
+        "no_vc": "[user] er ikke i en stemmekanal",
+        "failed": "Kunne ikke mute i stemme. Tjek tilladelser.",
+        "muted": "[user] muted i [channel]",
+        "invalid_permissions": "Du kan ikke mute [user] i stemme",
+        "no_reason": "Ingen årsag angivet",
+        "self_mute": "Du kan ikke mute dig selv!"
+      },
+      "voice-unmute": {
+        "no_target": "Nævn en bruger at unmute i stemme",
+        "no_vc": "[user] er ikke i en stemmekanal",
+        "failed": "Kunne ikke unmute. Tjek tilladelser.",
+        "unmuted": "[user] unmuted i [channel]",
+        "invalid_permissions": "Du kan ikke unmute [user] i stemme",
+        "no_reason": "Ingen årsag angivet",
+        "self_unmute": "Du kan ikke unmute dig selv!"
+      },
+      "unmute": {
+        "no_target": "Nævn en bruger at unmute",
+        "failed": "Kunne ikke unmute. Tjek tilladelser.",
+        "unmuted": "[user] er unmuted",
+        "invalid_permissions": "Du kan ikke unmute [user]",
+        "no_reason": "Ingen årsag angivet",
+        "self_unmute": "Du kan ikke unmute dig selv!"
+      },
+      "untimeout": {
+        "no_target": "Nævn en bruger at fjerne timeout fra",
+        "invalid_permissions": "Du har ikke tilladelse til at fjerne timeout",
+        "self_invalid_permissions": "Jeg har ikke tilladelse til at fjerne timeout",
+        "timed_out": "[user]s timeout fjernet",
+        "no_reason": "Ingen årsag angivet",
+        "failed": "Kunne ikke fjerne timeout"
+      },
+      "clear": {
+        "nan": "Indtast et gyldigt tal",
+        "clearing": "Sletter beskeder...",
+        "cleared": "[number] beskeder slettet"
+      },
+      "move": {
+        "no_target": "Vælg en bruger at flytte",
+        "wrong_type": "Vælg en gyldig stemmekanal",
+        "no_channel": "Ingen destinationskanal fundet",
+        "no_vc": "[user] er ikke i stemme",
+        "failed": "Kunne ikke flytte [user] til [channel]. Tjek tilladelser.",
+        "sameChannel": "[user] er allerede i [channel]",
+        "moved": "[user] flyttet til [channel]"
+      },
+      "move_all": {
+        "wrong_type": "Ugyldig stemmekanal valgt",
+        "no_from": "Ingen kildekanal fundet",
+        "no_to": "Ingen destinationskanal fundet",
+        "sameChannel": "Kan ikke flytte til samme kanal",
+        "moved": "Medlemmer flyttet til [channel]\n> Succes: [success]\n> Fejl: [fails]"
+      },
+      "role": {
+        "no_target": "Nævn en bruger",
+        "highest": "Kan ikke tildele roller højere end dine egne",
+        "failed": "Kunne ikke ændre roller. Tjek tilladelser.",
+        "added": "[role] tilføjet til [user]",
+        "removed": "[role] fjernet fra [user]",
+        "no_role": "Vælg roller at tildele"
+      },
+      "points_set": {
+        "no_target": "Vælg et medlem",
+        "invalid_points": "Ugyldigt pointtal",
+        "set": "[user]s point sat til [points]"
+      },
+      "points": {
+        "info": "[user] har [points] point!",
+        "title": "Side",
+        "member": "Medlem",
+        "no_points": "Ingen point registreret på [guild]",
+        "points": "Point",
+        "failed": "Kunne ikke hente pointdata",
+        "nan": "Ugyldigt sidetal"
+      },
+      "points_inc": {
+        "no_target": "Vælg et medlem",
+        "invalid_points": "Ugyldigt pointtal",
+        "set": "[user]s point øget med [points]"
+      },
+      "points_dec": {
+        "no_target": "Vælg et medlem",
+        "invalid_points": "Ugyldigt pointtal",
+        "set": "[user]s point reduceret med [points]"
+      },
+      "points_reset": {
+        "reset": "[user]s point nulstillet",
+        "title": "Nulstil Point",
+        "cancel": "Annuller",
+        "confirm": "Bekræft",
+        "description": "Er du sikker? Dette kan ikke fortrydes!",
+        "not_same": "Du startede ikke denne kommando",
+        "global_reset": "[count] medlemmer nulstillet"
+      },
+      "lock": {
+        "failed": "Kunne ikke låse [role] i [channel]. Tjek tilladelser.",
+        "success": "[role] låst i [channel]"
+      },
+      "unlock": {
+        "failed": "Kunne ikke låse [role] op i [channel]. Tjek tilladelser.",
+        "success": "[role] låst op i [channel]"
+      },
+      "hide": {
+        "failed": "Kunne ikke skjule [channel] for [role]. Tjek tilladelser.",
+        "success": "[channel] skjult for [role]"
+      },
+      "show": {
+        "failed": "Kunne ikke vise [channel] til [role]. Tjek tilladelser.",
+        "success": "[channel] synlig for [role]"
+      },
+      "slowmode": {
+        "reset": "Slowmode deaktiveret",
+        "failed": "Kunne ikke sætte slowmode. Tjek tilladelser.",
+        "set": "Slowmode sat til [time]"
+      },
+      "warn": {
+        "no_target": "Nævn en bruger",
+        "no_reason": "Angiv en årsag",
+        "title": "Du er blevet advaret!",
+        "by": "Af",
+        "date": "Dato",
+        "reason": "Årsag",
+        "content": "Hej [user], du har modtaget en advarsel!",
+        "warned": "[user] advaret!",
+        "invalid_permissions": "Du kan ikke advare [user]",
+        "reason_too_long": "Årsagen er for lang",
+        "self_warn": "Du kan ikke advare dig selv",
+        "bots": "Kan ikke advare bots"
+      },
+      "warn-remove": {
+        "removed": "[number] advarsler fjernet"
+      },
+      "warnings": {
+        "nan": "Ugyldigt sidetal",
+        "no_warnings": "Ingen advarsler på [guild]",
+        "no_warnings_user": "[user] har ingen advarsler",
+        "title": "Advarsler",
+        "by": "Af",
+        "to": "Bruger",
+        "no_target": "Ugyldig bruger nævnt",
+        "not_same_user": "Du startede ikke denne kommando"
+      },
+      "roles": {
+        "title": "Side",
+        "members": "Medlemmer"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "Samlet XP",
+        "rank": "Rang",
+        "error": "Fejl ved hentning af rang",
+        "nobots": "Bots har ikke offentlige profiler"
+      },
+      "top": {
+        "title": "Rangliste",
+        "text": "Tekst-XP",
+        "voice": "Stemme-XP",
+        "xp": "XP",
+        "no_record": "Ingen XP-data tilgængelig"
+      },
+      "xp_add": {
+        "no_target": "Nævn et medlem",
+        "invalid_type": "Vælg type: [types]",
+        "invalid_xp": "Ugyldigt XP-beløb",
+        "added": "+[xp] XP til [member]"
+      },
+      "xp_remove": {
+        "no_target": "Nævn et medlem",
+        "invalid_type": "Vælg type: [types]",
+        "invalid_xp": "Ugyldigt XP-beløb",
+        "added": "-[xp] XP fra [member]"
+      },
+      "xp_set": {
+        "no_target": "Nævn et medlem",
+        "invalid_type": "Vælg type: [types]",
+        "invalid_xp": "Ugyldigt XP-beløb",
+        "added": "[member]s XP sat til [xp]"
+      },
+      "xp_reset": {
+        "reseted": "[member]s XP nulstillet",
+        "title": "Advarsel!",
+        "description": "Dette nulstiller ALLE XP permanent. Bekræft nedenfor:",
+        "reset": "Nulstil",
+        "invalid_type": "Vælg type: [types]",
+        "reset_server": "[count] medlemmer nulstillet",
+        "not_allowed": "Handling ikke tilladt"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Revisionslog",
+    "global": {
+      "changes": "Ændringer",
+      "old": "Gammel værdi",
+      "new": "Ny værdi",
+      "channel": {
+        "name": "Kanalnavn",
+        "id": "Kanal-ID",
+        "parent": "Kategori",
+        "parentId": "Kategori-ID",
+        "unknown": "Ukendt",
+        "perms": {
+          "title": "Tilladelser",
+          "desc": "Samlede tilladelser",
+          "allow": "Tilladt",
+          "deny": "Nægtet"
+        },
+        "type": "Kanaltype",
+        "types": {
+          "0": "Tekst",
+          "1": "Privat",
+          "2": "Stemme",
+          "3": "Gruppechat",
+          "4": "Kategori",
+          "5": "Annonce",
+          "10": "Annoncetråd",
+          "11": "Offentlig tråd",
+          "12": "Privat tråd",
+          "13": "Stage",
+          "14": "Bibliotek",
+          "15": "Forum",
+          "16": "Medie"
+        }
+      },
+      "perms": {
+        "no-data": "Ingen data",
+        "changed-for": "Mål",
+        "tg-channel": "Kanal",
+        "allowed": "Tilladt",
+        "old-perms": "Tidligere tilladelser",
+        "new-perms": "Nye tilladelser",
+        "deny": "Nægtet",
+        "allow": "Tilladt"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Server opdateret",
+        "description": "Serverindstillinger ændret"
+      },
+      "channel_create": {
+        "title": "Kanal oprettet",
+        "description": "Ny kanal oprettet"
+      },
+      "channel_update": {
+        "title": "Kanal opdateret",
+        "description": "Kanalindstillinger ændret"
+      },
+      "channel_delete": {
+        "title": "Kanal slettet",
+        "description": "Kanal fjernet"
+      },
+      "channel_overwrite_create": {
+        "title": "Tilladelse tilføjet",
+        "description": "Kanaltilladelse oprettet"
+      },
+      "channel_overwrite_update": {
+        "title": "Tilladelse opdateret",
+        "description": "Kanaltilladelse ændret"
+      },
+      "channel_overwrite_delete": {
+        "title": "Tilladelse fjernet",
+        "description": "Kanaltilladelse slettet"
+      },
+      "member_kick": {
+        "title": "Medlem smidt ud",
+        "description": "Medlem fjernet fra server"
+      },
+      "member_join": {
+        "title": "Medlem tilmeldt",
+        "description": "Nyt medlem tilmeldt"
+      },
+      "member_leave": {
+        "title": "Medlem forlod",
+        "description": "Medlem forlod serveren"
+      },
+      "member_prune": {
+        "title": "Medlemmer fjernet",
+        "description": "Inaktive medlemmer fjernet"
+      },
+      "member_ban_add": {
+        "title": "Medlem banlyst",
+        "description": "Medlem banlyst"
+      },
+      "member_ban_remove": {
+        "title": "Banlysning fjernet",
+        "description": "Banlysning ophævet"
+      },
+      "member_update": {
+        "title": "Medlem opdateret",
+        "description": "Medlemsdetaljer ændret"
+      },
+      "member_role_update": {
+        "title": "Roller opdateret",
+        "description": "Medlemsroller ændret"
+      },
+      "member_move": {
+        "title": "Medlem flyttet",
+        "description": "Flyttet mellem stemmekanaler"
+      },
+      "member_vc_join": {
+        "title": "Stemmetilknytning",
+        "description": "Tilsluttet stemmekanal"
+      },
+      "member_vc_leave": {
+        "title": "Stemmefraflytning",
+        "description": "Forlod stemmekanal"
+      },
+      "bot_add": {
+        "title": "Bot tilføjet",
+        "description": "Ny bot tilføjet til serveren"
+      },
+      "role_create": {
+        "title": "Rolle oprettet",
+        "description": "Ny rolle oprettet"
+      },
+      "role_update": {
+        "title": "Rolle opdateret",
+        "description": "Rolleindstillinger ændret"
+      },
+      "role_delete": {
+        "title": "Rolle slettet",
+        "description": "Rolle fjernet"
+      },
+      "invite_create": {
+        "title": "Invitation oprettet",
+        "description": "Ny invitation genereret"
+      },
+      "invite_update": {
+        "title": "Invitation opdateret",
+        "description": "Invitationsindstillinger ændret"
+      },
+      "invite_delete": {
+        "title": "Invitation slettet",
+        "description": "Invitation fjernet"
+      },
+      "webhook_create": {
+        "title": "Webhook oprettet",
+        "description": "Ny webhook tilføjet"
+      },
+      "webhook_update": {
+        "title": "Webhook opdateret",
+        "description": "Webhook-indstillinger ændret"
+      },
+      "webhook_delete": {
+        "title": "Webhook slettet",
+        "description": "Webhook fjernet"
+      },
+      "emoji_create": {
+        "title": "Emoji tilføjet",
+        "description": "Ny emoji oprettet"
+      },
+      "emoji_update": {
+        "title": "Emoji opdateret",
+        "description": "Emoji ændret"
+      },
+      "emoji_delete": {
+        "title": "Emoji fjernet",
+        "description": "Emoji slettet"
+      },
+      "message_delete": {
+        "title": "Besked slettet",
+        "description": "Besked fjernet"
+      },
+      "message_bulk_delete": {
+        "title": "Massesletning",
+        "description": "Flere beskeder slettet"
+      },
+      "message_pin": {
+        "title": "Besked fastgjort",
+        "description": "Besked fastgjort"
+      },
+      "message_unpin": {
+        "title": "Besked løsnet",
+        "description": "Fastgjort besked fjernet"
+      },
+      "sticker_create": {
+        "title": "Sticker tilføjet",
+        "description": "Ny sticker oprettet"
+      },
+      "sticker_update": {
+        "title": "Sticker opdateret",
+        "description": "Sticker ændret"
+      },
+      "sticker_delete": {
+        "title": "Sticker fjernet",
+        "description": "Sticker slettet"
+      },
+      "thread_create": {
+        "title": "Tråd oprettet",
+        "description": "Ny tråd startet"
+      },
+      "thread_update": {
+        "title": "Tråd opdateret",
+        "description": "Trådindstillinger ændret"
+      },
+      "thread_delete": {
+        "title": "Tråd slettet",
+        "description": "Tråd fjernet"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Bruger",
+        "globalName": "Globalt navn",
+        "id": "Bruger-ID",
+        "creationDate": "Konto oprettet",
+        "reason": "Årsag",
+        "joinedDate": "Tilmeldt server"
+      },
+      "member_join": {
+        "member": "Medlem",
+        "created_date": "Discord-tilmeldingsdato",
+        "display": "Visningsnavn",
+        "count": "Medlem #"
+      },
+      "member_leave": {
+        "member": "Medlem",
+        "created_date": "Discord-tilmeldingsdato",
+        "joined_date": "Server-tilmeldingsdato",
+        "display": "Visningsnavn",
+        "count": "Samlede medlemmer"
+      },
+      "member_prune": {
+        "removed": "Brugere fjernet",
+        "days": "Dagegrænse"
+      },
+      "member_update": {
+        "target": "Opdateret medlem"
+      },
+      "member_roles_update": {
+        "user_updated": "Medlem",
+        "added_roles": "Roller tilføjet",
+        "removed_roles": "Roller fjernet"
+      },
+      "member_vc_join": {
+        "joined_channel": "Kanal",
+        "user": "Bruger"
+      },
+      "member_vc_leave": {
+        "left_channel": "Kanal",
+        "user": "Bruger"
+      },
+      "member_vc_move": {
+        "oldChannel": "Fra",
+        "newChannel": "Til",
+        "user": "Bruger"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Tilføjet af"
+      },
+      "role_create": {
+        "role": "Rolle",
+        "name": "Navn",
+        "id": "ID",
+        "color": "Farve",
+        "permissions": "Tilladelser"
+      },
+      "invite_create": {
+        "code": "Kode",
+        "channel": "Kanal",
+        "maxAge": "Udløb",
+        "maxUses": "Maks brug",
+        "temporary": "Midlertidig",
+        "inviter": "Oprettet af"
+      },
+      "webhook_create": {
+        "id": "ID",
+        "channel": "Kanal",
+        "name": "Navn"
+      },
+      "emoji_create": {
+        "emoji": "Emoji",
+        "id": "ID",
+        "name": "Navn"
+      },
+      "message_delete": {
+        "content": "Indhold",
+        "noembeds": "Indlejringer",
+        "noattach": "Vedhæftninger",
+        "channel": "Kanal"
+      },
+      "message_bulk_delete": {
+        "channel": "Kanal",
+        "number": "Beskeder slettet"
+      },
+      "message_pin": {
+        "message": "Besked",
+        "channel": "Kanal",
+        "by": "Forfatter",
+        "link": "Link"
+      },
+      "sticker_create": {
+        "name": "Navn",
+        "id": "ID",
+        "description": "Beskrivelse"
+      },
+      "thread_create": {
+        "name": "Navn",
+        "parent": "Overordnet kanal",
+        "id": "ID"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Kanal låst pga. raid-aktivitet",
+      "channel-locked-duration": "Låses op om [duration]",
+      "channel-unlocked": "Kanal låst op"
+    }
+  },
+  "leveling": {
+    "minutes": "minutter",
+    "from": "Fra"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Forbudt sprogbrug",
+      "warn": "Uacceptable ord"
+    },
+    "spam": {
+      "new_cooldown": "Kanal-cooldown sat til: ",
+      "seconds": "sekunder"
+    },
+    "dupli_text": {
+      "warn": "Duplikeret tekst"
+    },
+    "dupli_message": {
+      "warn": "Duplikeret besked"
+    },
+    "spammed_caps": {
+      "warn": "For mange store bogstaver"
+    },
+    "spammed_emoji": {
+      "warn": "For mange emojis"
+    },
+    "mass_mention": {
+      "warn": "Masse-nævnelser"
+    },
+    "long_messages": {
+      "warn": "Lang besked"
+    },
+    "links": {
+      "warn": "Links delt"
+    },
+    "invites": {
+      "warn": "Invitationer delt"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] har brugt [limit] af [type]-grænsen ([usage] tilbage)",
+        "exceeded": "[user] overskred [type]-grænsen",
+        "recovered": "Handling annulleret",
+        "punished": "[user] straffet"
+      },
+      "noTime": "Ingen tidsgrænse sat"
+    },
+    "ban": {
+      "reason": "Banlysningsgrænse overskredet"
+    },
+    "kick": {
+      "reason": "Udsmåningsgrænse overskredet"
+    },
+    "role_create": {
+      "reason": "Rolleoprettelsesgrænse"
+    },
+    "role_update": {
+      "reason": "Rolleopdateringsgrænse"
+    },
+    "role_delete": {
+      "reason": "Rollesletningsgrænse"
+    },
+    "dangerous_role": {
+      "reason": "Farlig rolle grænse"
+    },
+    "channel_delete": {
+      "reason": "Kanalsletningsgrænse"
+    },
+    "channel_create": {
+      "reason": "Kanaloprettelsesgrænse"
+    },
+    "channel_update": {
+      "reason": "Kanalopdateringsgrænse"
+    },
+    "guild_name": {
+      "reason": "Servernavnsændringsgrænse"
+    },
+    "guild_icon": {
+      "reason": "Serverikonændringsgrænse"
+    },
+    "member_prune": {
+      "reason": "Fjernelsesgrænse overskredet"
+    },
+    "vanity": {
+      "reason": "Vanitets-URL-grænse"
+    },
+    "emoji_delete": {
+      "reason": "Emojisletningsgrænse"
+    },
+    "emoji_create": {
+      "reason": "Emojioprettelsesgrænse"
+    },
+    "emoji_update": {
+      "reason": "Emojiopdateringsgrænse"
+    },
+    "invite_delete": {
+      "reason": "Invitationsgrænse"
+    },
+    "bot_add": {
+      "reason": "Bot-tilføjelsesgrænse"
+    },
+    "member_dangerous": {
+      "reason": "Farlig rolle-tildeling"
+    },
+    "message_pin": {
+      "reason": "Fastgørelsesgrænse overskredet"
+    },
+    "message_unpin": {
+      "reason": "Løsningsgrænse overskredet"
+    }
+  }
+}

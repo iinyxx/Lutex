@@ -1,0 +1,170 @@
+[
+    {
+        "type": "guild_update",
+        "category": "server"
+    },
+    {
+        "type": "channel_create",
+        "category": "channels"
+    },
+    {
+        "type": "channel_update",
+        "category": "channels"
+    },
+    {
+        "type": "channel_delete",
+        "category": "channels"
+    },
+    {
+        "type": "channel_overwrite_create",
+        "category": "channels"
+    },
+    {
+        "type": "channel_overwrite_update",
+        "category": "channels"
+    },
+    {
+        "type": "channel_overwrite_delete",
+        "category": "channels"
+    },
+    {
+        "type": "member_kick",
+        "category": "members"
+    },
+    {
+        "type": "member_leave",
+        "category": "members"
+    },
+    {
+        "type": "member_join",
+        "category": "members"
+    },
+    {
+        "type": "member_nickname",
+        "category": "members"
+    },
+    {
+        "type": "member_prune",
+        "category": "members"
+    },
+    {
+        "type": "member_ban_add",
+        "category": "members"
+    },
+    {
+        "type": "member_ban_remove",
+        "category": "members"
+    },
+    {
+        "type": "member_update",
+        "category": "members"
+    },
+    {
+        "type": "member_role_update",
+        "category": "members"
+    },
+    {
+        "type": "member_move",
+        "category": "voice"
+    },
+    {
+        "type": "member_vc_join",
+        "category": "voice"
+    },
+    {
+        "type": "member_vc_leave",
+        "category": "voice"
+    },
+    {
+        "type": "bot_add",
+        "category": "moderation"
+    },
+    {
+        "type": "role_create",
+        "category": "roles"
+    },
+    {
+        "type": "role_update",
+        "category": "roles"
+    },
+    {
+        "type": "role_delete",
+        "category": "roles"
+    },
+    {
+        "type": "invite_create",
+        "category": "server"
+    },
+    {
+        "type": "invite_update",
+        "category": "server"
+    },
+    {
+        "type": "invite_delete",
+        "category": "server"
+    },
+    {
+        "type": "webhook_create",
+        "category": "server"
+    },
+    {
+        "type": "webhook_update",
+        "category": "server"
+    },
+    {
+        "type": "webhook_delete",
+        "category": "server"
+    },
+    {
+        "type": "emoji_create",
+        "category": "emotes"
+    },
+    {
+        "type": "emoji_update",
+        "category": "emotes"
+    },
+    {
+        "type": "emoji_delete",
+        "category": "emotes"
+    },
+    {
+        "type": "message_delete",
+        "category": "messages"
+    },
+    {
+        "type": "message_bulk_delete",
+        "category": "messages"
+    },
+    {
+        "type": "message_pin",
+        "category": "messages"
+    },
+    {
+        "type": "message_unpin",
+        "category": "messages"
+    },
+    {
+        "type": "sticker_create",
+        "category": "emotes"
+    },
+    {
+        "type": "sticker_update",
+        "category": "emotes"
+    },
+    {
+        "type": "sticker_delete",
+        "category": "emotes"
+    },
+    {
+        "type": "thread_create",
+        "category": "channels"
+    },
+    {
+        "type": "thread_update",
+        "category": "channels"
+    },
+    {
+        "type": "thread_delete",
+        "category": "channels"
+    }
+]

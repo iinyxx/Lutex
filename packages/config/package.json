@@ -1,0 +1,22 @@
+{
+  "name": "@lutex/config",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    "./api": "./src/api.ts",
+    "./bot": "./src/bot.ts",
+    "./dashboard": "./src/dashboard.ts",
+    "./storage": "./src/storage.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Tautan",
+    "timeoutMessages": [
+      "Wah, pelan-pelan! Coba ulangi perintah itu",
+      "Tunggu dulu! Kamu bisa mencoba lagi",
+      "Sebentar! Kamu akan bisa melanjutkan"
+    ],
+    "warning": {
+      "content": "Halo [user], Kamu telah mendapat peringatan!",
+      "issuer": "Pemberi",
+      "date": "Tanggal",
+      "reason": "Alasan"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Saya disebut?",
+        "description": "Hai! Prefix saya di server ini adalah [prefix]\n:pushpin: Jika butuh bantuan, kamu bisa join server support dengan tombol di bawah"
+      },
+      "button": {
+        "invite": "Tambahkan Saya",
+        "support": "Server Support",
+        "dashboard": "Dashboard"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Perintah ini hanya tersedia di dalam server. Silakan coba lagi di server.",
+        "Maaf! Perintah ini khusus server dan tidak bisa digunakan di DM.",
+        "Demi keamanan dan fungsionalitas, perintah ini hanya bisa dijalankan di server."
+      ],
+      "command_not_found": [
+        "Perintah ini sepertinya tidak ada. Cek penulisan atau lihat menu bantuan.",
+        "Ups! Kami tidak menemukan perintah itu. Jika ini kesalahan, hubungi support.",
+        "Perintah tidak dikenali. Pastikan sintaks benar atau cek daftar perintah.",
+        "Perintah ini tidak tersedia. Coba lihat daftar perintah yang valid.",
+        "Perintah tidak ditemukan. Jika hilang, mungkin sedang dalam pengembangan."
+      ],
+      "plugin_not_enabled": [
+        "Plugin ini dinonaktifkan. Aktifkan dari {link}.",
+        "Fitur tidak tersedia! Untuk menggunakan perintah ini, aktifkan plugin via {link}.",
+        "Fitur ini memerlukan plugin aktif. Aktifkan di {link}."
+      ],
+      "command_disabled": [
+        "Perintah ini dinonaktifkan oleh pemilik server.",
+        "Admin server telah mematikan perintah ini.",
+        "Fitur ini dinonaktifkan. Jika ini kesalahan, hubungi admin.",
+        "Akses ditolak! Perintah ini dinonaktifkan oleh pemilik server."
+      ],
+      "has_no_enabled_role": [
+        "Kamu tidak memiliki role yang diperlukan untuk perintah ini.",
+        "Akses ditolak! Perintah ini terbatas untuk role tertentu.",
+        "Role kamu tidak memberi akses ke perintah ini.",
+        "Perintah ini hanya untuk pengguna dengan izin role yang sesuai."
+      ],
+      "has_disabled_role": [
+        "Akses dibatasi! Role kamu dilarang menggunakan perintah ini.",
+        "Kamu tidak diizinkan menjalankan perintah ini karena pembatasan role.",
+        "Akses perintah ditolak. Role kamu tidak memiliki izin yang diperlukan.",
+        "Role kamu diblokir untuk menggunakan perintah ini."
+      ],
+      "no_permission": [
+        "Kamu tidak memiliki izin untuk menggunakan perintah ini.",
+        "Akses ditolak! Kamu tidak punya hak akses untuk perintah ini."
+      ],
+      "not_enabled_channel": [
+        "Perintah ini tidak diaktifkan di channel ini.",
+        "Channel saat ini tidak mendukung perintah ini.",
+        "Eksekusi dibatasi! Channel ini tidak mengizinkan perintah ini."
+      ],
+      "disabled_channel": [
+        "Perintah ini dilarang di channel ini.",
+        "Pengaturan channel mencegah penggunaan perintah ini di sini.",
+        "Perintah ini dinonaktifkan untuk channel ini."
+      ],
+      "button_not_found": "Tombol yang diklik tidak tersedia. Mungkin sudah diupdate atau dihapus."
+    }
+  },
+  "commands": {
+    "moderation": {
+      "points_reset": {
+        "cancel": "Batal",
+        "confirm": "Konfirmasi",
+        "not_same": "Kamu bukan yang memulai perintah ini",
+        "global_reset": "[count] anggota berhasil di-reset",
+        "reset": "Poin [user] telah diatur ulang",
+        "title": "Atur Ulang Poin",
+        "description": "Apakah Anda yakin ingin mengatur ulang SEMUA poin? Tindakan ini tidak dapat dibatalkan!"
+      },
+      "kick": {
+        "no_target": "Harap sebutkan pengguna yang ingin dikick",
+        "invalid_permissions": "Anda tidak memiliki izin untuk mengkick pengguna ini",
+        "self_invalid_permissions": "Saya tidak memiliki izin untuk mengkick pengguna ini",
+        "kicked": "[user] telah dikick | **Alasan**: [reason]",
+        "no_reason": "Tidak ada alasan yang diberikan"
+      },
+      "ban": {
+        "no_target": "Harap sebutkan pengguna yang ingin diban",
+        "invalid_permissions": "Anda tidak memiliki izin untuk membanned pengguna ini",
+        "self_invalid_permissions": "Saya tidak memiliki izin untuk membanned pengguna ini",
+        "banned": "[user] telah dibanned | **Alasan**: [reason]",
+        "no_reason": "Tidak ada alasan yang diberikan"
+      },
+      "unban": {
+        "no_target": "Harap sebutkan pengguna yang ingin diunban",
+        "invalid_permissions": "Anda tidak memiliki izin untuk mengunban pengguna ini",
+        "self_invalid_permissions": "Saya tidak memiliki izin untuk mengunban pengguna ini",
+        "unbanned": "[user] telah diunban",
+        "no_reason": "Tidak ada alasan yang diberikan",
+        "failed": "Gagal mengunban [user]",
+        "invalid_user": "ID pengguna tidak valid"
+      },
+      "mute": {
+        "no_target": "Harap sebutkan pengguna yang ingin dimute",
+        "invalid_permissions": "Anda tidak memiliki izin untuk memute pengguna ini",
+        "self_invalid_permissions": "Saya tidak memiliki izin untuk memute pengguna ini",
+        "muted": "[user] telah dimute | **Alasan**: [reason]",
+        "no_reason": "Tidak ada alasan yang diberikan",
+        "failed": "Gagal memute pengguna",
+        "self_mute": "Anda tidak bisa memute diri sendiri!"
+      },
+      "mute-check": {
+        "not_muted": "[user] tidak sedang dimute",
+        "title": "Cek Status Mute",
+        "user": "Dimute Oleh",
+        "time": "Sisa Waktu",
+        "reason": "Alasan",
+        "unlimited": "Tak Terbatas",
+        "unknown": "Tidak Diketahui",
+        "type": "Tipe"
+      },
+      "timeout": {
+        "no_target": "Harap sebutkan pengguna yang ingin diberi timeout",
+        "invalid_permissions": "Anda tidak memiliki izin untuk memberi timeout pengguna ini",
+        "self_invalid_permissions": "Saya tidak memiliki izin untuk memberi timeout pengguna ini",
+        "timed_out": "[user] telah diberi timeout | **Alasan**: [reason]",
+        "no_reason": "Tidak ada alasan yang diberikan",
+        "failed": "Gagal memberi timeout pengguna",
+        "invalid_time": "Format waktu tidak valid",
+        "long_time": "Durasi timeout tidak boleh lebih dari 28 hari"
+      },
+      "nickname": {
+        "no_target": "Harap sebutkan pengguna yang ingin diubah namanya",
+        "error": "Terjadi kesalahan saat memproses permintaan",
+        "changed": [
+          "[user] sekarang memiliki nama baru: [new]!",
+          "[user] sekarang dipanggil [new]!",
+          "Nama baru [user]: [new]",
+          "[user] telah berganti nama menjadi [new]",
+          "[user] sekarang menjadi [new]"
+        ],
+        "reset": "Nama panggilan [user] telah direset",
+        "failed": "Gagal mengubah nama panggilan. Periksa izin dan posisi role saya",
+        "invalid_permissions": "Anda tidak bisa mengubah nama panggilan [user]"
+      },
+      "vkick": {
+        "no_target": "Harap sebutkan pengguna yang ingin dikick dari voice channel",
+        "no_vc": "[user] tidak berada di voice channel",
+        "failed": "Gagal mengkick dari voice channel. Periksa izin dan posisi role",
+        "kicked": "[user] dikick dari [channel]",
+        "invalid_permissions": "Anda tidak bisa mengkick [user] dari voice channel",
+        "self_kick": "Anda tidak bisa mengkick diri sendiri! Keluar saja dari channel."
+      },
+      "voice-mute": {
+        "no_target": "Harap sebutkan pengguna yang ingin dimute di voice",
+        "no_vc": "[user] tidak berada di voice channel",
+        "failed": "Gagal memute di voice channel. Periksa izin dan posisi role",
+        "muted": "[user] dimute di [channel]",
+        "invalid_permissions": "Anda tidak bisa memute [user] di voice",
+        "no_reason": "Tidak ada alasan yang diberikan",
+        "self_mute": "Anda tidak bisa memute diri sendiri!"
+      },
+      "voice-unmute": {
+        "no_target": "Harap sebutkan pengguna yang ingin diunmute di voice",
+        "no_vc": "[user] tidak berada di voice channel",
+        "failed": "Gagal mengunmute. Periksa izin dan posisi role",
+        "unmuted": "[user] diunmute di [channel]",
+        "invalid_permissions": "Anda tidak bisa mengunmute [user] di voice",
+        "no_reason": "Tidak ada alasan yang diberikan",
+        "self_unmute": "Anda tidak bisa mengunmute diri sendiri!"
+      },
+      "unmute": {
+        "no_target": "Harap sebutkan pengguna yang ingin diunmute",
+        "failed": "Gagal mengunmute. Periksa izin dan posisi role",
+        "unmuted": "[user] telah diunmute",
+        "invalid_permissions": "Anda tidak bisa mengunmute [user]",
+        "no_reason": "Tidak ada alasan yang diberikan",
+        "self_unmute": "Anda tidak bisa mengunmute diri sendiri!"
+      },
+      "untimeout": {
+        "no_target": "Harap sebutkan pengguna yang ingin diuntimeout",
+        "invalid_permissions": "Anda tidak memiliki izin untuk menghapus timeout",
+        "self_invalid_permissions": "Saya tidak memiliki izin untuk menghapus timeout",
+        "timed_out": "Timeout [user] telah dihapus",
+        "no_reason": "Tidak ada alasan yang diberikan",
+        "failed": "Gagal menghapus timeout pengguna"
+      },
+      "clear": {
+        "nan": "Harap masukkan angka yang valid",
+        "clearing": "Menghapus pesan...",
+        "cleared": "[number] pesan telah dihapus"
+      },
+      "move": {
+        "no_target": "Harap pilih pengguna yang ingin dipindahkan",
+        "wrong_type": "Harap pilih voice channel yang valid",
+        "no_channel": "Channel tujuan tidak ditemukan",
+        "no_vc": "[user] tidak berada di voice channel",
+        "failed": "Gagal memindahkan [user] ke [channel]. Periksa izin",
+        "sameChannel": "[user] sudah berada di [channel]",
+        "moved": "[user] dipindahkan ke [channel]"
+      },
+      "move_all": {
+        "wrong_type": "Voice channel yang dipilih tidak valid",
+        "no_from": "Channel sumber tidak ditemukan",
+        "no_to": "Channel tujuan tidak ditemukan",
+        "sameChannel": "Tidak bisa pindah ke channel yang sama",
+        "moved": "Anggota dipindahkan ke [channel]\n> Berhasil: [success]\n> Gagal: [fails]"
+      },
+      "role": {
+        "no_target": "Harap sebutkan pengguna",
+        "highest": "Tidak bisa menambahkan role yang lebih tinggi dari role Anda",
+        "failed": "Gagal memodifikasi role. Periksa izin",
+        "added": "[role] ditambahkan ke [user]",
+        "removed": "[role] dihapus dari [user]",
+        "no_role": "Harap pilih role yang ingin ditambahkan"
+      },
+      "points_set": {
+        "no_target": "Harap pilih anggota",
+        "invalid_points": "Nilai poin tidak valid",
+        "set": "Poin [user] diatur menjadi [points]"
+      },
+      "points": {
+        "info": "[user] memiliki [points] poin!",
+        "title": "Halaman",
+        "member": "Anggota",
+        "no_points": "Tidak ada poin yang tercatat di [guild]",
+        "points": "Poin",
+        "failed": "Gagal mengambil data poin",
+        "nan": "Nomor halaman tidak valid"
+      },
+      "points_inc": {
+        "no_target": "Harap pilih anggota",
+        "invalid_points": "Nilai poin tidak valid",
+        "set": "Poin [user] ditambah [points]"
+      },
+      "points_dec": {
+        "no_target": "Harap pilih anggota",
+        "invalid_points": "Nilai poin tidak valid",
+        "set": "Poin [user] dikurangi [points]"
+      },
+      "lock": {
+        "failed": "Gagal mengunci [role] di [channel]. Periksa izin",
+        "success": "[role] dikunci di [channel]"
+      },
+      "unlock": {
+        "failed": "Gagal membuka kunci [role] di [channel]. Periksa izin",
+        "success": "[role] dibuka kuncinya di [channel]"
+      },
+      "hide": {
+        "failed": "Gagal menyembunyikan [channel] dari [role]. Periksa izin",
+        "success": "[channel] disembunyikan dari [role]"
+      },
+      "show": {
+        "failed": "Gagal menampilkan [channel] ke [role]. Periksa izin",
+        "success": "[channel] ditampilkan ke [role]"
+      },
+      "slowmode": {
+        "reset": "Slowmode dinonaktifkan",
+        "failed": "Gagal mengatur slowmode. Periksa izin",
+        "set": "Slowmode diatur ke [time]"
+      },
+      "warn": {
+        "no_target": "Harap sebutkan pengguna",
+        "no_reason": "Harap berikan alasan",
+        "title": "Anda telah diperingatkan!",
+        "by": "Oleh",
+        "date": "Tanggal",
+        "reason": "Alasan",
+        "content": "Hai [user], Anda menerima peringatan!",
+        "warned": "[user] diperingatkan!",
+        "invalid_permissions": "Anda tidak bisa memperingatkan [user]",
+        "reason_too_long": "Alasan melebihi batas panjang",
+        "self_warn": "Anda tidak bisa memperingatkan diri sendiri",
+        "bots": "Tidak bisa memperingatkan bot"
+      },
+      "warn-remove": {
+        "removed": "[number] peringatan dihapus"
+      },
+      "warnings": {
+        "nan": "Nomor halaman tidak valid",
+        "no_warnings": "Tidak ada peringatan di [guild]",
+        "no_warnings_user": "[user] tidak memiliki peringatan",
+        "title": "Peringatan",
+        "by": "Oleh",
+        "to": "Pengguna",
+        "no_target": "Pengguna yang disebutkan tidak valid",
+        "not_same_user": "Anda tidak mengeluarkan perintah ini"
+      },
+      "roles": {
+        "title": "Halaman",
+        "members": "Anggota"
+      }
+    },
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Kelihatan fresh!",
+          "Judul diperbarui!",
+          "Penampilan baru!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Butuh bantuan? Kami siap membantu!",
+          "Jangan khawatir, kami di sini untukmu!",
+          "Kami senang membantu Anda!"
+        ],
+        "helpDescription": "Berikut beberapa sumber yang mungkin berguna!",
+        "helpLinksDash": "Masuk ke dashboard kami dan kendalikan semuanya",
+        "helpLinksCommands": "Penasaran apa yang bisa kami lakukan? Jelajahi daftar perintah di sini",
+        "helpLinksSupport": "Butuh jawaban? Tim support kami siap membantu"
+      },
+      "banner": {
+        "no_banner": "Tidak ada banner yang tersedia"
+      },
+      "user": {
+        "username": "Username",
+        "globalname": "Nama Tampilan",
+        "id": "ID",
+        "nickname": "Nama Panggilan",
+        "roles": "Jumlah Role",
+        "joined_discord": "Bergabung dengan Discord Pada",
+        "joined_server": "Bergabung dengan Server Pada",
+        "acknowledgements": {
+          "title": "Pengakuan",
+          "member": "Anggota",
+          "moderator": "Moderator",
+          "manager": "Manajer",
+          "admin": "Admin",
+          "owner": "Pemilik"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Latensi Bot",
+        "api": "Latensi API",
+        "database": "Latensi Database",
+        "socket": "Latensi Socket",
+        "offline": "Offline",
+        "error": "Error"
+      },
+      "server": {
+        "full_name": "Nama Server",
+        "identification": "ID",
+        "roles": "Role",
+        "created": "Dibuat Pada",
+        "member_count": "Jumlah Anggota",
+        "bots_count": "Jumlah Bot",
+        "verification_level": "Level Verifikasi",
+        "boosts_count": "Jumlah Boost",
+        "emoji_count": "Jumlah Emoji",
+        "sticker_count": "Jumlah Stiker",
+        "owner": "Pemilik Server",
+        "channels": "Channel",
+        "text_channels": "Channel Teks",
+        "voice_channels": "Channel Voice",
+        "locale": "Lokal",
+        "invites_created": "Undangan Dibuat",
+        "description": "Deskripsi Server",
+        "no_description": "Tidak Ada Deskripsi"
+      },
+      "invite": {
+        "description": "Siap meningkatkan server Anda dengan Lutex? Klik tombol di bawah untuk merasakan pengalaman bot Discord yang unik!",
+        "add": "Tambahkan Sekarang!"
+      },
+      "invites": {
+        "title": "Dilacak oleh Lutex",
+        "fake": "Undangan Palsu",
+        "left": "Undangan Keluar",
+        "joined": "Total Bergabung",
+        "total": "Total undangan [user] di [guild]:",
+        "total1": "Total undangan di [guild]:"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "Total XP",
+        "rank": "Peringkat",
+        "error": "Gagal mengambil peringkat",
+        "nobots": "Bot tidak memiliki profil publik"
+      },
+      "top": {
+        "title": "Papan Peringkat",
+        "text": "XP Teks",
+        "voice": "XP Voice",
+        "xp": "XP",
+        "no_record": "Tidak ada data XP"
+      },
+      "xp_add": {
+        "no_target": "Sebutkan anggota",
+        "invalid_type": "Pilih tipe: [types]",
+        "invalid_xp": "Jumlah XP tidak valid",
+        "added": "+[xp] XP ke [member]"
+      },
+      "xp_remove": {
+        "no_target": "Sebutkan anggota",
+        "invalid_type": "Pilih tipe: [types]",
+        "invalid_xp": "Jumlah XP tidak valid",
+        "added": "-[xp] XP dari [member]"
+      },
+      "xp_set": {
+        "no_target": "Sebutkan anggota",
+        "invalid_type": "Pilih tipe: [types]",
+        "invalid_xp": "Jumlah XP tidak valid",
+        "added": "XP [member] diatur ke [xp]"
+      },
+      "xp_reset": {
+        "reseted": "XP [member] diatur ulang",
+        "title": "Peringatan!",
+        "description": "Ini akan MENGHAPUS SEMUA XP SECARA PERMANEN. Konfirmasi di bawah:",
+        "reset": "Atur Ulang",
+        "invalid_type": "Pilih tipe: [types]",
+        "reset_server": "[count] anggota diatur ulang",
+        "not_allowed": "Tindakan tidak diizinkan"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Log Audit",
+    "global": {
+      "changes": "Perubahan",
+      "old": "Nilai Lama",
+      "new": "Nilai Baru",
+      "channel": {
+        "name": "Nama Channel",
+        "id": "ID Channel",
+        "parent": "Kategori",
+        "parentId": "ID Kategori",
+        "unknown": "Tidak Diketahui",
+        "perms": {
+          "title": "Izin",
+          "desc": "Total Izin",
+          "allow": "Diizinkan",
+          "deny": "Ditolak"
+        },
+        "type": "Tipe Channel",
+        "types": {
+          "0": "Teks",
+          "1": "DM",
+          "2": "Suara",
+          "3": "Grup DM",
+          "4": "Kategori",
+          "5": "Pengumuman",
+          "10": "Thread Pengumuman",
+          "11": "Thread Publik",
+          "12": "Thread Privat",
+          "13": "Stage",
+          "14": "Direktori",
+          "15": "Forum",
+          "16": "Media"
+        }
+      },
+      "perms": {
+        "no-data": "Tidak Ada Data",
+        "changed-for": "Target",
+        "tg-channel": "Channel",
+        "allowed": "Diizinkan",
+        "old-perms": "Izin Sebelumnya",
+        "new-perms": "Izin Baru",
+        "deny": "Ditolak",
+        "allow": "Diizinkan"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Server Diperbarui",
+        "description": "Pengaturan server diubah"
+      },
+      "channel_create": {
+        "title": "Channel Dibuat",
+        "description": "Channel baru dibuat"
+      },
+      "channel_update": {
+        "title": "Channel Diperbarui",
+        "description": "Pengaturan channel diubah"
+      },
+      "channel_delete": {
+        "title": "Channel Dihapus",
+        "description": "Channel dihapus"
+      },
+      "channel_overwrite_create": {
+        "title": "Izin Ditambahkan",
+        "description": "Izin channel dibuat"
+      },
+      "channel_overwrite_update": {
+        "title": "Izin Diperbarui",
+        "description": "Izin channel diubah"
+      },
+      "channel_overwrite_delete": {
+        "title": "Izin Dihapus",
+        "description": "Izin channel dihapus"
+      },
+      "member_kick": {
+        "title": "Anggota Di-kick",
+        "description": "Anggota dikeluarkan dari server"
+      },
+      "member_join": {
+        "title": "Anggota Bergabung",
+        "description": "Anggota baru bergabung"
+      },
+      "member_leave": {
+        "title": "Anggota Keluar",
+        "description": "Anggota meninggalkan server"
+      },
+      "member_prune": {
+        "title": "Anggota Dipangkas",
+        "description": "Anggota tidak aktif dihapus"
+      },
+      "member_ban_add": {
+        "title": "Anggota Di-ban",
+        "description": "Anggota di-ban"
+      },
+      "member_ban_remove": {
+        "title": "Anggota Di-unban",
+        "description": "Ban dihapus"
+      },
+      "member_update": {
+        "title": "Anggota Diperbarui",
+        "description": "Detail anggota diubah"
+      },
+      "member_role_update": {
+        "title": "Role Diperbarui",
+        "description": "Role anggota diubah"
+      },
+      "member_move": {
+        "title": "Anggota Dipindahkan",
+        "description": "Dipindahkan antar voice channel"
+      },
+      "member_vc_join": {
+        "title": "Bergabung Voice",
+        "description": "Bergabung ke voice channel"
+      },
+      "member_vc_leave": {
+        "title": "Keluar Voice",
+        "description": "Keluar dari voice channel"
+      },
+      "bot_add": {
+        "title": "Bot Ditambahkan",
+        "description": "Bot baru ditambahkan ke server"
+      },
+      "role_create": {
+        "title": "Role Dibuat",
+        "description": "Role baru dibuat"
+      },
+      "role_update": {
+        "title": "Role Diperbarui",
+        "description": "Pengaturan role diubah"
+      },
+      "role_delete": {
+        "title": "Role Dihapus",
+        "description": "Role dihapus"
+      },
+      "invite_create": {
+        "title": "Undangan Dibuat",
+        "description": "Undangan baru dibuat"
+      },
+      "invite_update": {
+        "title": "Undangan Diperbarui",
+        "description": "Pengaturan undangan diubah"
+      },
+      "invite_delete": {
+        "title": "Undangan Dihapus",
+        "description": "Undangan dihapus"
+      },
+      "webhook_create": {
+        "title": "Webhook Dibuat",
+        "description": "Webhook baru ditambahkan"
+      },
+      "webhook_update": {
+        "title": "Webhook Diperbarui",
+        "description": "Pengaturan webhook diubah"
+      },
+      "webhook_delete": {
+        "title": "Webhook Dihapus",
+        "description": "Webhook dihapus"
+      },
+      "emoji_create": {
+        "title": "Emoji Ditambahkan",
+        "description": "Emoji baru dibuat"
+      },
+      "emoji_update": {
+        "title": "Emoji Diperbarui",
+        "description": "Emoji diubah"
+      },
+      "emoji_delete": {
+        "title": "Emoji Dihapus",
+        "description": "Emoji dihapus"
+      },
+      "message_delete": {
+        "title": "Pesan Dihapus",
+        "description": "Pesan dihapus"
+      },
+      "message_bulk_delete": {
+        "title": "Hapus Massal",
+        "description": "Beberapa pesan dihapus"
+      },
+      "message_pin": {
+        "title": "Pesan Disematkan",
+        "description": "Pesan disematkan"
+      },
+      "message_unpin": {
+        "title": "Pesan Tidak Disematkan",
+        "description": "Penyematan pesan dihapus"
+      },
+      "sticker_create": {
+        "title": "Stiker Ditambahkan",
+        "description": "Stiker baru dibuat"
+      },
+      "sticker_update": {
+        "title": "Stiker Diperbarui",
+        "description": "Stiker diubah"
+      },
+      "sticker_delete": {
+        "title": "Stiker Dihapus",
+        "description": "Stiker dihapus"
+      },
+      "thread_create": {
+        "title": "Thread Dibuat",
+        "description": "Thread baru dimulai"
+      },
+      "thread_update": {
+        "title": "Thread Diperbarui",
+        "description": "Pengaturan thread diubah"
+      },
+      "thread_delete": {
+        "title": "Thread Dihapus",
+        "description": "Thread dihapus"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Pengguna",
+        "globalName": "Nama Global",
+        "id": "ID Pengguna",
+        "creationDate": "Akun Dibuat",
+        "reason": "Alasan",
+        "joinedDate": "Bergabung di Server"
+      },
+      "member_join": {
+        "member": "Anggota",
+        "created_date": "Tanggal Bergabung Discord",
+        "display": "Nama Tampilan",
+        "count": "Anggota #"
+      },
+      "member_leave": {
+        "member": "Anggota",
+        "created_date": "Tanggal Bergabung Discord",
+        "joined_date": "Tanggal Bergabung Server",
+        "display": "Nama Tampilan",
+        "count": "Total Anggota"
+      },
+      "member_prune": {
+        "removed": "Pengguna Dihapus",
+        "days": "Batas Hari"
+      },
+      "member_update": {
+        "target": "Anggota Diperbarui"
+      },
+      "member_roles_update": {
+        "user_updated": "Anggota",
+        "added_roles": "Role Ditambahkan",
+        "removed_roles": "Role Dihapus"
+      },
+      "member_vc_join": {
+        "joined_channel": "Channel",
+        "user": "Pengguna"
+      },
+      "member_vc_leave": {
+        "left_channel": "Channel",
+        "user": "Pengguna"
+      },
+      "member_vc_move": {
+        "oldChannel": "Dari",
+        "newChannel": "Ke",
+        "user": "Pengguna"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Ditambahkan Oleh"
+      },
+      "role_create": {
+        "role": "Role",
+        "name": "Nama",
+        "id": "ID",
+        "color": "Warna",
+        "permissions": "Izin"
+      },
+      "invite_create": {
+        "code": "Kode",
+        "channel": "Channel",
+        "maxAge": "Kedaluwarsa",
+        "maxUses": "Maks Penggunaan",
+        "temporary": "Sementara",
+        "inviter": "Pembuat"
+      },
+      "webhook_create": {
+        "id": "ID",
+        "channel": "Channel",
+        "name": "Nama"
+      },
+      "emoji_create": {
+        "emoji": "Emoji",
+        "id": "ID",
+        "name": "Nama"
+      },
+      "message_delete": {
+        "content": "Konten",
+        "noembeds": "Embed",
+        "noattach": "Lampiran",
+        "channel": "Channel"
+      },
+      "message_bulk_delete": {
+        "channel": "Channel",
+        "number": "Pesan Dihapus"
+      },
+      "message_pin": {
+        "message": "Pesan",
+        "channel": "Channel",
+        "by": "Pembuat",
+        "link": "Tautan"
+      },
+      "sticker_create": {
+        "name": "Nama",
+        "id": "ID",
+        "description": "Deskripsi"
+      },
+      "thread_create": {
+        "name": "Nama",
+        "parent": "Channel Induk",
+        "id": "ID"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Channel dikunci karena aktivitas raid",
+      "channel-locked-duration": "Terbuka dalam [duration]",
+      "channel-unlocked": "Channel dibuka"
+    }
+  },
+  "leveling": {
+    "minutes": "menit",
+    "from": "Dari"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Bahasa terlarang",
+      "warn": "Kata Kasar"
+    },
+    "spam": {
+      "new_cooldown": "Cooldown channel diatur ke: ",
+      "seconds": "detik"
+    },
+    "dupli_text": {
+      "warn": "Teks Duplikat"
+    },
+    "dupli_message": {
+      "warn": "Pesan Duplikat"
+    },
+    "spammed_caps": {
+      "warn": "Huruf Kapital Berlebihan"
+    },
+    "spammed_emoji": {
+      "warn": "Emoji Berlebihan"
+    },
+    "mass_mention": {
+      "warn": "Mention Massal"
+    },
+    "long_messages": {
+      "warn": "Pesan Panjang"
+    },
+    "links": {
+      "warn": "Tautan Diposting"
+    },
+    "invites": {
+      "warn": "Undangan Diposting"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] menggunakan [limit] dari batas [type] (tersisa [usage])",
+        "exceeded": "[user] melebihi batas [type]",
+        "recovered": "Tindakan dibatalkan",
+        "punished": "[user] dihukum"
+      },
+      "noTime": "Tidak ada batas waktu"
+    },
+    "ban": {
+      "reason": "Batas Ban Terlampaui"
+    },
+    "kick": {
+      "reason": "Batas Kick Terlampaui"
+    },
+    "role_create": {
+      "reason": "Batas Pembuatan Role"
+    },
+    "role_update": {
+      "reason": "Batas Perubahan Role"
+    },
+    "role_delete": {
+      "reason": "Batas Penghapusan Role"
+    },
+    "dangerous_role": {
+      "reason": "Batas Role Berbahaya"
+    },
+    "channel_delete": {
+      "reason": "Batas Penghapusan Channel"
+    },
+    "channel_create": {
+      "reason": "Batas Pembuatan Channel"
+    },
+    "channel_update": {
+      "reason": "Batas Perubahan Channel"
+    },
+    "guild_name": {
+      "reason": "Batas Perubahan Nama Server"
+    },
+    "guild_icon": {
+      "reason": "Batas Perubahan Ikon Server"
+    },
+    "member_prune": {
+      "reason": "Batas Pemangkasan Anggota"
+    },
+    "vanity": {
+      "reason": "Batas Perubahan Vanity"
+    },
+    "emoji_delete": {
+      "reason": "Batas Penghapusan Emoji"
+    },
+    "emoji_create": {
+      "reason": "Batas Pembuatan Emoji"
+    },
+    "emoji_update": {
+      "reason": "Batas Perubahan Emoji"
+    },
+    "invite_delete": {
+      "reason": "Batas Pembuatan Undangan"
+    },
+    "bot_add": {
+      "reason": "Batas Penambahan Bot"
+    },
+    "member_dangerous": {
+      "reason": "Penugasan Role Berbahaya"
+    },
+    "message_pin": {
+      "reason": "Batas Penyematan Pesan"
+    },
+    "message_unpin": {
+      "reason": "Batas Penghapusan Penyematan"
+    }
+  }
+}

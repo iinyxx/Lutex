@@ -1,0 +1,183 @@
+name: lutex
+
+services:
+  mongodb:
+    image: mongo:latest
+    pull_policy: always
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:-}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:-}
+    volumes:
+      - ${MONGO_DATA_PATH:-mongo-data}:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis-server:
+    image: redis:alpine
+    pull_policy: always
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api-container:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+      pull: true
+    restart: unless-stopped
+    stop_grace_period: 20s
+    environment:
+      NODE_ENV: production
+      API_MODE: ${API_MODE:-production}
+      API_CONTAINERIZED: "true"
+      API_PORT: 2025
+      API_MONGO_URL: ${MONGO_URL:-mongodb://mongodb:27017/lutex?retryWrites=false&authSource=admin}
+      API_MONGO_USER: ${MONGO_USER:-}
+      API_MONGO_PASSWORD: ${MONGO_PASSWORD:-}
+      API_SESSION_SECRET: ${API_SESSION_SECRET:?Set API_SESSION_SECRET in the root .env file}
+      API_OAUTH_CLIENT_SECRET: ${API_OAUTH_CLIENT_SECRET:?Set API_OAUTH_CLIENT_SECRET in the root .env file}
+      API_SERVER_AUTHORIZATION: ${API_SERVER_AUTHORIZATION:?Set API_SERVER_AUTHORIZATION in the root .env file}
+      API_DASHBOARD_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      API_PUBLIC_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:2025}
+      API_SESSION_COOKIE_DOMAIN: ${API_SESSION_COOKIE_DOMAIN:-}
+      SUPPORT_SERVER_URL: ${SUPPORT_SERVER_URL:-https://discord.gg/yawXm42XEX}
+      BOT_ID: ${BOT_ID:?Set BOT_ID in the root .env file}
+      BOT_TOKEN: ${BOT_TOKEN:?Set BOT_TOKEN in the root .env file}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis-server:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${API_HOST_PORT:-2025}:2025"
+    healthcheck:
+      test:
+        - CMD
+        - bun
+        - -e
+        - "fetch('http://127.0.0.1:2025/health/live').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  bot-container:
+    build:
+      context: .
+      dockerfile: bot/Dockerfile
+      pull: true
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      BOT_MODE: ${BOT_MODE:-production}
+      BOT_CONTAINERIZED: "true"
+      BOT_MONGO_URL: ${MONGO_URL:-mongodb://mongodb:27017/lutex?retryWrites=false&authSource=admin}
+      BOT_MONGO_USER: ${MONGO_USER:-}
+      BOT_MONGO_PASSWORD: ${MONGO_PASSWORD:-}
+      DASHBOARD_PUBLIC_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      API_PUBLIC_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:2025}
+      CDN_PUBLIC_URL: ${NEXT_PUBLIC_CDN_URL:-http://localhost:5000}
+      SUPPORT_SERVER_URL: ${SUPPORT_SERVER_URL:-https://discord.gg/yawXm42XEX}
+      BOT_ID: ${BOT_ID:?Set BOT_ID in the root .env file}
+      BOT_TOKEN: ${BOT_TOKEN:?Set BOT_TOKEN in the root .env file}
+      BOT_SHARDING_ENABLED: ${BOT_SHARDING_ENABLED:-false}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      api-container:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - bun
+        - -e
+        - "import('@lutex/rpc/client').then(({ BotRpcClient }) => { const c = new BotRpcClient('127.0.0.1:50051', process.env.BOT_TOKEN); return c.check().then((ok) => { c.close(); process.exit(ok ? 0 : 1); }, () => { c.close(); process.exit(1); }); })"
+      interval: 30s
+      timeout: 8s
+      retries: 5
+      start_period: 60s
+
+  storage-container:
+    build:
+      context: .
+      dockerfile: storage/Dockerfile
+      pull: true
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      STORAGE_MODE: production
+      STORAGE_PORT: 5000
+      STORAGE_API_PERMISSION_CHECK: ${API_SERVER_AUTHORIZATION:?Set API_SERVER_AUTHORIZATION in the root .env file}
+      STORAGE_DASHBOARD_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+    depends_on:
+      api-container:
+        condition: service_healthy
+    volumes:
+      - storage-data:/app/data
+    ports:
+      - "127.0.0.1:${CDN_HOST_PORT:-5000}:5000"
+    healthcheck:
+      test:
+        - CMD
+        - bun
+        - -e
+        - "fetch('http://127.0.0.1:5000/health/live').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  dashboard-container:
+    build:
+      context: .
+      dockerfile: dashboard/Dockerfile
+      pull: true
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:2025}
+        NEXT_PUBLIC_CDN_URL: ${NEXT_PUBLIC_CDN_URL:-http://localhost:5000}
+        NEXT_PUBLIC_BOT_ID: ${BOT_ID:?Set BOT_ID in the root .env file}
+        NEXT_PUBLIC_SUPPORT_SERVER_URL: ${SUPPORT_SERVER_URL:-https://discord.gg/yawXm42XEX}
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      DASHBOARD_MODE: production
+      DASHBOARD_PUBLIC_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:2025}
+      NEXT_PUBLIC_CDN_URL: ${NEXT_PUBLIC_CDN_URL:-http://localhost:5000}
+      NEXT_PUBLIC_BOT_ID: ${BOT_ID:?Set BOT_ID in the root .env file}
+      NEXT_PUBLIC_SUPPORT_SERVER_URL: ${SUPPORT_SERVER_URL:-https://discord.gg/yawXm42XEX}
+      API_SERVER_AUTHORIZATION: ${API_SERVER_AUTHORIZATION:?Set API_SERVER_AUTHORIZATION in the root .env file}
+    depends_on:
+      api-container:
+        condition: service_healthy
+      storage-container:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${DASHBOARD_HOST_PORT:-3000}:3000"
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000').then((r) => process.exit(r.status < 500 ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  mongo-data:
+  redis-data:
+  storage-data:

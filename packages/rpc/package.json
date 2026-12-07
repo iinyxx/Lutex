@@ -1,0 +1,29 @@
+{
+  "name": "@lutex/rpc",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    "./dashboard-client": "./src/dashboard-client.cjs",
+    "./dashboard-server": "./src/dashboard-server.ts",
+    "./client": "./src/client.ts",
+    "./guild-updates": "./src/guild-updates.ts",
+    "./storage": "./src/storage.ts",
+    "./server": "./src/server.ts"
+  },
+  "scripts": {
+    "generate": "proto-loader-gen-types --longs=String --enums=String --defaults --oneofs --grpcLib=@grpc/grpc-js --outDir=src/generated proto/lutex/v1/bot.proto",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "1.14.7",
+    "@grpc/proto-loader": "0.8.1",
+    "@lutex/contracts": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "رابط",
+    "timeoutMessages": [
+      "مهلاً، تمهل! حاول استخدام الأمر مرة أخرى",
+      "انتظر قليلاً! يمكنك المحاولة مرة أخرى",
+      "تمسك! ستتمكن من المتابعة قريبًا"
+    ],
+    "warning": {
+      "content": "مرحبًا [user]， لقد تم تحذيرك!",
+      "issuer": "الموظّف",
+      "date": "التاريخ",
+      "reason": "السبب"
+    },
+    "botMention": {
+      "embed": {
+        "title": "تم ذكري؟",
+        "description": "مرحبًا! البادئة الخاصة بي في هذا السيرفر هي [prefix]\n:pushpin: إذا كنت بحاجة إلى مساعدة، يمكنك الانضمام إلى سيرفر الدعم عبر الزر أدناه"
+      },
+      "button": {
+        "invite": "أضفني",
+        "support": "سيرفر الدعم",
+        "dashboard": "لوحة التحكم"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "هذا الأمر متاح فقط في السيرفرات. يرجى المحاولة في سيرفر.",
+        "عذرًا! هذا الأمر حصري للسيرفرات ولا يمكن استخدامه في المراسلات الخاصة.",
+        "لأسباب أمنية وتقنية، يمكن تنفيذ هذا الأمر فقط داخل سيرفر."
+      ],
+      "command_not_found": [
+        "هذا الأمر غير موجود. يرجى التأكد من الكتابة الصحيحة أو الرجوع إلى قائمة المساعدة.",
+        "عذرًا! لم نتمكن من العثور على هذا الأمر. إذا كنت تعتقد أن هذا خطأ، يرجى التواصل مع الدعم.",
+        "الأمر غير معروف. تأكد من استخدام الصيغة الصحيحة أو تحقق من الأوامر المتاحة.",
+        "هذا الأمر غير متاح حاليًا. حاول التحقق من قائمة الأوامر للخيارات الصحيحة.",
+        "تعذر العثور على الأمر. إذا كان مفقودًا، فقد يكون المطورون يعملون على إصلاحه."
+      ],
+      "plugin_not_enabled": [
+        "هذه الإضافة معطلة حاليًا. يمكنك تفعيلها من {link}.",
+        "ميزة غير متاحة! لاستخدام هذا الأمر، يرجى تفعيل الإضافة المطلوبة عبر {link}.",
+        "هذه الميزة تتطلب إضافة نشطة. قم بتفعيلها عن طريق زيارة {link}."
+      ],
+      "command_disabled": [
+        "تم تعطيل هذا الأمر بواسطة مالكي السيرفر.",
+        "قام مدراء السيرفر بإيقاف هذا الأمر.",
+        "هذه الميزة معطلة حاليًا. إذا كنت تعتقد أن هذا خطأ، تواصل مع الإدارة.",
+        "تم رفض الوصول! هذا الأمر معطل يدويًا من قبل مالكي السيرفر."
+      ],
+      "has_no_enabled_role": [
+        "ليس لديك الصلاحية المطلوبة لاستخدام هذا الأمر.",
+        "تم رفض الإذن! هذا الأمر مقصور على أدوار محددة.",
+        "أدوارك الحالية لا تمنحك صلاحية استخدام هذا الأمر.",
+        "هذا الأمر متاح فقط للمستخدمين ذوي الصلاحيات المناسبة."
+      ],
+      "has_disabled_role": [
+        "تم تقييد الوصول! دورك لا يسمح باستخدام هذا الأمر.",
+        "غير مصرح لك بتنفيذ هذا الأمر بسبب قيود الأدوار.",
+        "تم رفض الوصول. دورك الحالي لا يمتلك الصلاحيات اللازمة.",
+        "دورك مقيد من استخدام هذا الأمر."
+      ],
+      "no_permission": [
+        "ليس لديك الصلاحيات المطلوبة لاستخدام هذا الأمر.",
+        "تم رفض الوصول! لا تمتلك الصلاحيات الكافية لتنفيذ هذا الأمر."
+      ],
+      "not_enabled_channel": [
+        "هذا الأمر غير مفعل في هذه القناة.",
+        "القناة الحالية لا تدعم هذا الأمر.",
+        "تم تقييد التنفيذ! هذه القناة لا تسمح باستخدام هذا الأمر."
+      ],
+      "disabled_channel": [
+        "هذا الأمر مقيد ولا يمكن استخدامه في هذه القناة.",
+        "إعدادات القناة تمنع تنفيذ هذا الأمر هنا.",
+        "هذا الأمر معطل للقناة المحددة."
+      ],
+      "button_not_found": "الزر الذي نقرت عليه لم يعد متاحًا. ربما تم تحديثه أو إزالته."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "مظهر جديد!",
+          "تم تحديث اللقب!",
+          "شكل جديد!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "تحتاج إلى مساعدة؟ نحن هنا لمساعدتك!",
+          "لا تقلق، نحن هنا لمساعدتك!",
+          "يسعدنا أن نقدم يد العون!"
+        ],
+        "helpDescription": "ها هي بعض الموارد التي قد تساعدك!",
+        "helpLinksDash": "انتقل إلى لوحة التحكم وابدأ الإدارة",
+        "helpLinksCommands": "تريد معرفة ما يمكننا فعله؟ تصفح قائمة الأوامر هنا",
+        "helpLinksSupport": "تبحث عن إجابات؟ فريق الدعم جاهز لمساعدتك"
+      },
+      "banner": {
+        "no_banner": "لا يوجد بانر"
+      },
+      "user": {
+        "username": "اسم المستخدم",
+        "globalname": "الاسم المعروض",
+        "id": "المعرف",
+        "nickname": "اللقب",
+        "roles": "عدد الأدوار",
+        "joined_discord": "انضم إلى ديسكورد في",
+        "joined_server": "انضم إلى السيرفر في",
+        "acknowledgements": {
+          "title": "التكريمات",
+          "member": "عضو",
+          "moderator": "مشرف",
+          "manager": "مدير",
+          "admin": "أدمن",
+          "owner": "المالك"
+        }
+      },
+      "ping": {
+        "pong": "بونج!",
+        "bot": "استجابة البوت",
+        "api": "استجابة API",
+        "database": "استجابة قاعدة البيانات",
+        "socket": "استجابة السوكيت",
+        "offline": "غير متصل",
+        "error": "خطأ"
+      },
+      "server": {
+        "full_name": "اسم السيرفر",
+        "identification": "المعرف",
+        "roles": "الأدوار",
+        "created": "تاريخ الإنشاء",
+        "member_count": "عدد الأعضاء",
+        "bots_count": "عدد البوتات",
+        "verification_level": "مستوى التحقق",
+        "boosts_count": "عدد التعزيزات",
+        "emoji_count": "عدد الإيموجيات",
+        "sticker_count": "عدد الملصقات",
+        "owner": "مالك السيرفر",
+        "channels": "القنوات",
+        "text_channels": "قنوات النص",
+        "voice_channels": "قنوات الصوت",
+        "locale": "اللغة",
+        "invites_created": "الدعوات المنشأة",
+        "description": "وصف السيرفر",
+        "no_description": "لا يوجد وصف"
+      },
+      "invite": {
+        "description": "هل أنت جاهز لرفع مستوى سيرفرك مع Lutex؟ انقر على الزر أدناه للاستمتاع بتجربة بوت ديسكورد فريدة!",
+        "add": "أضف الآن!"
+      },
+      "invites": {
+        "title": "مُتتبع بواسطة Lutex",
+        "fake": "دعوات مزيفة",
+        "left": "دعوات مغادرة",
+        "joined": "إجمالي الانضمامات",
+        "total": "إجمالي دعوات [user] في [guild]:",
+        "total1": "إجمالي الدعوات في [guild]:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "يرجى ذكر عضو لطرده",
+        "invalid_permissions": "ليس لديك صلاحية لطرد هذا العضو",
+        "self_invalid_permissions": "ليس لدي صلاحية لطرد هذا العضو",
+        "kicked": "[user] تم طرده | **السبب**: [reason]",
+        "no_reason": "لم يتم تقديم سبب"
+      },
+      "ban": {
+        "no_target": "يرجى ذكر عضو لحظره",
+        "invalid_permissions": "ليس لديك صلاحية لحظر هذا العضو",
+        "self_invalid_permissions": "ليس لدي صلاحية لحظر هذا العضو",
+        "banned": "[user] تم حظره | **السبب**: [reason]",
+        "no_reason": "لم يتم تقديم سبب"
+      },
+      "unban": {
+        "no_target": "يرجى ذكر عضو لإلغاء حظره",
+        "invalid_permissions": "ليس لديك صلاحية لإلغاء حظر هذا العضو",
+        "self_invalid_permissions": "ليس لدي صلاحية لإلغاء حظر هذا العضو",
+        "unbanned": "[user] تم إلغاء حظره",
+        "no_reason": "لم يتم تقديم سبب",
+        "failed": "فشل في إلغاء حظر [user]",
+        "invalid_user": "معرف العضو غير صحيح"
+      },
+      "mute": {
+        "no_target": "يرجى ذكر عضو لكتمه",
+        "invalid_permissions": "ليس لديك صلاحية لكتم هذا العضو",
+        "self_invalid_permissions": "ليس لدي صلاحية لكتم هذا العضو",
+        "muted": "[user] تم كتمه | **السبب**: [reason]",
+        "no_reason": "لم يتم تقديم سبب",
+        "failed": "فشل في كتم العضو",
+        "self_mute": "لا يمكنك كتم نفسك!"
+      },
+      "mute-check": {
+        "not_muted": "[user] غير مكتوم",
+        "title": "فحص الكتم",
+        "user": "تم الكتم بواسطة",
+        "time": "الوقت المتبقي",
+        "reason": "السبب",
+        "unlimited": "غير محدود",
+        "unknown": "غير معروف",
+        "type": "النوع"
+      },
+      "timeout": {
+        "no_target": "يرجى ذكر عضو لتقييده",
+        "invalid_permissions": "ليس لديك صلاحية لتقييد هذا العضو",
+        "self_invalid_permissions": "ليس لدي صلاحية لتقييد هذا العضو",
+        "timed_out": "[user] تم تقييده | **السبب**: [reason]",
+        "no_reason": "لم يتم تقديم سبب",
+        "failed": "فشل في تقييد العضو",
+        "invalid_time": "تنسيق الوقت غير صحيح",
+        "long_time": "مدة التقييد يجب أن تكون أقل من 28 يومًا"
+      },
+      "nickname": {
+        "no_target": "يرجى ذكر عضو لإعادة تسميته",
+        "error": "خطأ في معالجة الطلب",
+        "changed": [
+          "[user] لديه لقب جديد: [new]!",
+          "[user] سيعرف الآن باسم [new]!",
+          "اللقب الجديد لـ [user]: [new]",
+          "[user] تمت إعادة تسميته إلى [new]",
+          "[user] أصبح الآن [new]"
+        ],
+        "reset": "تم إعادة تعيين لقب [user]",
+        "failed": "فشل في تغيير اللقب. تحقق من صلاحياتي وترتيب الأدوار",
+        "invalid_permissions": "لا يمكنك تغيير لقب [user]"
+      },
+      "vkick": {
+        "no_target": "يرجى ذكر عضو لطرده من الصوت",
+        "no_vc": "[user] ليس في قناة صوتية",
+        "failed": "فشل في الطرد من القناة الصوتية. تحقق من الصلاحيات وترتيب الأدوار",
+        "kicked": "[user] تم طرده من [channel]",
+        "invalid_permissions": "لا يمكنك طرد [user] من الصوت",
+        "self_kick": "لا يمكنك طرد نفسك! فقط اترك القناة."
+      },
+      "voice-mute": {
+        "no_target": "يرجى ذكر عضو لكتمه في الصوت",
+        "no_vc": "[user] ليس في قناة صوتية",
+        "failed": "فشل في الكتم الصوتي. تحقق من الصلاحيات وترتيب الأدوار",
+        "muted": "[user] مكتوم في [channel]",
+        "invalid_permissions": "لا يمكنك كتم [user] في الصوت",
+        "no_reason": "لم يتم تقديم سبب",
+        "self_mute": "لا يمكنك كتم نفسك!"
+      },
+      "voice-unmute": {
+        "no_target": "يرجى ذكر عضو لإلغاء كتمه في الصوت",
+        "no_vc": "[user] ليس في قناة صوتية",
+        "failed": "فشل في إلغاء الكتم. تحقق من الصلاحيات وترتيب الأدوار",
+        "unmuted": "[user] تم إلغاء كتمه في [channel]",
+        "invalid_permissions": "لا يمكنك إلغاء كتم [user] في الصوت",
+        "no_reason": "لم يتم تقديم سبب",
+        "self_unmute": "لا يمكنك إلغاء كتم نفسك!"
+      },
+      "unmute": {
+        "no_target": "يرجى ذكر عضو لإلغاء كتمه",
+        "failed": "فشل في إلغاء الكتم. تحقق من الصلاحيات وترتيب الأدوار",
+        "unmuted": "[user] تم إلغاء كتمه",
+        "invalid_permissions": "لا يمكنك إلغاء كتم [user]",
+        "no_reason": "لم يتم تقديم سبب",
+        "self_unmute": "لا يمكنك إلغاء كتم نفسك!"
+      },
+      "untimeout": {
+        "no_target": "يرجى ذكر عضو لإلغاء تقييده",
+        "invalid_permissions": "ليس لديك صلاحية لإلغاء التقييد",
+        "self_invalid_permissions": "ليس لدي صلاحية لإلغاء التقييد",
+        "timed_out": "تم إلغاء تقييد [user]",
+        "no_reason": "لم يتم تقديم سبب",
+        "failed": "فشل في إلغاء تقييد العضو"
+      },
+      "clear": {
+        "nan": "يرجى إدخال رقم صحيح",
+        "clearing": "جاري حذف الرسائل...",
+        "cleared": "تم حذف [number] رسالة"
+      },
+      "move": {
+        "no_target": "يرجى اختيار عضو لنقله",
+        "wrong_type": "يرجى اختيار قناة صوتية صالحة",
+        "no_channel": "لم يتم العثور على قناة الوجهة",
+        "no_vc": "[user] ليس في الصوت",
+        "failed": "فشل في نقل [user] إلى [channel]. تحقق من الصلاحيات",
+        "sameChannel": "[user] موجود بالفعل في [channel]",
+        "moved": "[user] تم نقله إلى [channel]"
+      },
+      "move_all": {
+        "wrong_type": "قناة صوتية غير صالحة",
+        "no_from": "لم يتم العثور على القناة المصدر",
+        "no_to": "لم يتم العثور على قناة الوجهة",
+        "sameChannel": "لا يمكن النقل إلى نفس القناة",
+        "moved": "تم نقل الأعضاء إلى [channel]\n> النجاح: [success]\n> الفشل: [fails]"
+      },
+      "role": {
+        "no_target": "يرجى ذكر عضو",
+        "highest": "لا يمكن تعيين أدوار أعلى من دورك",
+        "failed": "فشل في تعديل الأدوار. تحقق من الصلاحيات",
+        "added": "تمت إضافة [role] إلى [user]",
+        "removed": "تمت إزالة [role] من [user]",
+        "no_role": "يرجى اختيار الأدوار المراد تعيينها"
+      },
+      "points_set": {
+        "no_target": "يرجى اختيار عضو",
+        "invalid_points": "قيمة النقاط غير صالحة",
+        "set": "تم تعيين نقاط [user] إلى [points]"
+      },
+      "points": {
+        "info": "[user] لديه [points] نقطة!",
+        "title": "الصفحة",
+        "member": "العضو",
+        "no_points": "لا توجد نقاط مسجلة في [guild]",
+        "points": "النقاط",
+        "failed": "فشل في استرداد بيانات النقاط",
+        "nan": "رقم الصفحة غير صحيح"
+      },
+      "points_inc": {
+        "no_target": "يرجى اختيار عضو",
+        "invalid_points": "قيمة النقاط غير صالحة",
+        "set": "تم زيادة نقاط [user] بمقدار [points]"
+      },
+      "points_dec": {
+        "no_target": "يرجى اختيار عضو",
+        "invalid_points": "قيمة النقاط غير صالحة",
+        "set": "تم تقليل نقاط [user] بمقدار [points]"
+      },
+      "points_reset": {
+        "reset": "تم إعادة تعيين نقاط [user]",
+        "title": "إعادة تعيين النقاط",
+        "cancel": "إلغاء",
+        "confirm": "تأكيد",
+        "description": "هل أنت متأكد من رغبتك في إعادة تعيين جميع النقاط؟ لا يمكن التراجع عن هذا!",
+        "not_same": "لم تبدأ هذا الأمر",
+        "global_reset": "تم إعادة تعيين [count] عضوًا"
+      },
+      "lock": {
+        "failed": "فشل في قفل [role] في [channel]. تحقق من الصلاحيات",
+        "success": "تم قفل [role] في [channel]"
+      },
+      "unlock": {
+        "failed": "فشل في فتح [role] في [channel]. تحقق من الصلاحيات",
+        "success": "تم فتح [role] في [channel]"
+      },
+      "hide": {
+        "failed": "فشل في إخفاء [channel] عن [role]. تحقق من الصلاحيات",
+        "success": "تم إخفاء [channel] عن [role]"
+      },
+      "show": {
+        "failed": "فشل في إظهار [channel] لـ [role]. تحقق من الصلاحيات",
+        "success": "تم إظهار [channel] لـ [role]"
+      },
+      "slowmode": {
+        "reset": "تم تعطيل الوضع البطيء",
+        "failed": "فشل في تعيين الوضع البطيء. تحقق من الصلاحيات",
+        "set": "تم تعيين الوضع البطيء إلى [time]"
+      },
+      "warn": {
+        "no_target": "يرجى ذكر عضو",
+        "no_reason": "يرجى تقديم سبب",
+        "title": "لقد تم تحذيرك!",
+        "by": "بواسطة",
+        "date": "التاريخ",
+        "reason": "السبب",
+        "content": "مرحبًا [user]， لقد تلقيت تحذيرًا!",
+        "warned": "تم تحذير [user]!",
+        "invalid_permissions": "لا يمكنك تحذير [user]",
+        "reason_too_long": "السبب يتجاوز الحد المسموح",
+        "self_warn": "لا يمكنك تحذير نفسك",
+        "bots": "لا يمكن تحذير البوتات"
+      },
+      "warn-remove": {
+        "removed": "تم إزالة [number] تحذيرًا"
+      },
+      "warnings": {
+        "nan": "رقم الصفحة غير صحيح",
+        "no_warnings": "لا توجد تحذيرات في [guild]",
+        "no_warnings_user": "[user] ليس لديه تحذيرات",
+        "title": "التحذيرات",
+        "by": "بواسطة",
+        "to": "المستخدم",
+        "no_target": "العضو المذكور غير صحيح",
+        "not_same_user": "لم تبدأ هذا الأمر"
+      },
+      "roles": {
+        "title": "الصفحة",
+        "members": "الأعضاء"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "إجمالي XP",
+        "rank": "الرتبة",
+        "error": "خطأ في استرداد الرتبة",
+        "nobots": "البوتات لا تمتلك ملفات تعريف عامة"
+      },
+      "top": {
+        "title": "الترتيب",
+        "text": "XP النصي",
+        "voice": "XP الصوتي",
+        "xp": "XP",
+        "no_record": "لا توجد بيانات XP"
+      },
+      "xp_add": {
+        "no_target": "اذكر عضوًا",
+        "invalid_type": "اختر نوعًا: [types]",
+        "invalid_xp": "قيمة XP غير صالحة",
+        "added": "+[xp] XP لـ [member]"
+      },
+      "xp_remove": {
+        "no_target": "اذكر عضوًا",
+        "invalid_type": "اختر نوعًا: [types]",
+        "invalid_xp": "قيمة XP غير صالحة",
+        "added": "-[xp] XP من [member]"
+      },
+      "xp_set": {
+        "no_target": "اذكر عضوًا",
+        "invalid_type": "اختر نوعًا: [types]",
+        "invalid_xp": "قيمة XP غير صالحة",
+        "added": "تم تعيين XP لـ [member] إلى [xp]"
+      },
+      "xp_reset": {
+        "reseted": "تم إعادة تعيين XP لـ [member]",
+        "title": "تحذير!",
+        "description": "هذا سيؤدي إلى إعادة تعيين جميع XP نهائيًا. قم بالتأكيد أدناه:",
+        "reset": "إعادة تعيين",
+        "invalid_type": "اختر نوعًا: [types]",
+        "reset_server": "تم إعادة تعيين [count] عضوًا",
+        "not_allowed": "الإجراء غير مسموح"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "سجلات التدقيق",
+    "global": {
+      "changes": "التغييرات",
+      "old": "القيمة القديمة",
+      "new": "القيمة الجديدة",
+      "channel": {
+        "name": "اسم القناة",
+        "id": "معرف القناة",
+        "parent": "الفئة",
+        "parentId": "معرف الفئة",
+        "unknown": "غير معروف",
+        "perms": {
+          "title": "الصلاحيات",
+          "desc": "إجمالي الصلاحيات",
+          "allow": "مسموح",
+          "deny": "مرفوض"
+        },
+        "type": "نوع القناة",
+        "types": {
+          "0": "نصي",
+          "1": "خاص",
+          "2": "صوتي",
+          "3": "مجموعة خاصة",
+          "4": "فئة",
+          "5": "إعلان",
+          "10": "نقاش إعلاني",
+          "11": "نقاش عام",
+          "12": "نقاش خاص",
+          "13": "ستيج",
+          "14": "دليل",
+          "15": "منتدى",
+          "16": "ميديا"
+        }
+      },
+      "perms": {
+        "no-data": "لا توجد بيانات",
+        "changed-for": "الهدف",
+        "tg-channel": "القناة",
+        "allowed": "مسموح",
+        "old-perms": "الصلاحيات السابقة",
+        "new-perms": "الصلاحيات الجديدة",
+        "deny": "مرفوض",
+        "allow": "مسموح"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "تم تحديث السيرفر",
+        "description": "تم تعديل إعدادات السيرفر"
+      },
+      "channel_create": {
+        "title": "تم إنشاء القناة",
+        "description": "تم إنشاء قناة جديدة"
+      },
+      "channel_update": {
+        "title": "تم تحديث القناة",
+        "description": "تم تغيير إعدادات القناة"
+      },
+      "channel_delete": {
+        "title": "تم حذف القناة",
+        "description": "تم إزالة القناة"
+      },
+      "channel_overwrite_create": {
+        "title": "تمت إضافة صلاحية",
+        "description": "تم إنشاء صلاحية للقناة"
+      },
+      "channel_overwrite_update": {
+        "title": "تم تحديث الصلاحية",
+        "description": "تم تعديل صلاحية القناة"
+      },
+      "channel_overwrite_delete": {
+        "title": "تمت إزالة الصلاحية",
+        "description": "تم حذف صلاحية القناة"
+      },
+      "member_kick": {
+        "title": "تم طرد العضو",
+        "description": "تم إزالة العضو من السيرفر"
+      },
+      "member_join": {
+        "title": "انضم عضو جديد",
+        "description": "عضو جديد انضم"
+      },
+      "member_leave": {
+        "title": "غادر العضو",
+        "description": "عضو غادر السيرفر"
+      },
+      "member_prune": {
+        "title": "تم تنظيف الأعضاء",
+        "description": "تم إزالة الأعضاء غير النشطين"
+      },
+      "member_ban_add": {
+        "title": "تم حظر العضو",
+        "description": "تم حظر العضو"
+      },
+      "member_ban_remove": {
+        "title": "تم إلغاء حظر العضو",
+        "description": "تم إزالة الحظر"
+      },
+      "member_update": {
+        "title": "تم تحديث العضو",
+        "description": "تم تغيير تفاصيل العضو"
+      },
+      "member_role_update": {
+        "title": "تم تحديث الأدوار",
+        "description": "تم تعديل أدوار العضو"
+      },
+      "member_move": {
+        "title": "تم نقل العضو",
+        "description": "تم النقل بين القنوات الصوتية"
+      },
+      "member_vc_join": {
+        "title": "انضمام إلى الصوت",
+        "description": "انضم إلى قناة صوتية"
+      },
+      "member_vc_leave": {
+        "title": "مغادرة الصوت",
+        "description": "غادر القناة الصوتية"
+      },
+      "bot_add": {
+        "title": "تم إضافة بوت",
+        "description": "تمت إضافة بوت جديد إلى السيرفر"
+      },
+      "role_create": {
+        "title": "تم إنشاء دور",
+        "description": "تم إنشاء دور جديد"
+      },
+      "role_update": {
+        "title": "تم تحديث الدور",
+        "description": "تم تغيير إعدادات الدور"
+      },
+      "role_delete": {
+        "title": "تم حذف الدور",
+        "description": "تم إزالة الدور"
+      },
+      "invite_create": {
+        "title": "تم إنشاء دعوة",
+        "description": "تم إنشاء دعوة جديدة"
+      },
+      "invite_update": {
+        "title": "تم تحديث الدعوة",
+        "description": "تم تعديل إعدادات الدعوة"
+      },
+      "invite_delete": {
+        "title": "تم حذف الدعوة",
+        "description": "تم إزالة الدعوة"
+      },
+      "webhook_create": {
+        "title": "تم إنشاء ويبهوك",
+        "description": "تمت إضافة ويبهوك جديد"
+      },
+      "webhook_update": {
+        "title": "تم تحديث الويبهوك",
+        "description": "تم تغيير إعدادات الويبهوك"
+      },
+      "webhook_delete": {
+        "title": "تم حذف الويبهوك",
+        "description": "تم إزالة الويبهوك"
+      },
+      "emoji_create": {
+        "title": "تمت إضافة إيموجي",
+        "description": "تم إنشاء إيموجي جديد"
+      },
+      "emoji_update": {
+        "title": "تم تحديث الإيموجي",
+        "description": "تم تعديل الإيموجي"
+      },
+      "emoji_delete": {
+        "title": "تم حذف الإيموجي",
+        "description": "تم إزالة الإيموجي"
+      },
+      "message_delete": {
+        "title": "تم حذف الرسالة",
+        "description": "تم إزالة الرسالة"
+      },
+      "message_bulk_delete": {
+        "title": "حذف جماعي",
+        "description": "تم حذف عدة رسائل"
+      },
+      "message_pin": {
+        "title": "تم تثبيت الرسالة",
+        "description": "تم تثبيت الرسالة"
+      },
+      "message_unpin": {
+        "title": "تم إلغاء تثبيت الرسالة",
+        "description": "تم إزالة التثبيت"
+      },
+      "sticker_create": {
+        "title": "تمت إضافة ملصق",
+        "description": "تم إنشاء ملصق جديد"
+      },
+      "sticker_update": {
+        "title": "تم تحديث الملصق",
+        "description": "تم تعديل الملصق"
+      },
+      "sticker_delete": {
+        "title": "تم حذف الملصق",
+        "description": "تم إزالة الملصق"
+      },
+      "thread_create": {
+        "title": "تم إنشاء نقاش",
+        "description": "تم بدء نقاش جديد"
+      },
+      "thread_update": {
+        "title": "تم تحديث النقاش",
+        "description": "تم تغيير إعدادات النقاش"
+      },
+      "thread_delete": {
+        "title": "تم حذف النقاش",
+        "description": "تم إزالة النقاش"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "المستخدم",
+        "globalName": "الاسم العام",
+        "id": "معرف المستخدم",
+        "creationDate": "تاريخ إنشاء الحساب",
+        "reason": "السبب",
+        "joinedDate": "تاريخ الانضمام إلى السيرفر"
+      },
+      "member_join": {
+        "member": "العضو",
+        "created_date": "تاريخ الانضمام إلى ديسكورد",
+        "display": "الاسم المعروض",
+        "count": "رقم العضو"
+      },
+      "member_leave": {
+        "member": "العضو",
+        "created_date": "تاريخ الانضمام إلى ديسكورد",
+        "joined_date": "تاريخ الانضمام إلى السيرفر",
+        "display": "الاسم المعروض",
+        "count": "إجمالي الأعضاء"
+      },
+      "member_prune": {
+        "removed": "الأعضاء المزالين",
+        "days": "حد الأيام"
+      },
+      "member_update": {
+        "target": "العضو المحدث"
+      },
+      "member_roles_update": {
+        "user_updated": "العضو",
+        "added_roles": "الأدوار المضافة",
+        "removed_roles": "الأدوار المزال"
+      },
+      "member_vc_join": {
+        "joined_channel": "القناة",
+        "user": "المستخدم"
+      },
+      "member_vc_leave": {
+        "left_channel": "القناة",
+        "user": "المستخدم"
+      },
+      "member_vc_move": {
+        "oldChannel": "من",
+        "newChannel": "إلى",
+        "user": "المستخدم"
+      },
+      "bot_add": {
+        "bot": "البوت",
+        "added_by": "تمت الإضافة بواسطة"
+      },
+      "role_create": {
+        "role": "الدور",
+        "name": "الاسم",
+        "id": "المعرف",
+        "color": "اللون",
+        "permissions": "الصلاحيات"
+      },
+      "invite_create": {
+        "code": "الكود",
+        "channel": "القناة",
+        "maxAge": "الانتهاء",
+        "maxUses": "الحد الأقصى للاستخدامات",
+        "temporary": "مؤقت",
+        "inviter": "المنشئ"
+      },
+      "webhook_create": {
+        "id": "المعرف",
+        "channel": "القناة",
+        "name": "الاسم"
+      },
+      "emoji_create": {
+        "emoji": "الإيموجي",
+        "id": "المعرف",
+        "name": "الاسم"
+      },
+      "message_delete": {
+        "content": "المحتوى",
+        "noembeds": "التضمينات",
+        "noattach": "المرفقات",
+        "channel": "القناة"
+      },
+      "message_bulk_delete": {
+        "channel": "القناة",
+        "number": "عدد الرسائل المحذوفة"
+      },
+      "message_pin": {
+        "message": "الرسالة",
+        "channel": "القناة",
+        "by": "المؤلف",
+        "link": "الرابط"
+      },
+      "sticker_create": {
+        "name": "الاسم",
+        "id": "المعرف",
+        "description": "الوصف"
+      },
+      "thread_create": {
+        "name": "الاسم",
+        "parent": "القناة الأصلية",
+        "id": "المعرف"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "تم قفل القناة بسبب نشاط مشبوه",
+      "channel-locked-duration": "سيتم فتحها بعد [duration]",
+      "channel-unlocked": "تم فتح القناة"
+    }
+  },
+  "leveling": {
+    "minutes": "دقائق",
+    "from": "من"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "لغة ممنوعة",
+      "warn": "كلمات غير مرغوبة"
+    },
+    "spam": {
+      "new_cooldown": "تم تعيين التهدئة الجديدة للقناة إلى: ",
+      "seconds": "ثواني"
+    },
+    "dupli_text": {
+      "warn": "نص مكرر"
+    },
+    "dupli_message": {
+      "warn": "رسالة مكررة"
+    },
+    "spammed_caps": {
+      "warn": "استخدام مفرط للحروف الكبيرة"
+    },
+    "spammed_emoji": {
+      "warn": "إيموجيات مفرطة"
+    },
+    "mass_mention": {
+      "warn": "إشارات جماعية"
+    },
+    "long_messages": {
+      "warn": "رسالة طويلة"
+    },
+    "links": {
+      "warn": "روابط منشورة"
+    },
+    "invites": {
+      "warn": "دعوات منشورة"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] استخدم [limit] من حد [type] ([usage] متبقي)",
+        "exceeded": "[user] تجاوز حد [type]",
+        "recovered": "تم استعادة الإجراء",
+        "punished": "تم معاقبة [user]"
+      },
+      "noTime": "لم يتم تعيين حد زمني"
+    },
+    "ban": {
+      "reason": "تجاوز حد الحظر"
+    },
+    "kick": {
+      "reason": "تجاوز حد الطرد"
+    },
+    "role_create": {
+      "reason": "حد إنشاء الأدوار"
+    },
+    "role_update": {
+      "reason": "حد تحديث الأدوار"
+    },
+    "role_delete": {
+      "reason": "حد حذف الأدوار"
+    },
+    "dangerous_role": {
+      "reason": "حد الأدوار الخطيرة"
+    },
+    "channel_delete": {
+      "reason": "حد حذف القنوات"
+    },
+    "channel_create": {
+      "reason": "حد إنشاء القنوات"
+    },
+    "channel_update": {
+      "reason": "حد تحديث القنوات"
+    },
+    "guild_name": {
+      "reason": "حد تغييرات اسم السيرفر"
+    },
+    "guild_icon": {
+      "reason": "حد تغييرات أيقونة السيرفر"
+    },
+    "member_prune": {
+      "reason": "تجاوز حد التنظيف"
+    },
+    "vanity": {
+      "reason": "حد تغييرات Vanity"
+    },
+    "emoji_delete": {
+      "reason": "حد حذف الإيموجيات"
+    },
+    "emoji_create": {
+      "reason": "حد إنشاء الإيموجيات"
+    },
+    "emoji_update": {
+      "reason": "حد تحديث الإيموجيات"
+    },
+    "invite_delete": {
+      "reason": "حد إنشاء الدعوات"
+    },
+    "bot_add": {
+      "reason": "حد إضافة البوتات"
+    },
+    "member_dangerous": {
+      "reason": "تعيين أدوار خطيرة"
+    },
+    "message_pin": {
+      "reason": "تجاوز حد التثبيت"
+    },
+    "message_unpin": {
+      "reason": "تجاوز حد إلغاء التثبيت"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "lutex-workspace",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "packageManager": "bun@1.4.0",
+  "workspaces": [
+    "api",
+    "dashboard",
+    "bot",
+    "storage",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "bun run --cwd=api dev",
+    "dev:dashboard": "bun run --cwd=dashboard dev",
+    "dev:bot": "bun run --cwd=bot dev",
+    "dev:storage": "bun run --cwd=storage dev",
+    "start:api": "bun run --cwd=api start",
+    "start:dashboard": "bun run --cwd=dashboard start",
+    "start:bot": "bun run --cwd=bot start",
+    "start:storage": "bun run --cwd=storage start",
+    "build:api": "bun run --cwd=api build",
+    "build:dashboard": "bun run --cwd=dashboard build",
+    "build:bot": "bun run --cwd=bot build",
+    "build:storage": "bun run --cwd=storage build",
+    "typecheck:api": "bun run --cwd=api typecheck",
+    "typecheck:dashboard": "bun run --cwd=dashboard typecheck",
+    "typecheck:bot": "bun run --cwd=bot typecheck",
+    "typecheck:storage": "bun run --cwd=storage typecheck",
+    "typecheck:config": "bun run --cwd=packages/config typecheck",
+    "typecheck:contracts": "bun run --cwd=packages/contracts typecheck",
+    "typecheck:rpc": "bun run --cwd=packages/rpc typecheck",
+    "test:api": "bun run --cwd=api test",
+    "test:contracts": "bun test packages/contracts/tests",
+    "test:rpc": "bun run --cwd=packages/rpc test",
+    "test:config": "bun test packages/config/tests",
+    "typecheck": "bun run typecheck:config && bun run typecheck:contracts && bun run typecheck:rpc && bun run typecheck:api && bun run typecheck:dashboard && bun run typecheck:bot && bun run typecheck:storage"
+  }
+}

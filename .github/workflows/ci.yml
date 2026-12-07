@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Typecheck and test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.0
+      - run: bun install --frozen-lockfile
+      - run: bun run typecheck
+      - run: bun run test:api
+      - run: bun run test:contracts
+      - run: bun run test:rpc
+      - run: bun run test:config
+
+  container-builds:
+    name: Build service images
+    runs-on: ubuntu-latest
+    env:
+      BOT_ID: ci-bot-id
+      BOT_TOKEN: ci-bot-token
+      API_OAUTH_CLIENT_SECRET: ci-oauth-secret
+      API_SESSION_SECRET: ci-session-secret-0123456789abcdef0123456789abcdef
+      API_SERVER_AUTHORIZATION: ci-server-authorization-0123456789abcdef0123456789abcdef
+      MONGO_USER: ci-mongo-user
+      MONGO_PASSWORD: ci-mongo-password
+      API_MODE: production
+      BOT_MODE: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Validate production Compose configuration
+        run: docker compose config --quiet
+      - name: Build service images
+        run: docker compose build

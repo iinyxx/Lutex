@@ -1,0 +1,109 @@
+{
+    "systemPlugins": {
+        "protection": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": false
+        },
+        "antiraid": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": false
+        },
+        "welcomer": {
+            "enabled": true,
+            "most_popular": true,
+            "popular": false
+        },
+        "auditlogs": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": true
+        },
+        "leveling": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": true
+        },
+        "autoroles": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": false
+        },
+        "selfroles": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        },
+        "responder": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": false
+        },
+        "automod": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": false
+        }
+    },
+    "ticketsPlugins": {
+        "tickets": {
+            "enabled": false,
+            "most_popular": true,
+            "popular": false
+        }
+    },
+    "giveawaysPlugins": {
+        "giveaways": {
+            "enabled": false,
+            "most_popular": true,
+            "popular": false
+        }
+    },
+    "invitesPlugins": {
+        "trackinvites": {
+            "enabled": true,
+            "most_popular": false,
+            "popular": false
+        }
+    },
+    "integerationsPlugins": {
+        "youtube": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        },
+        "twitch": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        },
+        "instagram": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        },
+        "redit": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        },
+        "x": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        },
+        "facebook": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        }
+    },
+    "gamesPlugins": {
+        "games": {
+            "enabled": false,
+            "most_popular": false,
+            "popular": false
+        }
+    }
+}

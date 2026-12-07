@@ -1,0 +1,104 @@
+syntax = "proto3";
+
+package lutex.bot.v1;
+
+service BotService {
+  rpc FetchGuild(FetchGuildRequest) returns (FetchGuildResponse);
+  rpc FetchMember(FetchMemberRequest) returns (FetchMemberResponse);
+  rpc Check(HealthCheckRequest) returns (HealthCheckResponse);
+}
+
+service GuildUpdateService {
+  rpc PublishGuildUpdate(GuildUpdateRequest) returns (GuildUpdateResponse);
+  rpc Check(HealthCheckRequest) returns (HealthCheckResponse);
+}
+
+message GuildUpdateRequest {
+  string requestId = 1;
+  string guildId = 2;
+  string kind = 3;
+  string entityId = 4;
+  optional int32 clientPosition = 5;
+  string payloadJson = 6;
+}
+
+message GuildUpdateResponse {
+  string requestId = 1;
+}
+
+message FetchGuildRequest {
+  string requestId = 1;
+  string guildId = 2;
+}
+
+message FetchGuildResponse {
+  string requestId = 1;
+  bool found = 2;
+  GuildSnapshot guild = 3;
+}
+
+message GuildSnapshot {
+  string id = 1;
+  string name = 2;
+  optional string description = 3;
+  optional string icon = 4;
+  optional string banner = 5;
+  string ownerId = 6;
+  optional int32 clientPosition = 7;
+  repeated GuildChannel channels = 8;
+  repeated GuildRole roles = 9;
+}
+
+message GuildChannel {
+  string id = 1;
+  string name = 2;
+  int32 type = 3;
+  optional string parentId = 4;
+  optional bool nsfw = 5;
+  int32 position = 6;
+}
+
+message GuildRole {
+  string id = 1;
+  string name = 2;
+  int32 color = 3;
+  string permissions = 4;
+  int32 position = 5;
+  bool hoist = 6;
+  bool managed = 7;
+  bool mentionable = 8;
+}
+
+message FetchMemberRequest {
+  string requestId = 1;
+  string guildId = 2;
+  string userId = 3;
+}
+
+message FetchMemberResponse {
+  string requestId = 1;
+  bool found = 2;
+  repeated string roles = 3;
+}
+
+message HealthCheckRequest {}
+
+message HealthCheckResponse {
+  bool serving = 1;
+}
+
+service DashboardService {
+  rpc GetDashboardGuild(DashboardGuildRequest) returns (DashboardGuildResponse);
+  rpc CheckUploadAccess(UploadAccessRequest) returns (UploadAccessResponse);
+}
+
+message DashboardGuildRequest { string guildId = 1; }
+message DashboardGuildResponse { GuildSnapshot guild = 1; }
+message UploadAccessRequest { string guildId = 1; string page = 2; }
+message UploadAccessResponse { bool allowed = 1; }
+
+service StorageService {
+  rpc ReadImage(ReadImageRequest) returns (ReadImageResponse);
+}
+message ReadImageRequest { string path = 1; }
+message ReadImageResponse { bytes image = 1; }

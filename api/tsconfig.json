@@ -1,0 +1,58 @@
+{
+  "compilerOptions": {
+    "types": [],
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "outDir": "./dist",
+    "resolveJsonModule": true,
+    "rootDir": "./src",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@controllers/*": [
+        "./src/controllers/*"
+      ],
+      "@routes/*": [
+        "./src/routes/*"
+      ],
+      "@middlewares/*": [
+        "./src/middlewares/*"
+      ],
+      "@json/*": [
+        "./src/json/*"
+      ],
+      "@schemas/*": [
+        "./src/schemas/*"
+      ],
+      "@interfaces/*": [
+        "./src/interfaces/*"
+      ],
+      "@functions/*": [
+        "./src/functions/*"
+      ],
+      "@config": [
+        "./src/config.ts"
+      ],
+      "@app": [
+        "./src/app.ts"
+      ],
+      "@server": [
+        "./src/server.ts"
+      ],
+      "@redis/*": [
+        "./src/redis/*"
+      ]
+    }
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

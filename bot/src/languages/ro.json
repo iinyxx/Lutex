@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Link",
+    "timeoutMessages": [
+      "Hei, mai încet! Încearcă din nou comanda",
+      "Stai puțin! Poți încerca din nou",
+      "Așteaptă! Vei putea continua imediat"
+    ],
+    "warning": {
+      "content": "Salut [user], ai primit un avertisment!",
+      "issuer": "Emitent",
+      "date": "Dată",
+      "reason": "Motiv"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Am fost menționat?",
+        "description": "Salut! Prefixul meu pe acest server este [prefix]\n:pushpin: Dacă ai nevoie de ajutor, poți intra pe serverul de suport folosind butonul de mai jos"
+      },
+      "button": {
+        "invite": "Adaugă-mă",
+        "support": "Server Suport",
+        "dashboard": "Panou Control"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Această comandă este disponibilă doar în servere. Te rugăm să încerci într-un server.",
+        "Ne pare rău! Această comandă funcționează doar în servere, nu în mesaje private.",
+        "Din motive de securitate, această comandă poate fi folosită doar în servere."
+      ],
+      "command_not_found": [
+        "Comanda nu există. Verifică ortografia sau consultă meniul de help.",
+        "Hopa! Nu am găsit comanda. Dacă crezi că e o eroare, contactează suportul.",
+        "Comandă necunoscută. Verifică sintaxa sau lista de comenzi disponibile.",
+        "Comanda nu este disponibilă. Poate fi în lucru sau ștearsă.",
+        "Comandă indisponibilă. Dezvoltatorii botului s-ar putea să lucreze la ea."
+      ],
+      "plugin_not_enabled": [
+        "Acest plugin este dezactivat. Poți să-l activezi de la {link}.",
+        "Funcționalitate indisponibilă! Activează plugin-ul necesar prin {link}.",
+        "Această comandă necesită un plugin activ. Activează-l pe {link}."
+      ],
+      "command_disabled": [
+        "Această comandă a fost dezactivată de administratorii serverului.",
+        "Administratorii au oprit această comandă.",
+        "Funcționalitatea este dezactivată. Contactează un administrator dacă e o greșeală.",
+        "Acces refuzat! Comanda a fost dezactivată manual."
+      ],
+      "has_no_enabled_role": [
+        "Nu ai rolul necesar pentru această comandă.",
+        "Permisiune refuzată! Comanda este restricționată.",
+        "Rolurile tale nu îți permit accesul la această comandă.",
+        "Această comandă necesită permisiuni specifice de rol."
+      ],
+      "has_disabled_role": [
+        "Acces restricționat! Rolul tău nu are permisiunea pentru această comandă.",
+        "Nu ești autorizat să folosești această comandă din cauza rolului.",
+        "Acces refuzat. Rolul tău nu are permisiunile necesare.",
+        "Rolul tău este restricționat pentru această comandă."
+      ],
+      "no_permission": [
+        "Nu ai permisiunile necesare pentru această comandă.",
+        "Acces refuzat! Nu ai privilegiile necesare."
+      ],
+      "not_enabled_channel": [
+        "Această comandă nu este activată în acest canal.",
+        "Canalul curent nu suportă această comandă.",
+        "Execuția comenzii este restricționată în acest canal."
+      ],
+      "disabled_channel": [
+        "Această comandă este restricționată în acest canal.",
+        "Setările canalului blochează această comandă.",
+        "Comanda este dezactivată pentru acest canal."
+      ],
+      "button_not_found": "Butonul pe care l-ai apăsat nu mai este disponibil. S-ar putea să fi fost actualizat sau șters."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Arăți proaspăt!",
+          "Titlu actualizat!",
+          "Schimbare reușită!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Ai nevoie de ajutor? Suntem aici!",
+          "Nu-ți face griji, te ajutăm!",
+          "Cu plăcere te ajutăm!"
+        ],
+        "helpDescription": "Iată câteva resurse care te pot ajuta!",
+        "helpLinksDash": "Intră în panoul de control și administrează",
+        "helpLinksCommands": "Vrei să vezi ce poți face? Vezi lista de comenzi aici",
+        "helpLinksSupport": "Ai întrebări? Echipa noastră de suport te ajută"
+      },
+      "banner": {
+        "no_banner": "Niciun banner disponibil"
+      },
+      "user": {
+        "username": "Nume utilizator",
+        "globalname": "Nume afișat",
+        "id": "ID",
+        "nickname": "Poreclă",
+        "roles": "Număr de roluri",
+        "joined_discord": "Aderare Discord",
+        "joined_server": "Aderare server",
+        "acknowledgements": {
+          "title": "Recunoașteri",
+          "member": "Membru",
+          "moderator": "Moderator",
+          "manager": "Manager",
+          "admin": "Administrator",
+          "owner": "Proprietar"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Latență Bot",
+        "api": "Latență API",
+        "database": "Latență Bază de Date",
+        "socket": "Latență Socket",
+        "offline": "Offline",
+        "error": "Eroare"
+      },
+      "server": {
+        "full_name": "Nume server",
+        "identification": "ID",
+        "roles": "Roluri",
+        "created": "Creat",
+        "member_count": "Număr membri",
+        "bots_count": "Număr bot-uri",
+        "verification_level": "Nivel verificare",
+        "boosts_count": "Boost-uri",
+        "emoji_count": "Emoji-uri",
+        "sticker_count": "Stickere",
+        "owner": "Proprietar server",
+        "channels": "Canale",
+        "text_channels": "Canale text",
+        "voice_channels": "Canale voice",
+        "locale": "Limbă",
+        "invites_created": "Invitații create",
+        "description": "Descriere server",
+        "no_description": "Fără descriere"
+      },
+      "invite": {
+        "description": "Vrei să îți îmbunătățești serverul cu Lutex? Apasă butonul pentru o experiență unică cu un bot Discord!",
+        "add": "Adaugă acum!"
+      },
+      "invites": {
+        "title": "Urmărit de Lutex",
+        "fake": "Invitații false",
+        "left": "Invitații părăsite",
+        "joined": "Total intrări",
+        "total": "Invitații totale ale [user] în [guild]:",
+        "total1": "Total invitații în [guild]:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "Menționează un utilizator pentru kick",
+        "invalid_permissions": "Nu ai permisiunea să dai kick acestui utilizator",
+        "self_invalid_permissions": "Nu am permisiunea să dau kick",
+        "kicked": "[user] a primit kick | **Motiv**: [reason]",
+        "no_reason": "Niciun motiv specificat"
+      },
+      "ban": {
+        "no_target": "Menționează un utilizator pentru ban",
+        "invalid_permissions": "Nu ai permisiunea să dai ban",
+        "self_invalid_permissions": "Nu am permisiunea să dau ban",
+        "banned": "[user] a primit ban | **Motiv**: [reason]",
+        "no_reason": "Niciun motiv specificat"
+      },
+      "unban": {
+        "no_target": "Menționează un utilizator pentru deblocare",
+        "invalid_permissions": "Nu ai permisiunea să deblochezi",
+        "self_invalid_permissions": "Nu am permisiunea să deblochez",
+        "unbanned": "[user] a fost deblocat",
+        "no_reason": "Niciun motiv specificat",
+        "failed": "Deblocare eșuată pentru [user]",
+        "invalid_user": "ID utilizator invalid"
+      },
+      "mute": {
+        "no_target": "Menționează un utilizator pentru mute",
+        "invalid_permissions": "Nu ai permisiunea să muți",
+        "self_invalid_permissions": "Nu am permisiunea să muți",
+        "muted": "[user] a primit mute | **Motiv**: [reason]",
+        "no_reason": "Niciun motiv specificat",
+        "failed": "Mute eșuat",
+        "self_mute": "Nu-ți poți da mute singur!"
+      },
+      "mute-check": {
+        "not_muted": "[user] nu este mut",
+        "title": "Verificare Mute",
+        "user": "Mutat de",
+        "time": "Timp rămas",
+        "reason": "Motiv",
+        "unlimited": "Nelimitat",
+        "unknown": "Necunoscut",
+        "type": "Tip"
+      },
+      "timeout": {
+        "no_target": "Menționează un utilizator pentru timeout",
+        "invalid_permissions": "Nu ai permisiunea pentru timeout",
+        "self_invalid_permissions": "Nu am permisiunea pentru timeout",
+        "timed_out": "[user] a primit timeout | **Motiv**: [reason]",
+        "no_reason": "Niciun motiv specificat",
+        "failed": "Timeout eșuat",
+        "invalid_time": "Format timp invalid",
+        "long_time": "Timeout-ul trebuie să fie sub 28 de zile"
+      },
+      "nickname": {
+        "no_target": "Menționează un utilizator pentru redenumire",
+        "error": "Eroare la procesare",
+        "changed": [
+          "[user] are acum porecla: [new]!",
+          "[user] se numește acum [new]!",
+          "Porecla lui [user]: [new]",
+          "[user] s-a rebranduit la [new]",
+          "[user] este acum [new]"
+        ],
+        "reset": "Porecla lui [user] a fost resetată",
+        "failed": "Schimbare eșuată. Verifică permisiunile și poziția rolului",
+        "invalid_permissions": "Nu poți schimba porecla lui [user]"
+      },
+      "vkick": {
+        "no_target": "Menționează un utilizator pentru kick din voice",
+        "no_vc": "[user] nu este într-un canal voice",
+        "failed": "Kick eșuat. Verifică permisiunile",
+        "kicked": "[user] a fost dat afară din [channel]",
+        "invalid_permissions": "Nu poți da kick lui [user] din voice",
+        "self_kick": "Nu-ți poți da kick singur! Ieși din canal."
+      },
+      "voice-mute": {
+        "no_target": "Menționează un utilizator pentru mute în voice",
+        "no_vc": "[user] nu este într-un canal voice",
+        "failed": "Mute eșuat. Verifică permisiunile",
+        "muted": "[user] mutat în [channel]",
+        "invalid_permissions": "Nu poți muta în voice",
+        "no_reason": "Niciun motiv specificat",
+        "self_mute": "Nu-ți poți da mute singur!"
+      },
+      "voice-unmute": {
+        "no_target": "Menționează un utilizator pentru unmute în voice",
+        "no_vc": "[user] nu este într-un canal voice",
+        "failed": "Unmute eșuat. Verifică permisiunile",
+        "unmuted": "[user] unmuted în [channel]",
+        "invalid_permissions": "Nu poți unmuta în voice",
+        "no_reason": "Niciun motiv specificat",
+        "self_unmute": "Nu-ți poți da unmute singur!"
+      },
+      "unmute": {
+        "no_target": "Menționează un utilizator pentru unmute",
+        "failed": "Unmute eșuat. Verifică permisiunile",
+        "unmuted": "[user] a fost unmuted",
+        "invalid_permissions": "Nu poți unmuta",
+        "no_reason": "Niciun motiv specificat",
+        "self_unmute": "Nu-ți poți da unmute singur!"
+      },
+      "untimeout": {
+        "no_target": "Menționează un utilizator pentru a înlătura timeout",
+        "invalid_permissions": "Nu ai permisiunea să înlături timeout",
+        "self_invalid_permissions": "Nu am permisiunea să înlătur timeout",
+        "timed_out": "Timeout-ul lui [user] a fost înlăturat",
+        "no_reason": "Niciun motiv specificat",
+        "failed": "Înlăturare timeout eșuată"
+      },
+      "clear": {
+        "nan": "Introdu un număr valid",
+        "clearing": "Șterg mesaje...",
+        "cleared": "[number] mesaje șterse"
+      },
+      "move": {
+        "no_target": "Selectează un utilizator pentru mutare",
+        "wrong_type": "Selectează un canal voice valid",
+        "no_channel": "Canal destinație negăsit",
+        "no_vc": "[user] nu este în voice",
+        "failed": "Mutare eșuată pentru [user] în [channel]. Verifică permisiunile",
+        "sameChannel": "[user] este deja în [channel]",
+        "moved": "[user] mutat în [channel]"
+      },
+      "move_all": {
+        "wrong_type": "Canal voice invalid",
+        "no_from": "Canal sursă negăsit",
+        "no_to": "Canal destinație negăsit",
+        "sameChannel": "Nu poți muta în același canal",
+        "moved": "Membri mutați în [channel]\n> Reușite: [success]\n> Eșuate: [fails]"
+      },
+      "role": {
+        "no_target": "Menționează un utilizator",
+        "highest": "Nu poți atribui roluri mai înalte decât ale tale",
+        "failed": "Modificare roluri eșuată. Verifică permisiunile",
+        "added": "[role] adăugat lui [user]",
+        "removed": "[role] eliminat de la [user]",
+        "no_role": "Selectează roluri de atribuit"
+      },
+      "points_set": {
+        "no_target": "Selectează un membru",
+        "invalid_points": "Valoare puncte invalidă",
+        "set": "Punctele lui [user] setate la [points]"
+      },
+      "points": {
+        "info": "[user] are [points] puncte!",
+        "title": "Pagină",
+        "member": "Membru",
+        "no_points": "Nicio înregistrare de puncte în [guild]",
+        "points": "Puncte",
+        "failed": "Eroare la preluarea punctelor",
+        "nan": "Număr pagină invalid"
+      },
+      "points_inc": {
+        "no_target": "Selectează un membru",
+        "invalid_points": "Valoare puncte invalidă",
+        "set": "Punctele lui [user] au crescut cu [points]"
+      },
+      "points_dec": {
+        "no_target": "Selectează un membru",
+        "invalid_points": "Valoare puncte invalidă",
+        "set": "Punctele lui [user] au scăzut cu [points]"
+      },
+      "points_reset": {
+        "reset": "Punctele lui [user] au fost resetate",
+        "title": "Resetare Puncte",
+        "cancel": "Anulează",
+        "confirm": "Confirmă",
+        "description": "Sigur vrei să resetezi TOATE punctele? Acțiunea este ireversibilă!",
+        "not_same": "Nu ai inițiat această comandă",
+        "global_reset": "[count] membri resetați"
+      },
+      "lock": {
+        "failed": "Blocare eșuată pentru [role] în [channel]. Verifică permisiunile",
+        "success": "[role] blocat în [channel]"
+      },
+      "unlock": {
+        "failed": "Deblocare eșuată pentru [role] în [channel]. Verifică permisiunile",
+        "success": "[role] deblocat în [channel]"
+      },
+      "hide": {
+        "failed": "Ascundere eșuată pentru [channel] față de [role]. Verifică permisiunile",
+        "success": "[channel] ascuns de [role]"
+      },
+      "show": {
+        "failed": "Afișare eșuată pentru [channel] către [role]. Verifică permisiunile",
+        "success": "[channel] vizibil pentru [role]"
+      },
+      "slowmode": {
+        "reset": "Slowmode dezactivat",
+        "failed": "Setare slowmode eșuată. Verifică permisiunile",
+        "set": "Slowmode setat la [time]"
+      },
+      "warn": {
+        "no_target": "Menționează un utilizator",
+        "no_reason": "Specifică un motiv",
+        "title": "Ai primit un avertisment!",
+        "by": "De la",
+        "date": "Dată",
+        "reason": "Motiv",
+        "content": "Salut [user], ai primit un avertisment!",
+        "warned": "[user] avertizat!",
+        "invalid_permissions": "Nu poți avertiza pe [user]",
+        "reason_too_long": "Motiv prea lung",
+        "self_warn": "Nu-ți poți da avertisment singur",
+        "bots": "Nu poți avertiza bot-uri"
+      },
+      "warn-remove": {
+        "removed": "[number] avertismente eliminate"
+      },
+      "warnings": {
+        "nan": "Număr pagină invalid",
+        "no_warnings": "Niciun avertisment în [guild]",
+        "no_warnings_user": "[user] nu are avertismente",
+        "title": "Avertismente",
+        "by": "De la",
+        "to": "Utilizator",
+        "no_target": "Utilizator menționat invalid",
+        "not_same_user": "Nu ai inițiat această comandă"
+      },
+      "roles": {
+        "title": "Pagină",
+        "members": "Membri"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "XP Total",
+        "rank": "Rang",
+        "error": "Eroare la preluarea rangului",
+        "nobots": "Bot-urile nu au profil public"
+      },
+      "top": {
+        "title": "Clasament",
+        "text": "XP Text",
+        "voice": "XP Voice",
+        "xp": "XP",
+        "no_record": "Nicio înregistrare XP"
+      },
+      "xp_add": {
+        "no_target": "Menționează un membru",
+        "invalid_type": "Selectează tip: [types]",
+        "invalid_xp": "Valoare XP invalidă",
+        "added": "+[xp] XP adăugat lui [member]"
+      },
+      "xp_remove": {
+        "no_target": "Menționează un membru",
+        "invalid_type": "Selectează tip: [types]",
+        "invalid_xp": "Valoare XP invalidă",
+        "added": "-[xp] XP eliminat de la [member]"
+      },
+      "xp_set": {
+        "no_target": "Menționează un membru",
+        "invalid_type": "Selectează tip: [types]",
+        "invalid_xp": "Valoare XP invalidă",
+        "added": "XP-ul lui [member] setat la [xp]"
+      },
+      "xp_reset": {
+        "reseted": "XP-ul lui [member] a fost resetat",
+        "title": "Atenție!",
+        "description": "Acest lucru va reseta PERMANENT tot XP-ul. Confirmă mai jos:",
+        "reset": "Resetează",
+        "invalid_type": "Selectează tip: [types]",
+        "reset_server": "[count] membri resetați",
+        "not_allowed": "Acțiune nepermisă"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Jurnal Audit",
+    "global": {
+      "changes": "Modificări",
+      "old": "Valoare veche",
+      "new": "Valoare nouă",
+      "channel": {
+        "name": "Nume canal",
+        "id": "ID canal",
+        "parent": "Categorie",
+        "parentId": "ID categorie",
+        "unknown": "Necunoscut",
+        "perms": {
+          "title": "Permisiuni",
+          "desc": "Permisiuni totale",
+          "allow": "Permis",
+          "deny": "Interzis"
+        },
+        "type": "Tip canal",
+        "types": {
+          "0": "Text",
+          "1": "DM",
+          "2": "Voice",
+          "3": "Grup DM",
+          "4": "Categorie",
+          "5": "Anunț",
+          "10": "Fir anunț",
+          "11": "Fir public",
+          "12": "Fir privat",
+          "13": "Stage",
+          "14": "Director",
+          "15": "Forum",
+          "16": "Media"
+        }
+      },
+      "perms": {
+        "no-data": "Fără date",
+        "changed-for": "Țintă",
+        "tg-channel": "Canal",
+        "allowed": "Permis",
+        "old-perms": "Permisiuni anterioare",
+        "new-perms": "Permisiuni noi",
+        "deny": "Interzis",
+        "allow": "Permis"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Server actualizat",
+        "description": "Setările serverului au fost modificate"
+      },
+      "channel_create": {
+        "title": "Canal creat",
+        "description": "Un nou canal a fost creat"
+      },
+      "channel_update": {
+        "title": "Canal actualizat",
+        "description": "Setările canalului au fost schimbate"
+      },
+      "channel_delete": {
+        "title": "Canal șters",
+        "description": "Canalul a fost șters"
+      },
+      "channel_overwrite_create": {
+        "title": "Permisiune adăugată",
+        "description": "A fost creată o permisiune pentru canal"
+      },
+      "channel_overwrite_update": {
+        "title": "Permisiune actualizată",
+        "description": "Permisiunea canalului a fost modificată"
+      },
+      "channel_overwrite_delete": {
+        "title": "Permisiune ștearsă",
+        "description": "Permisiunea a fost eliminată"
+      },
+      "member_kick": {
+        "title": "Membru dat afară",
+        "description": "Membru eliminat din server"
+      },
+      "member_join": {
+        "title": "Membru nou",
+        "description": "Un membru nou a intrat"
+      },
+      "member_leave": {
+        "title": "Membru părăsit",
+        "description": "Membru a părăsit serverul"
+      },
+      "member_prune": {
+        "title": "Membri inactivi eliminați",
+        "description": "Membri inactivi au fost eliminați"
+      },
+      "member_ban_add": {
+        "title": "Membru banat",
+        "description": "Membru a primit ban"
+      },
+      "member_ban_remove": {
+        "title": "Ban înlăturat",
+        "description": "Banul a fost eliminat"
+      },
+      "member_update": {
+        "title": "Membru actualizat",
+        "description": "Detalii membru schimbate"
+      },
+      "member_role_update": {
+        "title": "Roluri actualizate",
+        "description": "Rolurile membrului au fost modificate"
+      },
+      "member_move": {
+        "title": "Membru mutat",
+        "description": "Mutat între canale voice"
+      },
+      "member_vc_join": {
+        "title": "Intrare voice",
+        "description": "A intrat într-un canal voice"
+      },
+      "member_vc_leave": {
+        "title": "Ieșire voice",
+        "description": "A părăsit un canal voice"
+      },
+      "bot_add": {
+        "title": "Bot adăugat",
+        "description": "Un nou bot a fost adăugat"
+      },
+      "role_create": {
+        "title": "Rol creat",
+        "description": "Un rol nou a fost creat"
+      },
+      "role_update": {
+        "title": "Rol actualizat",
+        "description": "Setările rolului au fost schimbate"
+      },
+      "role_delete": {
+        "title": "Rol șters",
+        "description": "Rolul a fost șters"
+      },
+      "invite_create": {
+        "title": "Invitație creată",
+        "description": "O nouă invitație a fost generată"
+      },
+      "invite_update": {
+        "title": "Invitație actualizată",
+        "description": "Setările invitației au fost modificate"
+      },
+      "invite_delete": {
+        "title": "Invitație ștearsă",
+        "description": "Invitația a fost ștearsă"
+      },
+      "webhook_create": {
+        "title": "Webhook creat",
+        "description": "Un nou webhook a fost adăugat"
+      },
+      "webhook_update": {
+        "title": "Webhook actualizat",
+        "description": "Setările webhook-ului au fost schimbate"
+      },
+      "webhook_delete": {
+        "title": "Webhook șters",
+        "description": "Webhook-ul a fost șters"
+      },
+      "emoji_create": {
+        "title": "Emoji adăugat",
+        "description": "Un nou emoji a fost creat"
+      },
+      "emoji_update": {
+        "title": "Emoji actualizat",
+        "description": "Emoji-ul a fost modificat"
+      },
+      "emoji_delete": {
+        "title": "Emoji șters",
+        "description": "Emoji-ul a fost șters"
+      },
+      "message_delete": {
+        "title": "Mesaj șters",
+        "description": "Un mesaj a fost șters"
+      },
+      "message_bulk_delete": {
+        "title": "Ștergere în masă",
+        "description": "Mai multe mesaje au fost șterse"
+      },
+      "message_pin": {
+        "title": "Mesaj fixat",
+        "description": "Un mesaj a fost fixat"
+      },
+      "message_unpin": {
+        "title": "Mesaj dezlipit",
+        "description": "Mesajul fixat a fost eliminat"
+      },
+      "sticker_create": {
+        "title": "Sticker adăugat",
+        "description": "Un nou sticker a fost creat"
+      },
+      "sticker_update": {
+        "title": "Sticker actualizat",
+        "description": "Sticker-ul a fost modificat"
+      },
+      "sticker_delete": {
+        "title": "Sticker șters",
+        "description": "Sticker-ul a fost șters"
+      },
+      "thread_create": {
+        "title": "Fir creat",
+        "description": "Un nou fir a fost început"
+      },
+      "thread_update": {
+        "title": "Fir actualizat",
+        "description": "Setările firului au fost schimbate"
+      },
+      "thread_delete": {
+        "title": "Fir șters",
+        "description": "Firul a fost șters"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Utilizator",
+        "globalName": "Nume global",
+        "id": "ID utilizator",
+        "creationDate": "Cont creat",
+        "reason": "Motiv",
+        "joinedDate": "Aderare server"
+      },
+      "member_join": {
+        "member": "Membru",
+        "created_date": "Dată aderare Discord",
+        "display": "Nume afișat",
+        "count": "Membru #"
+      },
+      "member_leave": {
+        "member": "Membru",
+        "created_date": "Dată aderare Discord",
+        "joined_date": "Dată aderare server",
+        "display": "Nume afișat",
+        "count": "Total membri"
+      },
+      "member_prune": {
+        "removed": "Utilizatori eliminați",
+        "days": "Zile prag"
+      },
+      "member_update": {
+        "target": "Membru actualizat"
+      },
+      "member_roles_update": {
+        "user_updated": "Membru",
+        "added_roles": "Roluri adăugate",
+        "removed_roles": "Roluri eliminate"
+      },
+      "member_vc_join": {
+        "joined_channel": "Canal",
+        "user": "Utilizator"
+      },
+      "member_vc_leave": {
+        "left_channel": "Canal",
+        "user": "Utilizator"
+      },
+      "member_vc_move": {
+        "oldChannel": "De la",
+        "newChannel": "La",
+        "user": "Utilizator"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Adăugat de"
+      },
+      "role_create": {
+        "role": "Rol",
+        "name": "Nume",
+        "id": "ID",
+        "color": "Culoare",
+        "permissions": "Permisiuni"
+      },
+      "invite_create": {
+        "code": "Cod",
+        "channel": "Canal",
+        "maxAge": "Expirare",
+        "maxUses": "Utilizări maxime",
+        "temporary": "Temporar",
+        "inviter": "Creator"
+      },
+      "webhook_create": {
+        "id": "ID",
+        "channel": "Canal",
+        "name": "Nume"
+      },
+      "emoji_create": {
+        "emoji": "Emoji",
+        "id": "ID",
+        "name": "Nume"
+      },
+      "message_delete": {
+        "content": "Conținut",
+        "noembeds": "Embed-uri",
+        "noattach": "Atașamente",
+        "channel": "Canal"
+      },
+      "message_bulk_delete": {
+        "channel": "Canal",
+        "number": "Mesaje șterse"
+      },
+      "message_pin": {
+        "message": "Mesaj",
+        "channel": "Canal",
+        "by": "Autor",
+        "link": "Link"
+      },
+      "sticker_create": {
+        "name": "Nume",
+        "id": "ID",
+        "description": "Descriere"
+      },
+      "thread_create": {
+        "name": "Nume",
+        "parent": "Canal părinte",
+        "id": "ID"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Canal blocat din cauza activității de raid",
+      "channel-locked-duration": "Se deblochează în [duration]",
+      "channel-unlocked": "Canal deblocat"
+    }
+  },
+  "leveling": {
+    "minutes": "minute",
+    "from": "De la"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Limbaj interzis",
+      "warn": "Cuvinte interzise"
+    },
+    "spam": {
+      "new_cooldown": "Cooldown canal setat la: ",
+      "seconds": "secunde"
+    },
+    "dupli_text": {
+      "warn": "Text duplicat"
+    },
+    "dupli_message": {
+      "warn": "Mesaj duplicat"
+    },
+    "spammed_caps": {
+      "warn": "Majuscule excesive"
+    },
+    "spammed_emoji": {
+      "warn": "Emoji-uri excesive"
+    },
+    "mass_mention": {
+      "warn": "Mențiuni în masă"
+    },
+    "long_messages": {
+      "warn": "Mesaj lung"
+    },
+    "links": {
+      "warn": "Link-uri postate"
+    },
+    "invites": {
+      "warn": "Invitații postate"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] a folosit [limit] din limita [type] ([usage] rămase)",
+        "exceeded": "[user] a depășit limita [type]",
+        "recovered": "Acțiune anulată",
+        "punished": "[user] a fost pedepsit"
+      },
+      "noTime": "Nicio limită de timp setată"
+    },
+    "ban": {
+      "reason": "Limită ban depășită"
+    },
+    "kick": {
+      "reason": "Limită kick depășită"
+    },
+    "role_create": {
+      "reason": "Limită creare roluri"
+    },
+    "role_update": {
+      "reason": "Limită actualizare roluri"
+    },
+    "role_delete": {
+      "reason": "Limită ștergere roluri"
+    },
+    "dangerous_role": {
+      "reason": "Limită roluri periculoase"
+    },
+    "channel_delete": {
+      "reason": "Limită ștergere canale"
+    },
+    "channel_create": {
+      "reason": "Limită creare canale"
+    },
+    "channel_update": {
+      "reason": "Limită actualizare canale"
+    },
+    "guild_name": {
+      "reason": "Limită schimbări nume server"
+    },
+    "guild_icon": {
+      "reason": "Limită schimbări icon server"
+    },
+    "member_prune": {
+      "reason": "Limită eliminare membri inactivi"
+    },
+    "vanity": {
+      "reason": "Limită schimbări Vanity"
+    },
+    "emoji_delete": {
+      "reason": "Limită ștergere emoji"
+    },
+    "emoji_create": {
+      "reason": "Limită creare emoji"
+    },
+    "emoji_update": {
+      "reason": "Limită actualizare emoji"
+    },
+    "invite_delete": {
+      "reason": "Limită creare invitații"
+    },
+    "bot_add": {
+      "reason": "Limită adăugare bot-uri"
+    },
+    "member_dangerous": {
+      "reason": "Atribuire rol periculos"
+    },
+    "message_pin": {
+      "reason": "Limită fixare mesaje"
+    },
+    "message_unpin": {
+      "reason": "Limită dezlipire mesaje"
+    }
+  }
+}

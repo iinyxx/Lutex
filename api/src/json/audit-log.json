@@ -1,0 +1,296 @@
+[
+    {
+        "type": "guild_update",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "channel_create",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "channel_update",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "channel_delete",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "channel_overwrite_create",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "channel_overwrite_update",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "channel_overwrite_delete",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_join",
+        "channels": false,
+        "roles": false,
+        "executor": false,
+        "enabled": true
+    },
+    {
+        "type": "member_leave",
+        "channels": false,
+        "roles": false,
+        "executor": false,
+        "enabled": true
+    }, 
+    {
+        "type": "member_nickname",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_kick",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_prune",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_ban_add",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_ban_remove",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_update",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_role_update",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_move",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_vc_join",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "member_vc_leave",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "bot_add",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "role_create",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "role_update",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "role_delete",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "invite_create",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "invite_update",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "invite_delete",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "webhook_create",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "webhook_update",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "webhook_delete",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "emoji_create",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "emoji_update",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "emoji_delete",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "message_delete",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "message_bulk_delete",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "message_pin",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "message_unpin",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "sticker_create",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "sticker_update",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "sticker_delete",
+        "channels": false,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "thread_create",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "thread_update",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    },
+    {
+        "type": "thread_delete",
+        "channels": true,
+        "roles": true,
+        "executor": true,
+        "enabled": true
+    }
+]

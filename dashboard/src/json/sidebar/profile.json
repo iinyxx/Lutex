@@ -1,0 +1,18 @@
+[
+    {
+        "show": false,
+        "label": "overview",
+        "pages": [
+            {
+                "page": "dashboard",
+                "label": "overview",
+                "icon": "squares-grid"
+            },
+            {
+                "page": "dashboard/settings",
+                "label": "customization",
+                "icon": "cog"
+            }
+        ]
+    }
+]

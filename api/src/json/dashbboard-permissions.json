@@ -1,0 +1,58 @@
+[
+    {
+        "page": "setup",
+        "enabled": true
+    },
+    {
+        "page": "commands",
+        "enabled": true
+    },
+    {
+        "page": "dashperms",
+        "enabled": false
+    },
+    {
+        "page": "subscriptions",
+        "enabled": true
+    },
+    {
+        "page": "welcomerandgoodbye",
+        "enabled": true
+    },
+    {
+        "page": "autoroles",
+        "enabled": true
+    },
+    {
+        "page": "assignableroles",
+        "enabled": true
+    },
+    {
+        "page": "audit-logs",
+        "enabled": true
+    },
+    {
+        "page": "auto-responder",
+        "enabled": true
+    },
+    {
+        "page": "embeds",
+        "enabled": true
+    },
+    {
+        "page": "protection",
+        "enabled": false
+    },
+    {
+        "page": "anti-raid",
+        "enabled": true
+    },
+    {
+        "page": "leveling",
+        "enabled": true
+    },
+    {
+        "page": "automod",
+        "enabled": true
+    }
+]

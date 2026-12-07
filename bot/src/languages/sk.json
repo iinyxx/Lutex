@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Odkaz",
+    "timeoutMessages": [
+      "Hej, spomaľ! Skús ten príkaz znova",
+      "Počkaj chvíľu! Môžeš to skúsiť znova",
+      "Vydrž! Za chvíľu to bude možné"
+    ],
+    "warning": {
+      "content": "Ahoj [user], Dostal si varovanie!",
+      "issuer": "Vydal",
+      "date": "Dátum",
+      "reason": "Dôvod"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Spomenuli ste ma?",
+        "description": "Ahoj! Môj prefix pre tento server je [prefix]\n:pushpin: Ak potrebuješ pomoc, pripoj sa na náš support server pomocou tlačidla nižšie"
+      },
+      "button": {
+        "invite": "Pridaj ma",
+        "support": "Support Server",
+        "dashboard": "Nastavenia"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Tento príkaz je dostupný len na serveroch. Skús to znova na serveri.",
+        "Prepáč! Tento príkaz funguje len na serveroch, nie v DM.",
+        "Kvôli bezpečnosti je tento príkaz dostupný výhradne na serveroch."
+      ],
+      "command_not_found": [
+        "Tento príkaz neexistuje. Skontroluj pravopis alebo pozri help menu.",
+        "Hups! Tento príkaz sme nenašli. Ak si myslíš, že je to chyba, kontaktuj support.",
+        "Príkaz nebol rozpoznaný. Skontroluj syntax alebo dostupné príkazy.",
+        "Príkaz je nedostupný. Pozri si zoznam príkazov pre platné možnosti.",
+        "Príkaz sa nenašiel. Možno ho vývojári práve aktualizujú."
+      ],
+      "plugin_not_enabled": [
+        "Tento plugin je vypnutý. Môžeš ho zapnúť na {link}.",
+        "Funkcia nedostupná! Na použitie príkazu zapni plugin cez {link}.",
+        "Táto funkcia vyžaduje aktivovaný plugin. Zapni ho na {link}."
+      ],
+      "command_disabled": [
+        "Tento príkaz bol zakázaný vlastníkmi servera.",
+        "Administrátori servera tento príkaz vypnuli.",
+        "Táto funkcia je dočasne vypnutá. Ak je to chyba, kontaktuj admina.",
+        "Prístup zamietnutý! Tento príkaz bol manuálne vypnutý."
+      ],
+      "has_no_enabled_role": [
+        "Nemáš potrebnú rolu pre tento príkaz.",
+        "Nemáš oprávnenie! Príkaz je obmedzený pre špecifické role.",
+        "Tvoje role ti nedávajú prístup k tomuto príkazu.",
+        "Tento príkaz je dostupný len pre určené role."
+      ],
+      "has_disabled_role": [
+        "Prístup zamietnutý! Tvoja rola nemá oprávnenie na tento príkaz.",
+        "Nemáš oprávnenie kvôli obmedzeniam role.",
+        "Tvoja rola nemá potrebné oprávnenia pre tento príkaz.",
+        "Tvoja rola ti zakazuje použiť tento príkaz."
+      ],
+      "no_permission": [
+        "Nemáš potrebné oprávnenia pre tento príkaz.",
+        "Prístup zamietnutý! Chýbajú ti oprávnenia."
+      ],
+      "not_enabled_channel": [
+        "Tento príkaz nie je povolený v tomto kanáli.",
+        "Tento kanál nepodporuje tento príkaz.",
+        "Príkaz nie je povolený v aktuálnom kanáli."
+      ],
+      "disabled_channel": [
+        "Tento príkaz je v tomto kanáli zakázaný.",
+        "Nastavenia kanála blokujú tento príkaz.",
+        "Príkaz je pre tento kanál vypnutý."
+      ],
+      "button_not_found": "Tlačidlo, na ktoré si klikol, už nie je dostupné. Mohlo byť aktualizované alebo odstránené."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Vyzeráš skvele!",
+          "Názov aktualizovaný!",
+          "Nový štýl!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Potrebuješ pomoc? Tu sme pre teba!",
+          "Neboj sa, pomôžeme ti!",
+          "Radi ti pomôžeme!"
+        ],
+        "helpDescription": "Tu sú užitočné zdroje, ktoré ti môžu pomôcť!",
+        "helpLinksDash": "Prejdi do nastavení a všetko si uprav",
+        "helpLinksCommands": "Zaujíma ťa, čo vieme? Pozri si zoznam príkazov tu",
+        "helpLinksSupport": "Hľadáš odpovede? Náš support ti pomôže"
+      },
+      "banner": {
+        "no_banner": "Žiadny banner"
+      },
+      "user": {
+        "username": "Používateľské meno",
+        "globalname": "Zobrazované meno",
+        "id": "ID",
+        "nickname": "Prezývka",
+        "roles": "Počet rolí",
+        "joined_discord": "Pripojený k Discordu",
+        "joined_server": "Pripojený k serveru",
+        "acknowledgements": {
+          "title": "Oprávnenia",
+          "member": "Člen",
+          "moderator": "Moderátor",
+          "manager": "Manažér",
+          "admin": "Admin",
+          "owner": "Vlastník"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Odozva bota",
+        "api": "Odozva API",
+        "database": "Odozva databázy",
+        "socket": "Odozva socketu",
+        "offline": "Offline",
+        "error": "Chyba"
+      },
+      "server": {
+        "full_name": "Názov servera",
+        "identification": "ID",
+        "roles": "Role",
+        "created": "Vytvorené",
+        "member_count": "Počet členov",
+        "bots_count": "Počet botov",
+        "verification_level": "Úroveň overenia",
+        "boosts_count": "Počet boostov",
+        "emoji_count": "Počet emoji",
+        "sticker_count": "Počet stickerov",
+        "owner": "Vlastník servera",
+        "channels": "Kanály",
+        "text_channels": "Textové kanály",
+        "voice_channels": "Hlasové kanály",
+        "locale": "Jazyk",
+        "invites_created": "Vytvorené pozvánky",
+        "description": "Popis servera",
+        "no_description": "Žiadny popis"
+      },
+      "invite": {
+        "description": "Chceš posunúť svoj server na vyššiu úroveň s Lutexom? Klikni na tlačidlo nižšie a zažij jedinečný zážitok s botom!",
+        "add": "Pridaj teraz!"
+      },
+      "invites": {
+        "title": "Sledované Lutexom",
+        "fake": "Falošné pozvánky",
+        "left": "Odišlé pozvánky",
+        "joined": "Celkové pripojenia",
+        "total": "[user] má celkovo pozvánok na [guild]:",
+        "total1": "Celkové pozvánky na [guild]:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš vyhodiť",
+        "invalid_permissions": "Nemáš oprávnenie vyhodiť tohto používateľa",
+        "self_invalid_permissions": "Nemám oprávnenie vyhodiť tohto používateľa",
+        "kicked": "[user] bol vyhodený | **Dôvod**: [reason]",
+        "no_reason": "Nebol uvedený dôvod"
+      },
+      "ban": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš zablokovať",
+        "invalid_permissions": "Nemáš oprávnenie zablokovať tohto používateľa",
+        "self_invalid_permissions": "Nemám oprávnenie zablokovať tohto používateľa",
+        "banned": "[user] bol zablokovaný | **Dôvod**: [reason]",
+        "no_reason": "Nebol uvedený dôvod"
+      },
+      "unban": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš odblokovať",
+        "invalid_permissions": "Nemáš oprávnenie odblokovať tohto používateľa",
+        "self_invalid_permissions": "Nemám oprávnenie odblokovať tohto používateľa",
+        "unbanned": "[user] bol odblokovaný",
+        "no_reason": "Nebol uvedený dôvod",
+        "failed": "Nepodarilo sa odblokovať [user]",
+        "invalid_user": "Neplatné ID používateľa"
+      },
+      "mute": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš umlčať",
+        "invalid_permissions": "Nemáš oprávnenie umlčať tohto používateľa",
+        "self_invalid_permissions": "Nemám oprávnenie umlčať tohto používateľa",
+        "muted": "[user] bol umlčaný | **Dôvod**: [reason]",
+        "no_reason": "Nebol uvedený dôvod",
+        "failed": "Nepodarilo sa umlčať používateľa",
+        "self_mute": "Nemôžeš umlčať sám seba!"
+      },
+      "mute-check": {
+        "not_muted": "[user] nie je umlčaný",
+        "title": "Kontrola umlčania",
+        "user": "Umlčal",
+        "time": "Zostávajúci čas",
+        "reason": "Dôvod",
+        "unlimited": "Neobmedzené",
+        "unknown": "Neznáme",
+        "type": "Typ"
+      },
+      "timeout": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš timeoutnúť",
+        "invalid_permissions": "Nemáš oprávnenie timeoutnúť tohto používateľa",
+        "self_invalid_permissions": "Nemám oprávnenie timeoutnúť tohto používateľa",
+        "timed_out": "[user] bol timeoutnutý | **Dôvod**: [reason]",
+        "no_reason": "Nebol uvedený dôvod",
+        "failed": "Nepodarilo sa timeoutnúť používateľa",
+        "invalid_time": "Neplatný formát času",
+        "long_time": "Trvanie timeoutu musí byť kratšie ako 28 dní"
+      },
+      "nickname": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš premenovať",
+        "error": "Chyba pri spracovaní",
+        "changed": [
+          "[user] má novú prezývku: [new]!",
+          "[user] sa teraz volá [new]!",
+          "Nová prezývka [user]: [new]",
+          "[user] sa premenoval na [new]",
+          "[user] je teraz [new]"
+        ],
+        "reset": "Prezývka [user] bola resetovaná",
+        "failed": "Zmena prezývky zlyhala. Skontroluj moje oprávnenia a pozíciu role",
+        "invalid_permissions": "Nemôžeš zmeniť prezývku [user]"
+      },
+      "vkick": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš vyhodiť z hlasového kanála",
+        "no_vc": "[user] nie je v hlasovom kanáli",
+        "failed": "Nepodarilo sa vyhodiť z hlasového kanála. Skontroluj oprávnenia",
+        "kicked": "[user] vyhodený z [channel]",
+        "invalid_permissions": "Nemôžeš vyhodiť [user] z hlasového kanála",
+        "self_kick": "Nemôžeš vyhodiť sám seba! Jednoducho opusti kanál."
+      },
+      "voice-mute": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš umlčať v hlasovom kanáli",
+        "no_vc": "[user] nie je v hlasovom kanáli",
+        "failed": "Nepodarilo sa umlčať. Skontroluj oprávnenia",
+        "muted": "[user] umlčaný v [channel]",
+        "invalid_permissions": "Nemôžeš umlčať [user] v hlasovom kanáli",
+        "no_reason": "Nebol uvedený dôvod",
+        "self_mute": "Nemôžeš umlčať sám seba!"
+      },
+      "voice-unmute": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš odmlčať",
+        "no_vc": "[user] nie je v hlasovom kanáli",
+        "failed": "Nepodarilo sa odmlčať. Skontroluj oprávnenia",
+        "unmuted": "[user] odmlčaný v [channel]",
+        "invalid_permissions": "Nemôžeš odmlčať [user] v hlasovom kanáli",
+        "no_reason": "Nebol uvedený dôvod",
+        "self_unmute": "Nemôžeš odmlčať sám seba!"
+      },
+      "unmute": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš odmlčať",
+        "failed": "Nepodarilo sa odmlčať. Skontroluj oprávnenia",
+        "unmuted": "[user] bol odmlčaný",
+        "invalid_permissions": "Nemôžeš odmlčať [user]",
+        "no_reason": "Nebol uvedený dôvod",
+        "self_unmute": "Nemôžeš odmlčať sám seba!"
+      },
+      "untimeout": {
+        "no_target": "Ozvi sa používateľovi, ktorého chceš odtimeoutnúť",
+        "invalid_permissions": "Nemáš oprávnenie na odtimeoutnutie",
+        "self_invalid_permissions": "Nemám oprávnenie na odtimeoutnutie",
+        "timed_out": "Timeout [user] bol zrušený",
+        "no_reason": "Nebol uvedený dôvod",
+        "failed": "Nepodarilo sa odtimeoutnúť používateľa"
+      },
+      "clear": {
+        "nan": "Zadaj platné číslo",
+        "clearing": "Mažem správy...",
+        "cleared": "[number] správ zmazaných"
+      },
+      "move": {
+        "no_target": "Vyber používateľa na presun",
+        "wrong_type": "Vyber platný hlasový kanál",
+        "no_channel": "Cieľový kanál nebol nájdený",
+        "no_vc": "[user] nie je v hlasovom kanáli",
+        "failed": "Nepodarilo sa presunúť [user] do [channel]. Skontroluj oprávnenia",
+        "sameChannel": "[user] už je v [channel]",
+        "moved": "[user] presunutý do [channel]"
+      },
+      "move_all": {
+        "wrong_type": "Neplatný hlasový kanál",
+        "no_from": "Zdrojový kanál nebol nájdený",
+        "no_to": "Cieľový kanál nebol nájdený",
+        "sameChannel": "Nemôžeš presunúť do toho istého kanála",
+        "moved": "Členovia presunutí do [channel]\n> Úspech: [success]\n> Zlyhanie: [fails]"
+      },
+      "role": {
+        "no_target": "Ozvi sa používateľovi",
+        "highest": "Nemôžeš priradiť vyššie role ako máš sám",
+        "failed": "Zlyhalo upravovanie rolí. Skontroluj oprávnenia",
+        "added": "Rola [role] priradená [user]",
+        "removed": "Rola [role] odobraná [user]",
+        "no_role": "Vyber role na priradenie"
+      },
+      "points_set": {
+        "no_target": "Vyber člena",
+        "invalid_points": "Neplatná hodnota bodov",
+        "set": "Body [user] nastavené na [points]"
+      },
+      "points": {
+        "info": "[user] má [points] bodov!",
+        "title": "Stránka",
+        "member": "Člen",
+        "no_points": "Na [guild] nie sú žiadne body",
+        "points": "Body",
+        "failed": "Nepodarilo sa načítať dáta",
+        "nan": "Neplatné číslo stránky"
+      },
+      "points_inc": {
+        "no_target": "Vyber člena",
+        "invalid_points": "Neplatná hodnota bodov",
+        "set": "Body [user] zvýšené o [points]"
+      },
+      "points_dec": {
+        "no_target": "Vyber člena",
+        "invalid_points": "Neplatná hodnota bodov",
+        "set": "Body [user] znížené o [points]"
+      },
+      "points_reset": {
+        "reset": "Body [user] resetované",
+        "title": "Varovanie!",
+        "description": "Naozaj chceš resetovať VŠETKY body? Toto sa nedá vrátiť!",
+        "cancel": "Zrušiť",
+        "confirm": "Potvrdiť",
+        "not_same": "Nespustil si tento príkaz",
+        "global_reset": "[count] členov resetovaných"
+      },
+      "lock": {
+        "failed": "Nepodarilo sa zamknúť [role] v [channel]. Skontroluj oprávnenia",
+        "success": "[role] zamknutá v [channel]"
+      },
+      "unlock": {
+        "failed": "Nepodarilo sa odomknúť [role] v [channel]. Skontroluj oprávnenia",
+        "success": "[role] odomknutá v [channel]"
+      },
+      "hide": {
+        "failed": "Nepodarilo sa skryť [channel] pre [role]. Skontroluj oprávnenia",
+        "success": "[channel] skrytý pre [role]"
+      },
+      "show": {
+        "failed": "Nepodarilo sa zobraziť [channel] pre [role]. Skontroluj oprávnenia",
+        "success": "[channel] viditeľný pre [role]"
+      },
+      "slowmode": {
+        "reset": "Slowmode vypnutý",
+        "failed": "Nepodarilo sa nastaviť slowmode. Skontroluj oprávnenia",
+        "set": "Slowmode nastavený na [time]"
+      },
+      "warn": {
+        "no_target": "Ozvi sa používateľovi",
+        "no_reason": "Uveď dôvod",
+        "title": "Dostal si varovanie!",
+        "by": "Vydal",
+        "date": "Dátum",
+        "reason": "Dôvod",
+        "content": "Ahoj [user], dostal si varovanie!",
+        "warned": "[user] varovaný!",
+        "invalid_permissions": "Nemôžeš varovať [user]",
+        "reason_too_long": "Dôvod je príliš dlhý",
+        "self_warn": "Nemôžeš varovať sám seba",
+        "bots": "Nemôžeš varovať botov"
+      },
+      "warn-remove": {
+        "removed": "[number] varovaní odstránených"
+      },
+      "warnings": {
+        "nan": "Neplatné číslo stránky",
+        "no_warnings": "Na [guild] nie sú žiadne varovania",
+        "no_warnings_user": "[user] nemá žiadne varovania",
+        "title": "Varovania",
+        "by": "Vydal",
+        "to": "Používateľ",
+        "no_target": "Neplatný používateľ",
+        "not_same_user": "Nespustil si tento príkaz"
+      },
+      "roles": {
+        "title": "Stránka",
+        "members": "Členovia"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "Celkové XP",
+        "rank": "Poradie",
+        "error": "Chyba pri načítaní poradia",
+        "nobots": "Boty nemajú verejné profily"
+      },
+      "top": {
+        "title": "Rebríček",
+        "text": "Textové XP",
+        "voice": "Hlasové XP",
+        "xp": "XP",
+        "no_record": "Žiadne dáta o XP"
+      },
+      "xp_add": {
+        "no_target": "Ozvi sa členovi",
+        "invalid_type": "Vyber typ: [types]",
+        "invalid_xp": "Neplatné XP",
+        "added": "+[xp] XP pre [member]"
+      },
+      "xp_remove": {
+        "no_target": "Ozvi sa členovi",
+        "invalid_type": "Vyber typ: [types]",
+        "invalid_xp": "Neplatné XP",
+        "added": "-[xp] XP od [member]"
+      },
+      "xp_set": {
+        "no_target": "Ozvi sa členovi",
+        "invalid_type": "Vyber typ: [types]",
+        "invalid_xp": "Neplatné XP",
+        "added": "XP [member] nastavené na [xp]"
+      },
+      "xp_reset": {
+        "reseted": "XP [member] resetované",
+        "title": "Varovanie!",
+        "description": "Toto NAVŽDY resetuje VŠETKY XP. Potvrď nižšie:",
+        "reset": "Resetovať",
+        "invalid_type": "Vyber typ: [types]",
+        "reset_server": "[count] členov resetovaných",
+        "not_allowed": "Akcia nepovolená"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Záznamy auditu",
+    "global": {
+      "changes": "Zmeny",
+      "old": "Stará hodnota",
+      "new": "Nová hodnota",
+      "channel": {
+        "name": "Názov kanála",
+        "id": "ID kanála",
+        "parent": "Kategória",
+        "parentId": "ID kategórie",
+        "unknown": "Neznáme",
+        "perms": {
+          "title": "Oprávnenia",
+          "desc": "Celkové oprávnenia",
+          "allow": "Povolené",
+          "deny": "Zakázané"
+        },
+        "type": "Typ kanála",
+        "types": {
+          "0": "Textový",
+          "1": "DM",
+          "2": "Hlasový",
+          "3": "Skupinový DM",
+          "4": "Kategória",
+          "5": "Oznamovací",
+          "10": "Oznamovací thread",
+          "11": "Verejný thread",
+          "12": "Súkromný thread",
+          "13": "Stage",
+          "14": "Adresár",
+          "15": "Fórum",
+          "16": "Médiá"
+        }
+      },
+      "perms": {
+        "no-data": "Žiadne dáta",
+        "changed-for": "Cieľ",
+        "tg-channel": "Kanál",
+        "allowed": "Povolené",
+        "old-perms": "Predchádzajúce oprávnenia",
+        "new-perms": "Nové oprávnenia",
+        "deny": "Zakázané",
+        "allow": "Povolené"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Server aktualizovaný",
+        "description": "Nastavenia serveru zmenené"
+      },
+      "channel_create": {
+        "title": "Kanál vytvorený",
+        "description": "Nový kanál vytvorený"
+      },
+      "channel_update": {
+        "title": "Kanál aktualizovaný",
+        "description": "Nastavenia kanála zmenené"
+      },
+      "channel_delete": {
+        "title": "Kanál odstránený",
+        "description": "Kanál bol odstránený"
+      },
+      "channel_overwrite_create": {
+        "title": "Oprávnenie pridané",
+        "description": "Oprávnenie pre kanál vytvorené"
+      },
+      "channel_overwrite_update": {
+        "title": "Oprávnenie aktualizované",
+        "description": "Oprávnenie pre kanál zmenené"
+      },
+      "channel_overwrite_delete": {
+        "title": "Oprávnenie odstránené",
+        "description": "Oprávnenie pre kanál odstránené"
+      },
+      "member_kick": {
+        "title": "Člen vyhodený",
+        "description": "Člen bol odstránený zo servera"
+      },
+      "member_join": {
+        "title": "Člen sa pripojil",
+        "description": "Nový člen sa pripojil"
+      },
+      "member_leave": {
+        "title": "Člen odišiel",
+        "description": "Člen opustil server"
+      },
+      "member_prune": {
+        "title": "Členovia vyčistení",
+        "description": "Neaktívni členovia odstránení"
+      },
+      "member_ban_add": {
+        "title": "Člen zablokovaný",
+        "description": "Člen bol zablokovaný"
+      },
+      "member_ban_remove": {
+        "title": "Člen odblokovaný",
+        "description": "Zákaz bol zrušený"
+      },
+      "member_update": {
+        "title": "Člen aktualizovaný",
+        "description": "Detaily člena zmenené"
+      },
+      "member_role_update": {
+        "title": "Role aktualizované",
+        "description": "Role člena zmenené"
+      },
+      "member_move": {
+        "title": "Člen presunutý",
+        "description": "Presun medzi hlasovými kanálmi"
+      },
+      "member_vc_join": {
+        "title": "Pripojenie do hlasového kanála",
+        "description": "Pripojil sa do hlasového kanála"
+      },
+      "member_vc_leave": {
+        "title": "Odpnutie z hlasového kanála",
+        "description": "Opustil hlasový kanál"
+      },
+      "bot_add": {
+        "title": "Bot pridaný",
+        "description": "Nový bot pridaný na server"
+      },
+      "role_create": {
+        "title": "Rola vytvorená",
+        "description": "Nová rola vytvorená"
+      },
+      "role_update": {
+        "title": "Rola aktualizovaná",
+        "description": "Nastavenia roly zmenené"
+      },
+      "role_delete": {
+        "title": "Rola odstránená",
+        "description": "Rola bola odstránená"
+      },
+      "invite_create": {
+        "title": "Pozvánka vytvorená",
+        "description": "Nová pozvánka vygenerovaná"
+      },
+      "invite_update": {
+        "title": "Pozvánka aktualizovaná",
+        "description": "Nastavenia pozvánky zmenené"
+      },
+      "invite_delete": {
+        "title": "Pozvánka odstránená",
+        "description": "Pozvánka bola odstránená"
+      },
+      "webhook_create": {
+        "title": "Webhook vytvorený",
+        "description": "Nový webhook pridaný"
+      },
+      "webhook_update": {
+        "title": "Webhook aktualizovaný",
+        "description": "Nastavenia webhooku zmenené"
+      },
+      "webhook_delete": {
+        "title": "Webhook odstránený",
+        "description": "Webhook bol odstránený"
+      },
+      "emoji_create": {
+        "title": "Emoji pridané",
+        "description": "Nové emoji vytvorené"
+      },
+      "emoji_update": {
+        "title": "Emoji aktualizované",
+        "description": "Emoji zmenené"
+      },
+      "emoji_delete": {
+        "title": "Emoji odstránené",
+        "description": "Emoji bolo odstránené"
+      },
+      "message_delete": {
+        "title": "Správa odstránená",
+        "description": "Správa bola odstránená"
+      },
+      "message_bulk_delete": {
+        "title": "Hromadné mazanie",
+        "description": "Viaceré správy odstránené"
+      },
+      "message_pin": {
+        "title": "Správa pripnutá",
+        "description": "Správa bola pripnutá"
+      },
+      "message_unpin": {
+        "title": "Správa odopnutá",
+        "description": "Pripnutá správa odstránená"
+      },
+      "sticker_create": {
+        "title": "Sticker pridaný",
+        "description": "Nový sticker vytvorený"
+      },
+      "sticker_update": {
+        "title": "Sticker aktualizovaný",
+        "description": "Sticker zmenený"
+      },
+      "sticker_delete": {
+        "title": "Sticker odstránený",
+        "description": "Sticker bol odstránený"
+      },
+      "thread_create": {
+        "title": "Thread vytvorený",
+        "description": "Nový thread spustený"
+      },
+      "thread_update": {
+        "title": "Thread aktualizovaný",
+        "description": "Nastavenia threadu zmenené"
+      },
+      "thread_delete": {
+        "title": "Thread odstránený",
+        "description": "Thread bol odstránený"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Používateľ",
+        "globalName": "Globálne meno",
+        "id": "ID používateľa",
+        "creationDate": "Účet vytvorený",
+        "reason": "Dôvod",
+        "joinedDate": "Pripojený k serveru"
+      },
+      "member_join": {
+        "member": "Člen",
+        "created_date": "Dátum pripojenia k Discordu",
+        "display": "Zobrazované meno",
+        "count": "Člen č."
+      },
+      "member_leave": {
+        "member": "Člen",
+        "created_date": "Dátum pripojenia k Discordu",
+        "joined_date": "Dátum pripojenia k serveru",
+        "display": "Zobrazované meno",
+        "count": "Celkový počet členov"
+      },
+      "member_prune": {
+        "removed": "Používatelia odstránení",
+        "days": "Počet dní"
+      },
+      "member_update": {
+        "target": "Aktualizovaný člen"
+      },
+      "member_roles_update": {
+        "user_updated": "Člen",
+        "added_roles": "Pridané role",
+        "removed_roles": "Odobrané role"
+      },
+      "member_vc_join": {
+        "joined_channel": "Kanál",
+        "user": "Používateľ"
+      },
+      "member_vc_leave": {
+        "left_channel": "Kanál",
+        "user": "Používateľ"
+      },
+      "member_vc_move": {
+        "oldChannel": "Z",
+        "newChannel": "Do",
+        "user": "Používateľ"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Pridal"
+      },
+      "role_create": {
+        "role": "Rola",
+        "name": "Názov",
+        "id": "ID",
+        "color": "Farba",
+        "permissions": "Oprávnenia"
+      },
+      "invite_create": {
+        "code": "Kód",
+        "channel": "Kanál",
+        "maxAge": "Expirácia",
+        "maxUses": "Maximálne použitia",
+        "temporary": "Dočasné",
+        "inviter": "Tvorca"
+      },
+      "webhook_create": {
+        "id": "ID",
+        "channel": "Kanál",
+        "name": "Názov"
+      },
+      "emoji_create": {
+        "emoji": "Emoji",
+        "id": "ID",
+        "name": "Názov"
+      },
+      "message_delete": {
+        "content": "Obsah",
+        "noembeds": "Vložené prvky",
+        "noattach": "Prílohy",
+        "channel": "Kanál"
+      },
+      "message_bulk_delete": {
+        "channel": "Kanál",
+        "number": "Správy odstránené"
+      },
+      "message_pin": {
+        "message": "Správa",
+        "channel": "Kanál",
+        "by": "Autor",
+        "link": "Odkaz"
+      },
+      "sticker_create": {
+        "name": "Názov",
+        "id": "ID",
+        "description": "Popis"
+      },
+      "thread_create": {
+        "name": "Názov",
+        "parent": "Rodičovský kanál",
+        "id": "ID"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Kanál zamknutý kvôli raid aktivite",
+      "channel-locked-duration": "Odomknutie o [duration]",
+      "channel-unlocked": "Kanál odomknutý"
+    }
+  },
+  "leveling": {
+    "minutes": "minút",
+    "from": "Od"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Nepovolený jazyk",
+      "warn": "Nevhodné slová"
+    },
+    "spam": {
+      "new_cooldown": "Cooldown kanála nastavený na: ",
+      "seconds": "sekúnd"
+    },
+    "dupli_text": {
+      "warn": "Duplicitný text"
+    },
+    "dupli_message": {
+      "warn": "Duplicitná správa"
+    },
+    "spammed_caps": {
+      "warn": "Prehnané veľké písmená"
+    },
+    "spammed_emoji": {
+      "warn": "Prehnané emoji"
+    },
+    "mass_mention": {
+      "warn": "Hromadné označenia"
+    },
+    "long_messages": {
+      "warn": "Dlhá správa"
+    },
+    "links": {
+      "warn": "Zverejnené odkazy"
+    },
+    "invites": {
+      "warn": "Zverejnené pozvánky"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] použil [limit] z limitu [type] ([usage] zostáva)",
+        "exceeded": "[user] prekročil limit [type]",
+        "recovered": "Akcia vrátená",
+        "punished": "[user] potrestaný"
+      },
+      "noTime": "Nie je nastavený časový limit"
+    },
+    "ban": {
+      "reason": "Prekročený limit banov"
+    },
+    "kick": {
+      "reason": "Prekročený limit kickov"
+    },
+    "role_create": {
+      "reason": "Limit vytvárania rolí"
+    },
+    "role_update": {
+      "reason": "Limit aktualizácie rolí"
+    },
+    "role_delete": {
+      "reason": "Limit mazania rolí"
+    },
+    "dangerous_role": {
+      "reason": "Limit nebezpečných rolí"
+    },
+    "channel_delete": {
+      "reason": "Limit mazania kanálov"
+    },
+    "channel_create": {
+      "reason": "Limit vytvárania kanálov"
+    },
+    "channel_update": {
+      "reason": "Limit aktualizácie kanálov"
+    },
+    "guild_name": {
+      "reason": "Limit zmien názvu servera"
+    },
+    "guild_icon": {
+      "reason": "Limit zmien ikony servera"
+    },
+    "member_prune": {
+      "reason": "Prekročený limit čistenia členov"
+    },
+    "vanity": {
+      "reason": "Limit zmien vanity URL"
+    },
+    "emoji_delete": {
+      "reason": "Limit mazania emoji"
+    },
+    "emoji_create": {
+      "reason": "Limit vytvárania emoji"
+    },
+    "emoji_update": {
+      "reason": "Limit aktualizácie emoji"
+    },
+    "invite_delete": {
+      "reason": "Limit vytvárania pozvánok"
+    },
+    "bot_add": {
+      "reason": "Limit pridávania botov"
+    },
+    "member_dangerous": {
+      "reason": "Pridelenie nebezpečnej roly"
+    },
+    "message_pin": {
+      "reason": "Prekročený limit pripínania"
+    },
+    "message_unpin": {
+      "reason": "Prekročený limit odopínania"
+    }
+  }
+}

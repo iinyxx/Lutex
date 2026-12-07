@@ -1,0 +1,128 @@
+[
+    {
+        "show": false,
+        "label": "overview",
+        "pages": [
+            {
+                "page": "",
+                "label": "setup",
+                "icon": "cog"
+            },
+            {
+                "page": "/commands",
+                "label": "commands",
+                "icon": "commands"
+            },
+            {
+                "page": "/dashboard-permissions",
+                "label": "dashperms",
+                "icon": "shield-key"
+            }
+        ]
+    },
+    {
+        "show": true,
+        "label": "system",
+        "pages": [
+            {
+                "page": "/welcomer",
+                "label": "welcomerandgoodbye",
+                "icon": "hand-wave"
+            },
+            {
+                "page": "/auto-roles",
+                "label": "autoroles",
+                "icon": "user-add"
+            },
+            {
+                "page": "/audit-logs",
+                "label": "audit-logs",
+                "icon": "file-search"
+            },
+            {
+                "page": "/auto-responders",
+                "label": "auto-responder",
+                "icon": "chat"
+            },
+            {
+                "page": "/embeds",
+                "label": "embeds",
+                "icon": "squares-plus"
+            },
+            {
+                "page": "/leveling",
+                "label": "leveling",
+                "icon": "leaderboard"
+            },
+            {
+                "page": "/automod",
+                "label": "automod",
+                "icon": "bot"
+            },
+            {
+                "page": "/protection",
+                "label": "protection",
+                "icon": "bolt-shield"
+            },
+            {
+                "page": "/anti-raid",
+                "label": "anti-raid",
+                "icon": "discriminator-shield"
+            }
+        ]
+    },
+    {
+        "show": true,
+        "label": "ticket",
+        "pages": [
+            {
+                "page": "/tickets",
+                "label": "ticketpanels",
+                "icon": "layers",
+                "extended": "soon"
+            },
+            {
+                "page": "/tickets/active",
+                "label": "tickets",
+                "icon": "ticket",
+                "extended": "soon"
+            },
+            {
+                "page": "/tickets/statistics",
+                "label": "ticketstats",
+                "icon": "chart",
+                "extended": "soon"
+            }
+        ]
+    },
+    {
+        "show": true,
+        "label": "giveaway",
+        "pages": [
+            {
+                "page": "/giveaways",
+                "label": "giveawaysettings",
+                "icon": "cog",
+                "extended": "soon"
+            },
+            {
+                "page": "/giveaways/active",
+                "label": "giveaways",
+                "icon": "party",
+                "extended": "soon"
+            },
+            {
+                "page": "/giveaways/templates",
+                "label": "giveawaytemplates",
+                "icon": "save",
+                "extended": "soon"
+            },
+            {
+                "page": "/giveaways/statistics",
+                "label": "giveawaystats",
+                "icon": "chart",
+                "extended": "soon"
+            }
+        ]
+    }
+]

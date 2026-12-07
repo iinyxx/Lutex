@@ -1,0 +1,68 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "sourceMap": false,
+    "declaration": false,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "noEmit": false,
+    "esModuleInterop": true,
+    "outDir": "dist",
+    "paths": {
+      "@config": [
+        "./src/config.ts"
+      ],
+      "@languages/*": [
+        "./src/languages/*"
+      ],
+      "@handlers/*": [
+        "./src/handlers/*"
+      ],
+      "@controllers/*": [
+        "./src/controllers/*"
+      ],
+      "@collectors/*": [
+        "./src/collectors/*"
+      ],
+      "@canvas/*": [
+        "./src/canvas/*"
+      ],
+      "@interfaces/*": [
+        "./src/interfaces/*"
+      ],
+      "@databasesFunctions/*": [
+        "./src/functions/databases/*"
+      ],
+      "@commands/*": [
+        "./src/commands/*"
+      ],
+      "@events/*": [
+        "./src/events/*"
+      ],
+      "@classes/*": [
+        "./src/classes/*"
+      ],
+      "@schemas/*": [
+        "./src/schemas/*"
+      ],
+      "@functions/*": [
+        "./src/functions/*"
+      ],
+      "@json/*": [
+        "./src/json/*"
+      ]
+    },
+    "rootDir": "./src"
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

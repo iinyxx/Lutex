@@ -1,0 +1,34 @@
+{
+  "name": "lutex-bot",
+  "version": "1.0.0",
+  "description": "lutex discord bot",
+  "main": "./src/shards.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/shards.ts",
+    "build": "tsc",
+    "dev": "bun --watch run src/shards.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "youseif",
+  "license": "AGPL-3.0-only",
+  "devDependencies": {
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^26.6.11",
+    "discord-api-types": "^0.38.60",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@lutex/config": "workspace:*",
+    "@lutex/contracts": "workspace:*",
+    "@lutex/rpc": "workspace:*",
+    "@napi-rs/canvas": "^1.2.1",
+    "axios": "^1.21.1",
+    "discord-hybrid-sharding": "3.0.1",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "lodash": "^4.18.1",
+    "moment": "^2.31.0",
+    "mongoose": "^9.13.1"
+  }
+}

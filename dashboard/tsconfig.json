@@ -1,0 +1,52 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "lib": ["dom", "dom.iterable", "esnext"],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "strict": true,
+        "noEmit": true,
+        "esModuleInterop": true,
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "jsx": "react-jsx",
+        "incremental": true,
+        "plugins": [
+            {
+                "name": "next"
+            }
+        ],
+        "paths": {
+            "@metadata": ["./metadata.ts"],
+            "@config": ["./config.ts"],
+            "@/*": ["./src/*"],
+            "@interfaces/*": ["./src/interfaces/*"],
+            "@store/*": ["./src/global/store/*"],
+            "@fonts/*": ["./src/fonts/*"],
+            "@providers/*": ["./src/providers/*"],
+            "@canvas/*": ["./src/components/canvas/*"],
+            "@ui/*": ["./src/components/ui/*"],
+            "@functions_javascript/*": ["./src/functions/javascript/*"],
+            "@functions_api/*": ["./src/functions/api/*"],
+            "@global_stores/*": ["./src/global/store/*"],
+            "@i18n/*": ["./src/i18n/*"],
+            "@components/*": ["./src/components/*"],
+            "@dropdowns/*": ["./src/components/Dropdowns/*"],
+            "@json/*": ["./src/json/*"],
+            "@pages/*": ["./src/pagesComponent/*"],
+            "@charts/*": ["./src/components/charts/*"],
+            "@axios/*": ["./src/axios/*"]
+        }
+    },
+    "include": [
+        "next-env.d.ts",
+        "**/*.ts",
+        "**/*.tsx",
+        ".next/types/**/*.ts",
+        "next-sitemap.config.js",
+        ".next/dev/types/**/*.ts"
+    ],
+    "exclude": ["node_modules"]
+}

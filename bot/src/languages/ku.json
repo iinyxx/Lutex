@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Pêvek",
+    "timeoutMessages": [
+      "Heya, hêdî bibe! Dîsa wê fermanê biceribîne",
+      "Rawestîn! Dîsa biceribîne",
+      "Bisekine! Dê hûn karibin berdewam bikin"
+    ],
+    "warning": {
+      "content": "Silav [user], Te hişyar kirin!",
+      "issuer": "Hişyarker",
+      "date": "Dîrok",
+      "reason": "Sedem"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Ez hate behskirin?",
+        "description": "Hûrmet! Ji bo vê serverê pêşgirê min [prefix] e\n:pushpin: Heke alîkariya te hewce be, dikarî bi tikmeya jêrîn beşê servera alîkariyê bibî"
+      },
+      "button": {
+        "invite": "Min tevlî bike",
+        "support": "Serverê Alîkariyê",
+        "dashboard": "Panela Kontrolê"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Ev ferman tenê di nav serveran de peyda dibe. Ji kerema xwe di nav serverekê de biceribîne.",
+        "Bibore! Ev ferman tenê ji bo serveran e û nikare di DM-an de were bikar anîn.",
+        "Ji bo sedemên ewlekarî û fonksiyonel, ev ferman tenê di nav serverekê de tê bikar anîn."
+      ],
+      "command_not_found": [
+        "Ev ferman çênebûye. Ji kerema xwe rastnivîsî kontrol bike an menüya alîkariyê temaşe bike.",
+        "Oops! Em nikaribûn wê fermanê bibînin. Heke te xeletî hebe, bi alîkariyê re têkilî daynin.",
+        "Ferman nehat nasîn. Bisekinin ku hûn rêzimanê rast an fermanên berdest bikar tînin.",
+        "Ev ferman tune ye. Heke wenda be, dibe ku pêşvebirên botê li ser dixebitin.",
+        "Ferman nehat dîtin. Heke winda be, dibe ku pêşvebirên botê li ser dixebitin."
+      ],
+      "plugin_not_enabled": [
+        "Ev pêvek niha neçalak e. Hûn dikarin ji {link} çalak bikin.",
+        "Taybetmendî tune! Ji bo vê fermanê, pêvekê ji {link} çalak bikin.",
+        "Ev taybetmendî pêveke çalak dixwaze. Ji {link} çalak bikin."
+      ],
+      "command_disabled": [
+        "Ev ferman ji hêla xwediyên serverê ve hat neçalakirin.",
+        "Rêvebirên serverê vê fermanê neçalak kirine.",
+        "Ev taybetmendî niha neçalak e. Heke xeletî hebe, bi rêveberekê re têkilî daynin.",
+        "Nêzîkavkirin nehat pejirandin! Ev ferman ji hêla xwediyên serverê ve hat neçalakirin."
+      ],
+      "has_no_enabled_role": [
+        "Te rolê pêwîst ji bo vê fermanê tune.",
+        "Destûr nehat pejirandin! Ev ferman tenê ji bo rolek taybet e.",
+        "Rolên te yên niha destûr nadin vê fermanê.",
+        "Ev ferman tenê ji bo bikarhênerên bi destûrên rolê tê peydakirin."
+      ],
+      "has_disabled_role": [
+        "Nêzîkavkirin hat sînorkirin! Rolê te destûrê nade vê fermanê.",
+        "Te nehatiye destûrkirin ku vê fermanê bicerîbînî ji ber sînorkeriyên rolê.",
+        "Destûra fermanê nehat pejirandin. Rolê te destûrê nade.",
+        "Rolê te ji bo vê fermanê hat sînorkirin."
+      ],
+      "no_permission": [
+        "Te destûrên pêwîst ji bo vê fermanê tune.",
+        "Destûr nehat pejirandin! Te destûrên pêwîst tune."
+      ],
+      "not_enabled_channel": [
+        "Ev ferman di vê kanalê de neçalak e.",
+        "Ev kanal vê fermanê piştgirî nake.",
+        "Ferman nehat îcra kirin! Ev kanal destûr nade."
+      ],
+      "disabled_channel": [
+        "Ev ferman di vê kanalê de hat sînorkirin.",
+        "Mîhengên kanalê destûr nade ku ev ferman were biceribandin.",
+        "Ev ferman ji bo kanalê hat neçalakirin."
+      ],
+      "button_not_found": "Tikmeya ku te pê lê kir niha tune ye. Dibe ku hatiye nûkirin an jêbirin."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Xweşik xuya dikî!",
+          "Sernav hate nûkirin!",
+          "Nûjen bû!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Alîkariya hewce ye? Em li vir in!",
+          "Nerimîn, em ê alîkariya te bikin!",
+          "Em kêfxweş in ku alîkarî bikin!"
+        ],
+        "helpDescription": "Li vir çavkaniyên ku dikarin alîkar bin hene!",
+        "helpLinksDash": "Biçin panela kontrolê û kontrola xwe bistînin",
+        "helpLinksCommands": "Dilê we çi dikare? Li vir komên fermanan temaşe bikin",
+        "helpLinksSupport": "Bersivan digerî? Tîma alîkariyê ji we re amade ye"
+      },
+      "banner": {
+        "no_banner": "Banner tune"
+      },
+      "user": {
+        "username": "Navê Bikarhêner",
+        "globalname": "Navê Dîmenê",
+        "id": "Nasname",
+        "nickname": "Navê Kurte",
+        "roles": "Hejmara Rolên",
+        "joined_discord": "Di Discordê de tevlî bû",
+        "joined_server": "Di Serverê de tevlî bû",
+        "acknowledgements": {
+          "title": "Pêşwazî",
+          "member": "Endam",
+          "moderator": "Moderator",
+          "manager": "Rêveber",
+          "admin": "Admin",
+          "owner": "Xwedî"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Derengiya Botê",
+        "api": "Derengiya API",
+        "database": "Derengiya Database",
+        "socket": "Derengiya Socket",
+        "offline": "Offline",
+        "error": "Xeta"
+      },
+      "server": {
+        "full_name": "Navê Serverê",
+        "identification": "Nasname",
+        "roles": "Rol",
+        "created": "Hatiye Afirandin",
+        "member_count": "Hejmara Endaman",
+        "bots_count": "Hejmara Botan",
+        "verification_level": "Astê Piştrastkirinê",
+        "boosts_count": "Hejmara Boosts",
+        "emoji_count": "Hejmara Emojî",
+        "sticker_count": "Hejmara Sticker",
+        "owner": "Xwedî Serverê",
+        "channels": "Kanîval",
+        "text_channels": "Kanîvalên Nivîsî",
+        "voice_channels": "Kanîvalên Dengî",
+        "locale": "Ziman",
+        "invites_created": "Vexwendinên Çêkirî",
+        "description": "Danasîna Serverê",
+        "no_description": "Danasîn tune"
+      },
+      "invite": {
+        "description": "Amade ne ku servera xwe bi Lutex re bilind bikin? Ji bo ezmûnek botê ya taybet, bişkoka jêrîn bitikînin!",
+        "add": "Niha Tevlî Bike!"
+      },
+      "invites": {
+        "title": "Ji hêla Lutex ve hat tomar kirin",
+        "fake": "Vexwendinên Çêkirî",
+        "left": "Vexwendinên Çûyî",
+        "joined": "Tevliheviya Tevahî",
+        "total": "Tevahiya vexwendinên [user] di [guild] de:",
+        "total1": "Tevahiya vexwendinên di [guild] de:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku biqefilînin",
+        "invalid_permissions": "Te destûrê tune ku vî bikarhênerî biqefilînî",
+        "self_invalid_permissions": "Ez destûrê nînim ku vî bikarhênerî biqefilînî",
+        "kicked": "[user] hate qefilandin | **Sedem**: [reason]",
+        "no_reason": "Sedem tune"
+      },
+      "ban": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku qedexe bikin",
+        "invalid_permissions": "Te destûrê tune ku vî bikarhênerî qedexe bikin",
+        "self_invalid_permissions": "Ez destûrê nînim ku vî bikarhênerî qedexe bikin",
+        "banned": "[user] hate qedexekirin | **Sedem**: [reason]",
+        "no_reason": "Sedem tune"
+      },
+      "unban": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku rakirina qedexe",
+        "invalid_permissions": "Te destûrê tune ku vî bikarhênerî ji qedexe derxî",
+        "self_invalid_permissions": "Ez destûrê nînim ku vî bikarhênerî ji qedexe derxî",
+        "unbanned": "[user] ji qedexe hate rakirin",
+        "no_reason": "Sedem tune",
+        "failed": "Rakirina qedexeya [user] bi ser neket",
+        "invalid_user": "Nasnameya bikarhênerê çewt e"
+      },
+      "mute": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku bêdeng bikin",
+        "invalid_permissions": "Te destûrê tune ku vî bikarhênerî bêdeng bikin",
+        "self_invalid_permissions": "Ez destûrê nînim ku vî bikarhênerî bêdeng bikin",
+        "muted": "[user] hate bêdengkirin | **Sedem**: [reason]",
+        "no_reason": "Sedem tune",
+        "failed": "Bêdengkirina bikarhêner bi ser neket",
+        "self_mute": "Tu nikarî xwe bêdeng bikî!"
+      },
+      "mute-check": {
+        "not_muted": "[user] nehatiye bêdengkirin",
+        "title": "Kontrola Bêdengkirinê",
+        "user": "Ji hêla Bêdengkirinê ve",
+        "time": "Demê Mayî",
+        "reason": "Sedem",
+        "unlimited": "Bêsînor",
+        "unknown": "Nenas",
+        "type": "Cure"
+      },
+      "timeout": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku demjimêrê sînorkin",
+        "invalid_permissions": "Te destûrê tune ku demjimêrê sînorkin",
+        "self_invalid_permissions": "Ez destûrê nînim ku demjimêrê sînorkin",
+        "timed_out": "[user] hate demjimêrsînorkirin | **Sedem**: [reason]",
+        "no_reason": "Sedem tune",
+        "failed": "Demjimêrsînorkirin bi ser neket",
+        "invalid_time": "Formata demê çewt e",
+        "long_time": "Demjimêrsînorkirin divê kêmtir ji 28 rojan be"
+      },
+      "nickname": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku navê biguherînin",
+        "error": "Xeta pêvajokirinê",
+        "changed": [
+          "[user] navê nû heye: [new]!",
+          "[user] ê niha bi navê [new] were nasîn!",
+          "Navê nû yê [user]: [new]",
+          "[user] navê xwe guherand bo [new]",
+          "[user] niha [new] e"
+        ],
+        "reset": "Navê [user] hate vegerandin",
+        "failed": "Guhertina navê bi ser neket. Destûr û pozîsyona role kontrol bike",
+        "invalid_permissions": "Tu nikarî navê [user] biguherînî"
+      },
+      "vkick": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku ji kanala dengî derxin",
+        "no_vc": "[user] di kanala dengî de nîne",
+        "failed": "Derxistina ji kanala dengî bi ser neket. Destûr û pozîsyona role kontrol bike",
+        "kicked": "[user] ji [channel] hate derxistin",
+        "invalid_permissions": "Tu nikarî [user] ji kanala dengî derxînî",
+        "self_kick": "Tu nikarî xwe derxînî! Tenê kanalê terikîn."
+      },
+      "voice-mute": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku di dengê de bêdeng bikin",
+        "no_vc": "[user] di kanala dengî de nîne",
+        "failed": "Bêdengkirina dengî bi ser neket. Destûr û pozîsyona role kontrol bike",
+        "muted": "[user] di [channel] de hate bêdengkirin",
+        "invalid_permissions": "Tu nikarî [user] di dengê de bêdeng bikî",
+        "no_reason": "Sedem tune",
+        "self_mute": "Tu nikarî xwe bêdeng bikî!"
+      },
+      "voice-unmute": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku di dengê de vekin",
+        "no_vc": "[user] di kanala dengî de nîne",
+        "failed": "Vekirina dengî bi ser neket. Destûr û pozîsyona role kontrol bike",
+        "unmuted": "[user] di [channel] de hate vekirin",
+        "invalid_permissions": "Tu nikarî [user] di dengê de vekî",
+        "no_reason": "Sedem tune",
+        "self_unmute": "Tu nikarî xwe vekî!"
+      },
+      "unmute": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku vekin",
+        "failed": "Vekirin bi ser neket. Destûr û pozîsyona role kontrol bike",
+        "unmuted": "[user] hate vekirin",
+        "invalid_permissions": "Tu nikarî [user] vekî",
+        "no_reason": "Sedem tune",
+        "self_unmute": "Tu nikarî xwe vekî!"
+      },
+      "untimeout": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin da ku demjimêrsînorkirinê rakin",
+        "invalid_permissions": "Te destûrê tune ku demjimêrsînorkirinê rakin",
+        "self_invalid_permissions": "Ez destûrê nînim ku demjimêrsînorkirinê rakim",
+        "timed_out": "Demjimêrsînorkirina [user] hate rakirin",
+        "no_reason": "Sedem tune",
+        "failed": "Rakirina demjimêrsînorkirinê bi ser neket"
+      },
+      "clear": {
+        "nan": "Ji kerema xwe hejmarekê rast binivîse",
+        "clearing": "Peyamên têne paqijkirin...",
+        "cleared": "[number] peyam hatin paqijkirin"
+      },
+      "move": {
+        "no_target": "Ji kerema xwe bikarhênerek hilbijêrin da ku veguherînin",
+        "wrong_type": "Ji kerema xwe kanala dengî ya rast hilbijêrin",
+        "no_channel": "Kanala armanc tune",
+        "no_vc": "[user] di dengê de nîne",
+        "failed": "Veguherîna [user] bo [channel] bi ser neket. Destûr kontrol bike",
+        "sameChannel": "[user] jixwe di [channel] de ye",
+        "moved": "[user] hate veguherandin bo [channel]"
+      },
+      "move_all": {
+        "wrong_type": "Kanala dengî ya nederast hat hilbijartin",
+        "no_from": "Kanala çavkaniyê tune",
+        "no_to": "Kanala armanc tune",
+        "sameChannel": "Nikare bo heman kanalê were veguherandin",
+        "moved": "Endam hatin veguherandin bo [channel]\n> Serkeftin: [success]\n> Têkçûn: [fails]"
+      },
+      "role": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin",
+        "highest": "Nikarî rolên ji yên te bilindtir bicîh bînî",
+        "failed": "Guhertina rolan bi ser neket. Destûr kontrol bike",
+        "added": "[role] li [user] hate zêdekirin",
+        "removed": "[role] ji [user] hate rakirin",
+        "no_role": "Ji kerema xwe rolên têne bicîhkirin hilbijêrin"
+      },
+      "points_set": {
+        "no_target": "Ji kerema xwe endamek hilbijêrin",
+        "invalid_points": "Nirxa xalan çewt e",
+        "set": "Xalên [user] hate danîn bo [points]"
+      },
+      "points": {
+        "info": "[user] [points] xal hene!",
+        "title": "Rûpel",
+        "member": "Endam",
+        "no_points": "Di [guild] de xal tomar nebûne",
+        "points": "Xal",
+        "failed": "Xalên tomar nehatin dîtin",
+        "nan": "Hejmara rûpelê çewt e"
+      },
+      "points_inc": {
+        "no_target": "Ji kerema xwe endamek hilbijêrin",
+        "invalid_points": "Nirxa xalan çewt e",
+        "set": "Xalên [user] bi [points] zêde bûn"
+      },
+      "points_dec": {
+        "no_target": "Ji kerema xwe endamek hilbijêrin",
+        "invalid_points": "Nirxa xalan çewt e",
+        "set": "Xalên [user] bi [points] kêm bûn"
+      },
+      "points_reset": {
+        "reset": "Xalên [user] hate vegerandin",
+        "title": "Xalên Vegerîne",
+        "cancel": "Betal bike",
+        "confirm": "Piştrast bike",
+        "description": "Ma tu rastî dixwazî hemî xalan vegerînî? Ev yek nayê vegerandin!",
+        "not_same": "Te ev ferman destpê nekiribû",
+        "global_reset": "[count] endam hatin vegerandin"
+      },
+      "lock": {
+        "failed": "Girtina [role] di [channel] de bi ser neket. Destûr kontrol bike",
+        "success": "[role] di [channel] de hate girtin"
+      },
+      "unlock": {
+        "failed": "Vekirina [role] di [channel] de bi ser neket. Destûr kontrol bike",
+        "success": "[role] di [channel] de hate vekirin"
+      },
+      "hide": {
+        "failed": "Veşartina [channel] ji [role] re bi ser neket. Destûr kontrol bike",
+        "success": "[channel] ji [role] re hate veşartin"
+      },
+      "show": {
+        "failed": "Nîşandana [channel] ji [role] re bi ser neket. Destûr kontrol bike",
+        "success": "[channel] ji [role] re hate nîşandan"
+      },
+      "slowmode": {
+        "reset": "Slowmode hate neçalakirin",
+        "failed": "Sazkirina slowmode bi ser neket. Destûr kontrol bike",
+        "set": "Slowmode hate danîn bo [time]"
+      },
+      "warn": {
+        "no_target": "Ji kerema xwe bikarhênerek binavînin",
+        "no_reason": "Ji kerema xwe sedemê diyar bikin",
+        "title": "Te hişyar kirin!",
+        "by": "Ji hêla",
+        "date": "Dîrok",
+        "reason": "Sedem",
+        "content": "Silav [user], te hişyarek wergirt!",
+        "warned": "[user] hate hişyarkirin!",
+        "invalid_permissions": "Tu nikarî [user] hişyar bikî",
+        "reason_too_long": "Sedem ji sînorê dirêjî derbas dibe",
+        "self_warn": "Tu nikarî xwe hişyar bikî",
+        "bots": "Nikare bot hişyar bike"
+      },
+      "warn-remove": {
+        "removed": "[number] hişyar hatin rakirin"
+      },
+      "warnings": {
+        "nan": "Hejmara rûpelê çewt e",
+        "no_warnings": "Di [guild] de hişyar tune",
+        "no_warnings_user": "[user] hişyar tune",
+        "title": "Hişyar",
+        "by": "Ji hêla",
+        "to": "Bikarhêner",
+        "no_target": "Bikarhênerek çewt hat binavkirin",
+        "not_same_user": "Te ev ferman neşandiye"
+      },
+      "roles": {
+        "title": "Rûpel",
+        "members": "Endam"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "XPya Tevahî",
+        "rank": "Rêz",
+        "error": "Xeta derxistina rêzê",
+        "nobots": "Botên profîlên giştî nînin"
+      },
+      "top": {
+        "title": "Lîsteya Serketinê",
+        "text": "XPya Nivîsê",
+        "voice": "XPya Dengî",
+        "xp": "XP",
+        "no_record": "Agahiyên XP tune"
+      },
+      "xp_add": {
+        "no_target": "Bikarhênerek binavînin",
+        "invalid_type": "Cureyê hilbijêrin: [types]",
+        "invalid_xp": "Mîqdara XP çewt e",
+        "added": "+[xp] XP li [member] hate zêdekirin"
+      },
+      "xp_remove": {
+        "no_target": "Bikarhênerek binavînin",
+        "invalid_type": "Cureyê hilbijêrin: [types]",
+        "invalid_xp": "Mîqdara XP çewt e",
+        "added": "-[xp] XP ji [member] hate rakirin"
+      },
+      "xp_set": {
+        "no_target": "Bikarhênerek binavînin",
+        "invalid_type": "Cureyê hilbijêrin: [types]",
+        "invalid_xp": "Mîqdara XP çewt e",
+        "added": "XPya [member] hate danîn bo [xp]"
+      },
+      "xp_reset": {
+        "reseted": "XPya [member] hate vegerandin",
+        "title": "Hişyar!",
+        "description": "Ev ê hemî XPyên te vegerîne! Li jêr piştrast bike:",
+        "reset": "Vegerîne",
+        "invalid_type": "Cureyê hilbijêrin: [types]",
+        "reset_server": "[count] endam hatin vegerandin",
+        "not_allowed": "Çalakî nehat pejirandin"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Tomarên Auditê",
+    "global": {
+      "changes": "Guhertin",
+      "old": "Nirxa Kevin",
+      "new": "Nirxa Nû",
+      "channel": {
+        "name": "Navê Kanala",
+        "id": "Nasnameya Kanala",
+        "parent": "Kategorî",
+        "parentId": "Nasnameya Kategoriyê",
+        "unknown": "Nenas",
+        "perms": {
+          "title": "Destûr",
+          "desc": "Destûrên Tevahî",
+          "allow": "Destûr hat dayîn",
+          "deny": "Destûr nehat dayîn"
+        },
+        "type": "Cureya Kanala",
+        "types": {
+          "0": "Nivîsî",
+          "1": "DM",
+          "2": "Dengî",
+          "3": "Grûba DM",
+          "4": "Kategorî",
+          "5": "Daxuyanî",
+          "10": "Daxuyaniya Thread",
+          "11": "Threada Giştî",
+          "12": "Threada Taybet",
+          "13": "Qonax",
+          "14": "Rêpirtûk",
+          "15": "Forum",
+          "16": "Medya"
+        }
+      },
+      "perms": {
+        "no-data": "Agahî tune",
+        "changed-for": "Armanc",
+        "tg-channel": "Kanal",
+        "allowed": "Destûr hat dayîn",
+        "old-perms": "Destûrên Pêşîn",
+        "new-perms": "Destûrên Nû",
+        "deny": "Destûr nehat dayîn",
+        "allow": "Destûr hat dayîn"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Server Hate Nûkirin",
+        "description": "Mîhengên serverê hatin guhertin"
+      },
+      "channel_create": {
+        "title": "Kanal Hate Afirandin",
+        "description": "Kanalek nû hate afirandin"
+      },
+      "channel_update": {
+        "title": "Kanal Hate Nûkirin",
+        "description": "Mîhengên kanalê hatin guhertin"
+      },
+      "channel_delete": {
+        "title": "Kanal Hate Jêbirin",
+        "description": "Kanal hate rakirin"
+      },
+      "channel_overwrite_create": {
+        "title": "Destûr Hate Zêdekirin",
+        "description": "Destûrek nû ji bo kanalê hate afirandin"
+      },
+      "channel_overwrite_update": {
+        "title": "Destûr Hate Nûkirin",
+        "description": "Destûrên kanalê hatin guhertin"
+      },
+      "channel_overwrite_delete": {
+        "title": "Destûr Hate Jêbirin",
+        "description": "Destûrek ji kanalê hate rakirin"
+      },
+      "member_kick": {
+        "title": "Endam Hate Qefilandin",
+        "description": "Endam ji serverê hate derxistin"
+      },
+      "member_join": {
+        "title": "Endam Tevlî Bû",
+        "description": "Endamek nû tevlî serverê bû"
+      },
+      "member_leave": {
+        "title": "Endam Çû",
+        "description": "Endam serverê terikand"
+      },
+      "member_prune": {
+        "title": "Endamên Bêçalak Hatin Jêbirin",
+        "description": "Endamên bêçalak hatin jêbirin"
+      },
+      "member_ban_add": {
+        "title": "Endam Hate Qedexekirin",
+        "description": "Endam hate qedexekirin"
+      },
+      "member_ban_remove": {
+        "title": "Endam Hate Ji Qedexe Derxistin",
+        "description": "Qedexe hate rakirin"
+      },
+      "member_update": {
+        "title": "Endam Hate Nûkirin",
+        "description": "Agahiyên endamê hatin guhertin"
+      },
+      "member_role_update": {
+        "title": "Rol Hate Nûkirin",
+        "description": "Rolên endamê hatin guhertin"
+      },
+      "member_move": {
+        "title": "Endam Hate Veguheztin",
+        "description": "Di nav kanalên dengî de hate veguheztin"
+      },
+      "member_vc_join": {
+        "title": "Tevlîbûna Dengî",
+        "description": "Beşdarî kanala dengî bû"
+      },
+      "member_vc_leave": {
+        "title": "Derketina Dengî",
+        "description": "Kanala dengî terikand"
+      },
+      "bot_add": {
+        "title": "Bot Hate Tevlîkirin",
+        "description": "Botek nû hate tevlîkirin"
+      },
+      "role_create": {
+        "title": "Rol Hate Afirandin",
+        "description": "Rolek nû hate afirandin"
+      },
+      "role_update": {
+        "title": "Rol Hate Nûkirin",
+        "description": "Mîhengên rolê hatin guhertin"
+      },
+      "role_delete": {
+        "title": "Rol Hate Jêbirin",
+        "description": "Rol hate rakirin"
+      },
+      "invite_create": {
+        "title": "Vexwendin Hate Afirandin",
+        "description": "Vexwendinek nû hate çêkirin"
+      },
+      "invite_update": {
+        "title": "Vexwendin Hate Nûkirin",
+        "description": "Mîhengên vexwendinê hatin guhertin"
+      },
+      "invite_delete": {
+        "title": "Vexwendin Hate Jêbirin",
+        "description": "Vexwendin hate rakirin"
+      },
+      "webhook_create": {
+        "title": "Webhook Hate Afirandin",
+        "description": "Webhookek nû hate zêdekirin"
+      },
+      "webhook_update": {
+        "title": "Webhook Hate Nûkirin",
+        "description": "Mîhengên webhookê hatin guhertin"
+      },
+      "webhook_delete": {
+        "title": "Webhook Hate Jêbirin",
+        "description": "Webhook hate rakirin"
+      },
+      "emoji_create": {
+        "title": "Emojî Hate Zêdekirin",
+        "description": "Emojiyek nû hate afirandin"
+      },
+      "emoji_update": {
+        "title": "Emojî Hate Nûkirin",
+        "description": "Emojî hate guhertin"
+      },
+      "emoji_delete": {
+        "title": "Emojî Hate Jêbirin",
+        "description": "Emojî hate rakirin"
+      },
+      "message_delete": {
+        "title": "Peyam Hate Jêbirin",
+        "description": "Peyam hate rakirin"
+      },
+      "message_bulk_delete": {
+        "title": "Jêbirina Pirrjimar",
+        "description": "Peyamên pirrjimar hatin jêbirin"
+      },
+      "message_pin": {
+        "title": "Peyam Hate Pêçandin",
+        "description": "Peyam hate pêçandin"
+      },
+      "message_unpin": {
+        "title": "Peyam Hate Rakirin",
+        "description": "Pêçandina peyamê hate rakirin"
+      },
+      "sticker_create": {
+        "title": "Sticker Hate Zêdekirin",
+        "description": "Stickerek nû hate afirandin"
+      },
+      "sticker_update": {
+        "title": "Sticker Hate Nûkirin",
+        "description": "Sticker hate guhertin"
+      },
+      "sticker_delete": {
+        "title": "Sticker Hate Jêbirin",
+        "description": "Sticker hate rakirin"
+      },
+      "thread_create": {
+        "title": "Thread Hate Afirandin",
+        "description": "Threadek nû hate destpêkirin"
+      },
+      "thread_update": {
+        "title": "Thread Hate Nûkirin",
+        "description": "Mîhengên threadê hatin guhertin"
+      },
+      "thread_delete": {
+        "title": "Thread Hate Jêbirin",
+        "description": "Thread hate rakirin"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Bikarhêner",
+        "globalName": "Navê Giştî",
+        "id": "Nasnameya Bikarhêner",
+        "creationDate": "Hesab Hate Afirandin",
+        "reason": "Sedem",
+        "joinedDate": "Tevlî Serverê Bû"
+      },
+      "member_join": {
+        "member": "Endam",
+        "created_date": "Dîroka Tevlîbûna Discord",
+        "display": "Navê Dîmenê",
+        "count": "Hejmara Endam"
+      },
+      "member_leave": {
+        "member": "Endam",
+        "created_date": "Dîroka Tevlîbûna Discord",
+        "joined_date": "Dîroka Tevlîbûna Server",
+        "display": "Navê Dîmenê",
+        "count": "Hejmara Tevahî ya Endaman"
+      },
+      "member_prune": {
+        "removed": "Bikarhênerên Hatin Jêbirin",
+        "days": "Sînorê Rojan"
+      },
+      "member_update": {
+        "target": "Endamê Hate Nûkirin"
+      },
+      "member_roles_update": {
+        "user_updated": "Endam",
+        "added_roles": "Rolên Zêdekirî",
+        "removed_roles": "Rolên Rakirî"
+      },
+      "member_vc_join": {
+        "joined_channel": "Kanal",
+        "user": "Bikarhêner"
+      },
+      "member_vc_leave": {
+        "left_channel": "Kanal",
+        "user": "Bikarhêner"
+      },
+      "member_vc_move": {
+        "oldChannel": "Ji",
+        "newChannel": "Bo",
+        "user": "Bikarhêner"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Ji hêla"
+      },
+      "role_create": {
+        "role": "Rol",
+        "name": "Nav",
+        "id": "Nasname",
+        "color": "Reng",
+        "permissions": "Destûr"
+      },
+      "invite_create": {
+        "code": "Kod",
+        "channel": "Kanal",
+        "maxAge": "Dawiya Jiyanê",
+        "maxUses": "Herî Zêde Bikaranîn",
+        "temporary": "Demkî",
+        "inviter": "Afirîner"
+      },
+      "webhook_create": {
+        "id": "Nasname",
+        "channel": "Kanal",
+        "name": "Nav"
+      },
+      "emoji_create": {
+        "emoji": "Emojî",
+        "id": "Nasname",
+        "name": "Nav"
+      },
+      "message_delete": {
+        "content": "Naverok",
+        "noembeds": "Embeds",
+        "noattach": "Pêvek",
+        "channel": "Kanal"
+      },
+      "message_bulk_delete": {
+        "channel": "Kanal",
+        "number": "Peyamên Hate Jêbirin"
+      },
+      "message_pin": {
+        "message": "Peyam",
+        "channel": "Kanal",
+        "by": "Nivîskar",
+        "link": "Girêdan"
+      },
+      "sticker_create": {
+        "name": "Nav",
+        "id": "Nasname",
+        "description": "Danasîn"
+      },
+      "thread_create": {
+        "name": "Nav",
+        "parent": "Kanalê Dêûbav",
+        "id": "Nasname"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Kanal ji ber çalakiyên rêzkirî hate girtin",
+      "channel-locked-duration": "Di [duration] de tê vekirin",
+      "channel-unlocked": "Kanal hate vekirin"
+    }
+  },
+  "leveling": {
+    "minutes": "hûrdem",
+    "from": "Ji"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Zimanê qedexekirî",
+      "warn": "Peyvên Qedexe"
+    },
+    "spam": {
+      "new_cooldown": "Cooldownê kanalê hate danîn bo: ",
+      "seconds": "saniye"
+    },
+    "dupli_text": {
+      "warn": "Nivîsa Dûbare"
+    },
+    "dupli_message": {
+      "warn": "Peyama Dûbare"
+    },
+    "spammed_caps": {
+      "warn": "Zêdeya Tîpên Mezin"
+    },
+    "spammed_emoji": {
+      "warn": "Zêdeya Emojî"
+    },
+    "mass_mention": {
+      "warn": "Zêdeya Bîranîn"
+    },
+    "long_messages": {
+      "warn": "Peyama Dirêj"
+    },
+    "links": {
+      "warn": "Girêdan Hate Şandin"
+    },
+    "invites": {
+      "warn": "Vexwendin Hate Şandin"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] [limit] ji sînorê [type] bikar anîne ([usage] mayî)",
+        "exceeded": "[user] ji sînorê [type] derbas kir",
+        "recovered": "Çalakî hate vegerandin",
+        "punished": "[user] hate cezakirin"
+      },
+      "noTime": "Sînorê demê tune"
+    },
+    "ban": {
+      "reason": "Sînorê Qedexekirinê Derbas bû"
+    },
+    "kick": {
+      "reason": "Sînorê Qefilandinê Derbas bû"
+    },
+    "role_create": {
+      "reason": "Sînorê Afirandina Rolê"
+    },
+    "role_update": {
+      "reason": "Sînorê Nûkirina Rolê"
+    },
+    "role_delete": {
+      "reason": "Sînorê Jêbirina Rolê"
+    },
+    "dangerous_role": {
+      "reason": "Sînorê Rolek Xeternak"
+    },
+    "channel_delete": {
+      "reason": "Sînorê Jêbirina Kanala"
+    },
+    "channel_create": {
+      "reason": "Sînorê Afirandina Kanala"
+    },
+    "channel_update": {
+      "reason": "Sînorê Nûkirina Kanala"
+    },
+    "guild_name": {
+      "reason": "Sînorê Guherandina Navê Serverê"
+    },
+    "guild_icon": {
+      "reason": "Sînorê Guherandina Îkona Serverê"
+    },
+    "member_prune": {
+      "reason": "Sînorê Jêbirina Endaman"
+    },
+    "vanity": {
+      "reason": "Sînorê Guherandina Vanity"
+    },
+    "emoji_delete": {
+      "reason": "Sînorê Jêbirina Emojî"
+    },
+    "emoji_create": {
+      "reason": "Sînorê Afirandina Emojî"
+    },
+    "emoji_update": {
+      "reason": "Sînorê Nûkirina Emojî"
+    },
+    "invite_delete": {
+      "reason": "Sînorê Afirandina Vexwendinan"
+    },
+    "bot_add": {
+      "reason": "Sînorê Tevlîkirina Botan"
+    },
+    "member_dangerous": {
+      "reason": "Sînorê Lêkirina Rolek Xeternak"
+    },
+    "message_pin": {
+      "reason": "Sînorê Pêçandina Peyaman"
+    },
+    "message_unpin": {
+      "reason": "Sînorê Rakirina Peyaman"
+    }
+  }
+}

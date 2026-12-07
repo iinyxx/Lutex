@@ -1,0 +1,20 @@
+# Bun workspace install output
+/node_modules
+**/node_modules
+
+# Preserved metadata from the former app repositories
+/.legacy-git/
+
+# Build output
+/dist
+**/dist
+/.next
+**/.next
+/coverage
+**/coverage
+*.tsbuildinfo
+
+# Local environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example

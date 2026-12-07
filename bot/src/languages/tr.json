@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Bağlantı",
+    "timeoutMessages": [
+      "Hey, yavaş! Komutu tekrar dene",
+      "Biraz bekleyip tekrar deneyebilirsin",
+      "Sakin ol! Kısa süre sonra komutu kullanabilirsin"
+    ],
+    "warning": {
+      "content": "Merhaba [user], Uyarıldın!",
+      "issuer": "Yetkili",
+      "date": "Tarih",
+      "reason": "Sebep"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Benden mi bahsettiniz?",
+        "description": "Selam! Bu sunucudaki prefix'im [prefix]\n:pushpin: Yardıma ihtiyacın varsa, aşağıdaki butonla destek sunucusuna katılabilirsin"
+      },
+      "button": {
+        "invite": "Beni Ekle",
+        "support": "Destek Sunucusu",
+        "dashboard": "Yönetim Paneli"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Bu komut yalnızca sunucularda kullanılabilir. Lütfen bir sunucuda deneyin.",
+        "Üzgünüz! Bu komut yalnızca sunucular için geçerlidir ve özel mesajlarda kullanılamaz.",
+        "Güvenlik ve işlevsellik nedeniyle bu komut yalnızca sunucularda çalıştırılabilir."
+      ],
+      "command_not_found": [
+        "Bu komut bulunamadı. Yazım hatalarını kontrol edin veya yardım menüsüne bakın.",
+        "Hata! Komut bulunamadı. Bir sorun olduğunu düşünüyorsanız destekle iletişime geçin.",
+        "Komut tanınamadı. Doğru sözdizimini kullandığınızdan emin olun.",
+        "Bu komut şu anda kullanılamıyor. Geçerli seçenekler için komut listesine bakın.",
+        "Komut bulunamadı. Geliştiriciler üzerinde çalışıyor olabilir."
+      ],
+      "plugin_not_enabled": [
+        "Bu eklenti devre dışı. {link} üzerinden etkinleştirebilirsiniz.",
+        "Özellik kapalı! Bu komutu kullanmak için {link} üzerinden eklentiyi etkinleştirin.",
+        "Bu işlev için eklenti gerekli. {link} adresinden etkinleştirin."
+      ],
+      "command_disabled": [
+        "Bu komut sunucu yöneticileri tarafından devre dışı bırakıldı.",
+        "Sunucu yöneticileri bu komutu kapatmış.",
+        "Bu özellik şu anda kapalı. Hata olduğunu düşünüyorsanız bir yöneticiye ulaşın.",
+        "Erişim reddedildi! Bu komut sunucu yöneticileri tarafından kapatıldı."
+      ],
+      "has_no_enabled_role": [
+        "Bu komutu kullanmak için gerekli role sahip değilsiniz.",
+        "İzin reddedildi! Bu komut belirli rollere özeldir.",
+        "Mevcut rolleriniz bu komuta erişim sağlamıyor.",
+        "Bu komut yalnızca uygun rol izinlerine sahip kullanıcılar içindir."
+      ],
+      "has_disabled_role": [
+        "Erişim kısıtlandı! Rolünüz bu komutu kullanma iznine sahip değil.",
+        "Rol kısıtlamaları nedeniyle bu komutu kullanamazsınız.",
+        "Komut erişimi reddedildi. Rolünüz gerekli izinlere sahip değil.",
+        "Rolünüz bu komutu kullanmaya uygun değil."
+      ],
+      "no_permission": [
+        "Bu komutu kullanmak için gerekli izinlere sahip değilsiniz.",
+        "Erişim reddedildi! Bu komutu çalıştırmak için yetkiniz yok."
+      ],
+      "not_enabled_channel": [
+        "Bu komut bu kanalda etkin değil.",
+        "Mevcut kanal bu komutu desteklemiyor.",
+        "Komut çalıştırma kısıtlandı! Bu kanalda kullanılamaz."
+      ],
+      "disabled_channel": [
+        "Bu komut bu kanalda kısıtlandı.",
+        "Kanal ayarları bu komutun çalıştırılmasını engelliyor.",
+        "Bu komut seçilen kanalda devre dışı."
+      ],
+      "button_not_found": "Tıkladığınız buton artık mevcut değil. Güncellenmiş veya kaldırılmış olabilir."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Yeni görünüm!",
+          "Başlık güncellendi!",
+          "Tarz değişikliği!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Yardım mı lazım? İşte buradayız!",
+          "Endişelenme, yardıma hazırız!",
+          "Yardım etmek için buradayız!"
+        ],
+        "helpDescription": "İşte size yardımcı olabilecek kaynaklar!",
+        "helpLinksDash": "Yönetim panelimize göz atın ve kontrolü ele alın",
+        "helpLinksCommands": "Neler yapabileceğimizi merak mı ediyorsun? Komut listemize buradan bakın",
+        "helpLinksSupport": "Cevaplar mı arıyorsun? Destek ekibimiz yanınızda"
+      },
+      "banner": {
+        "no_banner": "Banner bulunamadı"
+      },
+      "user": {
+        "username": "Kullanıcı Adı",
+        "globalname": "Görünen Ad",
+        "id": "ID",
+        "nickname": "Takma Ad",
+        "roles": "Rol Sayısı",
+        "joined_discord": "Discord'a Katılma Tarihi",
+        "joined_server": "Sunucuya Katılma Tarihi",
+        "acknowledgements": {
+          "title": "Yetkiler",
+          "member": "Üye",
+          "moderator": "Moderatör",
+          "manager": "Yönetici",
+          "admin": "Admin",
+          "owner": "Sunucu Sahibi"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Bot Gecikmesi",
+        "api": "API Gecikmesi",
+        "database": "Veritabanı Gecikmesi",
+        "socket": "Socket Gecikmesi",
+        "offline": "Çevrimdışı",
+        "error": "Hata"
+      },
+      "server": {
+        "full_name": "Sunucu Adı",
+        "identification": "ID",
+        "roles": "Roller",
+        "created": "Oluşturulma Tarihi",
+        "member_count": "Üye Sayısı",
+        "bots_count": "Bot Sayısı",
+        "verification_level": "Doğrulama Seviyesi",
+        "boosts_count": "Boost Sayısı",
+        "emoji_count": "Emoji Sayısı",
+        "sticker_count": "Sticker Sayısı",
+        "owner": "Sunucu Sahibi",
+        "channels": "Kanallar",
+        "text_channels": "Yazı Kanalları",
+        "voice_channels": "Ses Kanalları",
+        "locale": "Dil",
+        "invites_created": "Oluşturulan Davetler",
+        "description": "Sunucu Açıklaması",
+        "no_description": "Açıklama Yok"
+      },
+      "invite": {
+        "description": "Lutex ile sunucunu bir sonraki seviyeye taşımaya hazır mısın? Benzersiz bir Discord bot deneyimi için aşağıdaki butona tıkla!",
+        "add": "Hemen Ekle!"
+      },
+      "invites": {
+        "title": "Lutex Tarafından Takip Ediliyor",
+        "fake": "Sahte Davetler",
+        "left": "Ayrılan Davetler",
+        "joined": "Toplam Katılım",
+        "total": "[user]'ın [guild] sunucusundaki toplam daveti:",
+        "total1": "[guild] sunucusundaki toplam davet:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "Atılacak kullanıcıyı etiketle",
+        "invalid_permissions": "Bu kullanıcıyı atmak için yetkin yok",
+        "self_invalid_permissions": "Bu kullanıcıyı atma yetkim yok",
+        "kicked": "[user] atıldı | **Sebep**: [reason]",
+        "no_reason": "Sebep belirtilmedi"
+      },
+      "ban": {
+        "no_target": "Yasaklanacak kullanıcıyı etiketle",
+        "invalid_permissions": "Bu kullanıcıyı yasaklama yetkin yok",
+        "self_invalid_permissions": "Bu kullanıcıyı yasaklama yetkim yok",
+        "banned": "[user] yasaklandı | **Sebep**: [reason]",
+        "no_reason": "Sebep belirtilmedi"
+      },
+      "unban": {
+        "no_target": "Yasağı kaldırılacak kullanıcıyı etiketle",
+        "invalid_permissions": "Bu kullanıcının yasağını kaldırma yetkin yok",
+        "self_invalid_permissions": "Bu kullanıcının yasağını kaldırma yetkim yok",
+        "unbanned": "[user] yasağı kaldırıldı",
+        "no_reason": "Sebep belirtilmedi",
+        "failed": "[user] yasağı kaldırılamadı",
+        "invalid_user": "Geçersiz kullanıcı ID'si"
+      },
+      "mute": {
+        "no_target": "Susturulacak kullanıcıyı etiketle",
+        "invalid_permissions": "Bu kullanıcıyı susturma yetkin yok",
+        "self_invalid_permissions": "Bu kullanıcıyı susturma yetkim yok",
+        "muted": "[user] susturuldu | **Sebep**: [reason]",
+        "no_reason": "Sebep belirtilmedi",
+        "failed": "Kullanıcı susturulamadı",
+        "self_mute": "Kendini susturamazsın!"
+      },
+      "mute-check": {
+        "not_muted": "[user] susturulmamış",
+        "title": "Susturma Kontrolü",
+        "user": "Susturan",
+        "time": "Kalan Süre",
+        "reason": "Sebep",
+        "unlimited": "Sınırsız",
+        "unknown": "Bilinmiyor",
+        "type": "Tür"
+      },
+      "timeout": {
+        "no_target": "Timeout uygulanacak kullanıcıyı etiketle",
+        "invalid_permissions": "Bu kullanıcıya timeout yetkin yok",
+        "self_invalid_permissions": "Bu kullanıcıya timeout yetkim yok",
+        "timed_out": "[user] timeout'a alındı | **Sebep**: [reason]",
+        "no_reason": "Sebep belirtilmedi",
+        "failed": "Timeout uygulanamadı",
+        "invalid_time": "Geçersiz zaman formatı",
+        "long_time": "Timeout süresi 28 günden az olmalı"
+      },
+      "nickname": {
+        "no_target": "Yeniden adlandırılacak kullanıcıyı etiketle",
+        "error": "İstek işlenirken hata",
+        "changed": [
+          "[user]'ın yeni adı: [new]!",
+          "[user] artık [new] olarak anılacak!",
+          "[user]'ın yeni takma adı: [new]",
+          "[user] yeniden markalaştı: [new]",
+          "[user] artık [new]"
+        ],
+        "reset": "[user]'ın takma adı sıfırlandı",
+        "failed": "Takma ad değiştirilemedi. Yetkilerimi ve rol sıralamasını kontrol et",
+        "invalid_permissions": "[user]'ın takma adını değiştiremezsin"
+      },
+      "vkick": {
+        "no_target": "Ses kanalından atılacak kullanıcıyı etiketle",
+        "no_vc": "[user] bir ses kanalında değil",
+        "failed": "Ses kanalından atılamadı. Yetkileri ve rol sıralamasını kontrol et",
+        "kicked": "[user], [channel] kanalından atıldı",
+        "invalid_permissions": "[user]'ı ses kanalından atamazsın",
+        "self_kick": "Kendini atamazsın! Kanaldan çıkabilirsin."
+      },
+      "voice-mute": {
+        "no_target": "Sesli susturulacak kullanıcıyı etiketle",
+        "no_vc": "[user] bir ses kanalında değil",
+        "failed": "Sesli susturma başarısız. Yetkileri ve rol sıralamasını kontrol et",
+        "muted": "[user], [channel] kanalında susturuldu",
+        "invalid_permissions": "[user]'ı sesli susturamazsın",
+        "no_reason": "Sebep belirtilmedi",
+        "self_mute": "Kendini susturamazsın!"
+      },
+      "voice-unmute": {
+        "no_target": "Sesli susturması kaldırılacak kullanıcıyı etiketle",
+        "no_vc": "[user] bir ses kanalında değil",
+        "failed": "Susturma kaldırılamadı. Yetkileri ve rol sıralamasını kontrol et",
+        "unmuted": "[user], [channel] kanalında susturması kaldırıldı",
+        "invalid_permissions": "[user]'ın sesli susturmasını kaldıramazsın",
+        "no_reason": "Sebep belirtilmedi",
+        "self_unmute": "Kendi susturmanı kaldıramazsın!"
+      },
+      "unmute": {
+        "no_target": "Susturması kaldırılacak kullanıcıyı etiketle",
+        "failed": "Susturma kaldırılamadı. Yetkileri ve rol sıralamasını kontrol et",
+        "unmuted": "[user]'ın susturması kaldırıldı",
+        "invalid_permissions": "[user]'ın susturmasını kaldıramazsın",
+        "no_reason": "Sebep belirtilmedi",
+        "self_unmute": "Kendi susturmanı kaldıramazsın!"
+      },
+      "untimeout": {
+        "no_target": "Timeout'u kaldırılacak kullanıcıyı etiketle",
+        "invalid_permissions": "Timeout kaldırma yetkin yok",
+        "self_invalid_permissions": "Timeout kaldırma yetkim yok",
+        "timed_out": "[user]'ın timeout'u kaldırıldı",
+        "no_reason": "Sebep belirtilmedi",
+        "failed": "Timeout kaldırılamadı"
+      },
+      "clear": {
+        "nan": "Geçerli bir sayı gir",
+        "clearing": "Mesajlar temizleniyor...",
+        "cleared": "[number] mesaj temizlendi"
+      },
+      "move": {
+        "no_target": "Taşınacak kullanıcıyı seç",
+        "wrong_type": "Geçerli bir ses kanalı seç",
+        "no_channel": "Hedef kanal bulunamadı",
+        "no_vc": "[user] bir ses kanalında değil",
+        "failed": "[user] [channel] kanalına taşınamadı. Yetkileri kontrol et",
+        "sameChannel": "[user] zaten [channel] kanalında",
+        "moved": "[user] [channel] kanalına taşındı"
+      },
+      "move_all": {
+        "wrong_type": "Geçersiz ses kanalı seçildi",
+        "no_from": "Kaynak kanal bulunamadı",
+        "no_to": "Hedef kanal bulunamadı",
+        "sameChannel": "Aynı kanala taşınamaz",
+        "moved": "Üyeler [channel] kanalına taşındı\n> Başarılı: [success]\n> Başarısız: [fails]"
+      },
+      "role": {
+        "no_target": "Bir kullanıcıyı etiketle",
+        "highest": "Kendi rollerinden yüksek rol atayamazsın",
+        "failed": "Rol değiştirilemedi. Yetkileri kontrol et",
+        "added": "[role] rolü [user]'a verildi",
+        "removed": "[role] rolü [user]'dan alındı",
+        "no_role": "Atanacak roller seçin"
+      },
+      "points_set": {
+        "no_target": "Bir üye seç",
+        "invalid_points": "Geçersiz puan değeri",
+        "set": "[user]'ın puanı [points] olarak ayarlandı"
+      },
+      "points": {
+        "info": "[user]'ın [points] puanı var!",
+        "title": "Sayfa",
+        "member": "Üye",
+        "no_points": "[guild] sunucusunda puan kaydı yok",
+        "points": "Puanlar",
+        "failed": "Puan verileri alınamadı",
+        "nan": "Geçersiz sayfa numarası"
+      },
+      "points_inc": {
+        "no_target": "Bir üye seç",
+        "invalid_points": "Geçersiz puan değeri",
+        "set": "[user]'ın puanı [points] kadar arttırıldı"
+      },
+      "points_dec": {
+        "no_target": "Bir üye seç",
+        "invalid_points": "Geçersiz puan değeri",
+        "set": "[user]'ın puanı [points] kadar azaltıldı"
+      },
+      "points_reset": {
+        "reset": "[user]'ın puanları sıfırlandı",
+        "title": "Puanları Sıfırla",
+        "cancel": "İptal",
+        "confirm": "Onayla",
+        "description": "TÜM puanları sıfırlamak istediğinize emin misiniz? Bu işlem geri alınamaz!",
+        "not_same": "Bu komutu sen başlatmadın",
+        "global_reset": "[count] üyenin puanı sıfırlandı"
+      },
+      "lock": {
+        "failed": "[role] rolü [channel] kanalında kilitlenemedi. Yetkileri kontrol et",
+        "success": "[role] rolü [channel] kanalında kilitlendi"
+      },
+      "unlock": {
+        "failed": "[role] rolü [channel] kanalının kilidi açılamadı. Yetkileri kontrol et",
+        "success": "[role] rolü [channel] kanalının kilidi açıldı"
+      },
+      "hide": {
+        "failed": "[channel] kanalı [role] rolünden gizlenemedi. Yetkileri kontrol et",
+        "success": "[channel] kanalı [role] rolünden gizlendi"
+      },
+      "show": {
+        "failed": "[channel] kanalı [role] rolüne gösterilemedi. Yetkileri kontrol et",
+        "success": "[channel] kanalı [role] rolüne gösterildi"
+      },
+      "slowmode": {
+        "reset": "Slowmode kapatıldı",
+        "failed": "Slowmode ayarlanamadı. Yetkileri kontrol et",
+        "set": "Slowmode [time] olarak ayarlandı"
+      },
+      "warn": {
+        "no_target": "Bir kullanıcıyı etiketle",
+        "no_reason": "Bir sebep belirt",
+        "title": "Uyarıldın!",
+        "by": "Yetkili",
+        "date": "Tarih",
+        "reason": "Sebep",
+        "content": "Merhaba [user], bir uyarı aldın!",
+        "warned": "[user] uyarıldı!",
+        "invalid_permissions": "[user]'ı uyaramazsın",
+        "reason_too_long": "Sebep çok uzun",
+        "self_warn": "Kendini uyaramazsın",
+        "bots": "Botlar uyarılamaz"
+      },
+      "warn-remove": {
+        "removed": "[number] uyarı kaldırıldı"
+      },
+      "warnings": {
+        "nan": "Geçersiz sayfa numarası",
+        "no_warnings": "[guild] sunucusunda uyarı yok",
+        "no_warnings_user": "[user]'ın uyarısı yok",
+        "title": "Uyarılar",
+        "by": "Yetkili",
+        "to": "Kullanıcı",
+        "no_target": "Geçersiz kullanıcı etiketlendi",
+        "not_same_user": "Bu komutu sen başlatmadın"
+      },
+      "roles": {
+        "title": "Sayfa",
+        "members": "Üyeler"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "Toplam XP",
+        "rank": "Sıralama",
+        "error": "Sıralama alınamadı",
+        "nobots": "Botların profili görüntülenemez"
+      },
+      "top": {
+        "title": "Lider Tablosu",
+        "text": "Metin XP",
+        "voice": "Ses XP",
+        "xp": "XP",
+        "no_record": "XP verisi yok"
+      },
+      "xp_add": {
+        "no_target": "Bir üyeyi etiketle",
+        "invalid_type": "Tür seçin: [types]",
+        "invalid_xp": "Geçersiz XP miktarı",
+        "added": "[member]'a +[xp] XP eklendi"
+      },
+      "xp_remove": {
+        "no_target": "Bir üyeyi etiketle",
+        "invalid_type": "Tür seçin: [types]",
+        "invalid_xp": "Geçersiz XP miktarı",
+        "added": "[member]'dan -[xp] XP silindi"
+      },
+      "xp_set": {
+        "no_target": "Bir üyeyi etiketle",
+        "invalid_type": "Tür seçin: [types]",
+        "invalid_xp": "Geçersiz XP miktarı",
+        "added": "[member]'ın XP'si [xp] olarak ayarlandı"
+      },
+      "xp_reset": {
+        "reseted": "[member]'ın XP'si sıfırlandı",
+        "title": "Uyarı!",
+        "description": "Bu işlem TÜM XP'yi KALICI olarak sıfırlar. Onayla:",
+        "reset": "Sıfırla",
+        "invalid_type": "Tür seçin: [types]",
+        "reset_server": "[count] üyenin XP'si sıfırlandı",
+        "not_allowed": "İşlem reddedildi"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Denetim Kayıtları",
+    "global": {
+      "changes": "Değişiklikler",
+      "old": "Eski Değer",
+      "new": "Yeni Değer",
+      "channel": {
+        "name": "Kanal Adı",
+        "id": "Kanal ID'si",
+        "parent": "Kategori",
+        "parentId": "Kategori ID'si",
+        "unknown": "Bilinmiyor",
+        "perms": {
+          "title": "İzinler",
+          "desc": "Toplam İzinler",
+          "allow": "İzin Verildi",
+          "deny": "Reddedildi"
+        },
+        "type": "Kanal Türü",
+        "types": {
+          "0": "Metin",
+          "1": "Özel Mesaj",
+          "2": "Ses",
+          "3": "Grup Mesajı",
+          "4": "Kategori",
+          "5": "Duyuru",
+          "10": "Duyuru Thread",
+          "11": "Herkese Açık Thread",
+          "12": "Özel Thread",
+          "13": "Sahne",
+          "14": "Dizin",
+          "15": "Forum",
+          "16": "Medya"
+        }
+      },
+      "perms": {
+        "no-data": "Veri Yok",
+        "changed-for": "Hedef",
+        "tg-channel": "Kanal",
+        "allowed": "İzin Verildi",
+        "old-perms": "Eski İzinler",
+        "new-perms": "Yeni İzinler",
+        "deny": "Reddedildi",
+        "allow": "İzin Verildi"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Sunucu Güncellendi",
+        "description": "Sunucu ayarları değiştirildi"
+      },
+      "channel_create": {
+        "title": "Kanal Oluşturuldu",
+        "description": "Yeni kanal eklendi"
+      },
+      "channel_update": {
+        "title": "Kanal Güncellendi",
+        "description": "Kanal ayarları değiştirildi"
+      },
+      "channel_delete": {
+        "title": "Kanal Silindi",
+        "description": "Kanal kaldırıldı"
+      },
+      "channel_overwrite_create": {
+        "title": "İzin Eklendi",
+        "description": "Kanal izni oluşturuldu"
+      },
+      "channel_overwrite_update": {
+        "title": "İzin Güncellendi",
+        "description": "Kanal izni değiştirildi"
+      },
+      "channel_overwrite_delete": {
+        "title": "İzin Kaldırıldı",
+        "description": "Kanal izni silindi"
+      },
+      "member_kick": {
+        "title": "Üye Atıldı",
+        "description": "Üye sunucudan çıkarıldı"
+      },
+      "member_join": {
+        "title": "Üye Katıldı",
+        "description": "Yeni üye katıldı"
+      },
+      "member_leave": {
+        "title": "Üye Ayrıldı",
+        "description": "Üye sunucudan ayrıldı"
+      },
+      "member_prune": {
+        "title": "Üyeler Temizlendi",
+        "description": "Etkin olmayan üyeler kaldırıldı"
+      },
+      "member_ban_add": {
+        "title": "Üye Yasaklandı",
+        "description": "Üyeye yasak geldi"
+      },
+      "member_ban_remove": {
+        "title": "Üye Yasağı Kaldırıldı",
+        "description": "Yasak kaldırıldı"
+      },
+      "member_update": {
+        "title": "Üye Güncellendi",
+        "description": "Üye bilgileri değiştirildi"
+      },
+      "member_role_update": {
+        "title": "Roller Güncellendi",
+        "description": "Üye rolleri değiştirildi"
+      },
+      "member_move": {
+        "title": "Üye Taşındı",
+        "description": "Ses kanalları arasında taşındı"
+      },
+      "member_vc_join": {
+        "title": "Ses Kanalına Katılım",
+        "description": "Ses kanalına katıldı"
+      },
+      "member_vc_leave": {
+        "title": "Ses Kanalından Ayrılış",
+        "description": "Ses kanalından ayrıldı"
+      },
+      "bot_add": {
+        "title": "Bot Eklendi",
+        "description": "Sunucuya yeni bot eklendi"
+      },
+      "role_create": {
+        "title": "Rol Oluşturuldu",
+        "description": "Yeni rol eklendi"
+      },
+      "role_update": {
+        "title": "Rol Güncellendi",
+        "description": "Rol ayarları değiştirildi"
+      },
+      "role_delete": {
+        "title": "Rol Silindi",
+        "description": "Rol kaldırıldı"
+      },
+      "invite_create": {
+        "title": "Davet Oluşturuldu",
+        "description": "Yeni davet oluşturuldu"
+      },
+      "invite_update": {
+        "title": "Davet Güncellendi",
+        "description": "Davet ayarları değiştirildi"
+      },
+      "invite_delete": {
+        "title": "Davet Silindi",
+        "description": "Davet kaldırıldı"
+      },
+      "webhook_create": {
+        "title": "Webhook Oluşturuldu",
+        "description": "Yeni webhook eklendi"
+      },
+      "webhook_update": {
+        "title": "Webhook Güncellendi",
+        "description": "Webhook ayarları değiştirildi"
+      },
+      "webhook_delete": {
+        "title": "Webhook Silindi",
+        "description": "Webhook kaldırıldı"
+      },
+      "emoji_create": {
+        "title": "Emoji Eklendi",
+        "description": "Yeni emoji oluşturuldu"
+      },
+      "emoji_update": {
+        "title": "Emoji Güncellendi",
+        "description": "Emoji değiştirildi"
+      },
+      "emoji_delete": {
+        "title": "Emoji Silindi",
+        "description": "Emoji kaldırıldı"
+      },
+      "message_delete": {
+        "title": "Mesaj Silindi",
+        "description": "Mesaj kaldırıldı"
+      },
+      "message_bulk_delete": {
+        "title": "Toplu Silme",
+        "description": "Çoklu mesaj silindi"
+      },
+      "message_pin": {
+        "title": "Mesaj Sabitlendi",
+        "description": "Mesaj sabitlendi"
+      },
+      "message_unpin": {
+        "title": "Mesaj Sabitliği Kaldırıldı",
+        "description": "Sabit mesaj kaldırıldı"
+      },
+      "sticker_create": {
+        "title": "Sticker Eklendi",
+        "description": "Yeni sticker oluşturuldu"
+      },
+      "sticker_update": {
+        "title": "Sticker Güncellendi",
+        "description": "Sticker değiştirildi"
+      },
+      "sticker_delete": {
+        "title": "Sticker Silindi",
+        "description": "Sticker kaldırıldı"
+      },
+      "thread_create": {
+        "title": "Thread Oluşturuldu",
+        "description": "Yeni thread başlatıldı"
+      },
+      "thread_update": {
+        "title": "Thread Güncellendi",
+        "description": "Thread ayarları değiştirildi"
+      },
+      "thread_delete": {
+        "title": "Thread Silindi",
+        "description": "Thread kaldırıldı"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Kullanıcı",
+        "globalName": "Genel Ad",
+        "id": "Kullanıcı ID'si",
+        "creationDate": "Hesap Oluşturulma Tarihi",
+        "reason": "Sebep",
+        "joinedDate": "Sunucuya Katılma Tarihi"
+      },
+      "member_join": {
+        "member": "Üye",
+        "created_date": "Discord Katılma Tarihi",
+        "display": "Görünen Ad",
+        "count": "Üye Numarası"
+      },
+      "member_leave": {
+        "member": "Üye",
+        "created_date": "Discord Katılma Tarihi",
+        "joined_date": "Sunucuya Katılma Tarihi",
+        "display": "Görünen Ad",
+        "count": "Toplam Üye"
+      },
+      "member_prune": {
+        "removed": "Kaldırılan Üyeler",
+        "days": "Gün Limiti"
+      },
+      "member_update": {
+        "target": "Güncellenen Üye"
+      },
+      "member_roles_update": {
+        "user_updated": "Üye",
+        "added_roles": "Eklenen Roller",
+        "removed_roles": "Kaldırılan Roller"
+      },
+      "member_vc_join": {
+        "joined_channel": "Kanal",
+        "user": "Kullanıcı"
+      },
+      "member_vc_leave": {
+        "left_channel": "Kanal",
+        "user": "Kullanıcı"
+      },
+      "member_vc_move": {
+        "oldChannel": "Eski Kanal",
+        "newChannel": "Yeni Kanal",
+        "user": "Kullanıcı"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Ekleyen"
+      },
+      "role_create": {
+        "role": "Rol",
+        "name": "Ad",
+        "id": "ID",
+        "color": "Renk",
+        "permissions": "İzinler"
+      },
+      "invite_create": {
+        "code": "Kod",
+        "channel": "Kanal",
+        "maxAge": "Süre",
+        "maxUses": "Maksimum Kullanım",
+        "temporary": "Geçici",
+        "inviter": "Oluşturan"
+      },
+      "webhook_create": {
+        "id": "ID",
+        "channel": "Kanal",
+        "name": "Ad"
+      },
+      "emoji_create": {
+        "emoji": "Emoji",
+        "id": "ID",
+        "name": "Ad"
+      },
+      "message_delete": {
+        "content": "İçerik",
+        "noembeds": "Gömülü İçerik",
+        "noattach": "Dosya Eklentileri",
+        "channel": "Kanal"
+      },
+      "message_bulk_delete": {
+        "channel": "Kanal",
+        "number": "Silinen Mesaj Sayısı"
+      },
+      "message_pin": {
+        "message": "Mesaj",
+        "channel": "Kanal",
+        "by": "Yazar",
+        "link": "Bağlantı"
+      },
+      "sticker_create": {
+        "name": "Ad",
+        "id": "ID",
+        "description": "Açıklama"
+      },
+      "thread_create": {
+        "name": "Ad",
+        "parent": "Ana Kanal",
+        "id": "ID"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Baskın etkinliği nedeniyle kanal kilitlendi",
+      "channel-locked-duration": "[duration] sonra açılacak",
+      "channel-unlocked": "Kanal kilidi açıldı"
+    }
+  },
+  "leveling": {
+    "minutes": "dakika",
+    "from": "Gönderen"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Yasaklı kelime",
+      "warn": "Yasaklı Kelimeler"
+    },
+    "spam": {
+      "new_cooldown": "Kanal bekleme süresi ayarlandı: ",
+      "seconds": "saniye"
+    },
+    "dupli_text": {
+      "warn": "Tekrar Eden Metin"
+    },
+    "dupli_message": {
+      "warn": "Tekrar Eden Mesaj"
+    },
+    "spammed_caps": {
+      "warn": "Aşırı Büyük Harf"
+    },
+    "spammed_emoji": {
+      "warn": "Aşırı Emoji"
+    },
+    "mass_mention": {
+      "warn": "Toplu Etiketleme"
+    },
+    "long_messages": {
+      "warn": "Uzun Mesaj"
+    },
+    "links": {
+      "warn": "Link Paylaşımı"
+    },
+    "invites": {
+      "warn": "Davet Paylaşımı"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user], [type] limitinin [limit] kullanıldı ([usage] kaldı)",
+        "exceeded": "[user], [type] limitini aştı",
+        "recovered": "İşlem geri alındı",
+        "punished": "[user] cezalandırıldı"
+      },
+      "noTime": "Zaman limiti yok"
+    },
+    "ban": {
+      "reason": "Yasaklama Limiti Aşıldı"
+    },
+    "kick": {
+      "reason": "Atma Limiti Aşıldı"
+    },
+    "role_create": {
+      "reason": "Rol Oluşturma Limiti"
+    },
+    "role_update": {
+      "reason": "Rol Güncelleme Limiti"
+    },
+    "role_delete": {
+      "reason": "Rol Silme Limiti"
+    },
+    "dangerous_role": {
+      "reason": "Tehlikeli Rol Limiti"
+    },
+    "channel_delete": {
+      "reason": "Kanal Silme Limiti"
+    },
+    "channel_create": {
+      "reason": "Kanal Oluşturma Limiti"
+    },
+    "channel_update": {
+      "reason": "Kanal Güncelleme Limiti"
+    },
+    "guild_name": {
+      "reason": "Sunucu Adı Değişim Limiti"
+    },
+    "guild_icon": {
+      "reason": "Sunucu İkonu Değişim Limiti"
+    },
+    "member_prune": {
+      "reason": "Üye Temizleme Limiti"
+    },
+    "vanity": {
+      "reason": "Özel URL Değişim Limiti"
+    },
+    "emoji_delete": {
+      "reason": "Emoji Silme Limiti"
+    },
+    "emoji_create": {
+      "reason": "Emoji Oluşturma Limiti"
+    },
+    "emoji_update": {
+      "reason": "Emoji Güncelleme Limiti"
+    },
+    "invite_delete": {
+      "reason": "Davet Oluşturma Limiti"
+    },
+    "bot_add": {
+      "reason": "Bot Ekleme Limiti"
+    },
+    "member_dangerous": {
+      "reason": "Tehlikeli Rol Atama"
+    },
+    "message_pin": {
+      "reason": "Sabitleme Limiti Aşıldı"
+    },
+    "message_unpin": {
+      "reason": "Sabit Kaldırma Limiti Aşıldı"
+    }
+  }
+}

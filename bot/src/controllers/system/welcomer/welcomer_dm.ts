@@ -1,0 +1,61 @@
+import { replaceKeys } from "@functions/javascript/utils";
+import inviteModel, { IInvite } from "@schemas/lutex/server/server_invites.schema";
+import { IWelcomerDmInformation } from "@schemas/lutex/server/server_welcomer_dm.schema";
+import { GuildMember } from "discord.js";
+
+export default async function handleDmWelcomer({ settings, member, inviteInfo }: { settings: IWelcomerDmInformation, member: GuildMember, inviteInfo: Partial<{ type: "unknown" | "normal" | "self" | "vanity" | "fake", invite: IInvite | null }> }) {
+    try {
+        const { guild } = member;
+        if (!guild) return;
+
+        const vars: Record<string, any> = {
+            "member": `${member}`,
+            "memberName": `${member.user?.globalName ?? ""}`,
+            "memberUsername": `${member.user.username}`,
+            "memberId": `${member.id}`,
+            "memberCreated": `${Math.floor(member.user.createdTimestamp / 1000)}`,
+            "guild": `${guild.name}`,
+            "guildCount": `${guild.memberCount}`
+        };
+
+        if (inviteInfo.type !== "unknown") {
+            try {
+                const invite = inviteInfo.invite;
+                if (invite) {
+                    vars.inviterCode = invite.code;
+                    vars.inviteCode = invite.code;
+                    const inviter = await guild.members.fetch(inviteInfo.invite?.inviterId ?? "");
+                    if (inviter) {
+                        vars.inviter = `${inviter}`;
+                        vars.inviterName = `${inviter.user.globalName}`;
+                        vars.inviterUsername = `${inviter.user.username}`;
+                        vars.inviterId = `${inviter.user.id}`;
+                        vars.inviterCreated = `${Math.floor(inviter.user.createdTimestamp / 1000)}`;
+                        vars.inviterJoined = `${Math.floor(inviter?.joinedTimestamp ?? 0 / 1000)}`;
+
+                        let data = await inviteModel.find({ guildId: guild.id, userId: inviter.id });
+                        let totalJoined = data.reduce((sum, item) => sum + item.joinedMembers.length, 0);
+                        let totalLeaves = data.reduce((sum, item) => sum + item.leftMembers.length, 0);
+                        let fake = data.reduce((sum, item) => sum + item.fakeMembers.length, 0);
+                        if (totalJoined === 0) fake = 0;
+
+                        vars.fakeInvites = fake;
+                        vars.leaves = totalLeaves;
+                        vars.invites = totalJoined - totalLeaves;
+                    }
+                }
+            } catch (err) {
+                console.log(err);
+            }
+        }
+
+        const msg = replaceKeys(member.user.bot ? settings.bot : settings[(inviteInfo.type === "fake" ? "normal" : inviteInfo.type) ?? "unknown"], vars)
+        try {
+            const userDM = await member.user.createDM()
+            if (userDM) await userDM.send({ content: msg })
+        } catch (err) {
+        }
+    } catch (err) {
+        console.log(err)
+    }
+}

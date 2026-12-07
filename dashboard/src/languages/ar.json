@@ -1,0 +1,2211 @@
+{
+    "metadata": {
+        "main": {
+            "title": "Lutex | بوت ديسكورد",
+            "description": "حوّل سيرفر الديسكورد الخاص بك مع Lutex - البوت الشامل الذي يسهل إدارة السيرفر، يعزز التفاعل، ويحمي مجتمعك. استمتع بميزات متقدمة مثل الإشراف، الحماية من الغارات، أنظمة اقتصاد مخصصة، السحوبات التلقائية، وإدارة التذاكر بكفاءة، كل ذلك لتعزيز أداء سيرفرك وتفاعل الأعضاء."
+        },
+        "dashboard": {
+            "settings": {
+                "title": "لوحة التحكم | الإعدادات",
+                "description": "اضبط إعدادات سيرفرك بسلاسة باستخدام لوحة تحكم Lutex البديهية. غيّر اللغات، البادئات، وخيارات الإضافات لتجربة ديسكورد مخصصة."
+            },
+            "commands": {
+                "title": "لوحة التحكم | الأوامر",
+                "description": "حسّن عمليات سيرفرك عن طريق تخصيص كل أمر في Lutex. فعّل أو عطّل الأوامر وحدد الصلاحيات بناءً على الأدوار لضمان سلاسة العمل."
+            },
+            "dashboard-perms": {
+                "title": "لوحة التحكم | صلاحيات اللوحة",
+                "description": "تحكم في الوصول إلى لوحة التحكم بدقة. حدد الصلاحيات المخصصة للحفاظ على الأمان وتبسيط الإدارة."
+            },
+            "welcomer": {
+                "title": "لوحة التحكم | الترحيب",
+                "description": "انطباع أولي مميز مع رسائل ترحيب ووداع مخصصة. عزز جو سيرفرك بتحية الأعضاء الجدد باحترافية."
+            },
+            "autoroles": {
+                "title": "لوحة التحكم | الأدوار التلقائية",
+                "description": "بسّط الإدارة المجتمعية عن طريق تعيين الأدوار تلقائيًا للأعضاء، البوتات، والدعوات المحددة. ضمان عملية انضمام سلسة وهيكل سيرفر منظم."
+            },
+            "logs": {
+                "title": "لوحة التحكم | سجلات التدقيق",
+                "description": "حافظ على أمان مجتمعك مع سجلات تدقيق شاملة. تتبع كل نشاطات السيرفر بالتفصيل وكن على اطلاع بالتحديثات الفورية."
+            },
+            "responder": {
+                "title": "لوحة التحكم | الرد التلقائي",
+                "description": "عزز التفاعل مع ردود تلقائية على الاستفسارات الشائعة. أنشئ ردودًا ديناميكية لتحسين الدعم وتبسيط التواصل."
+            },
+            "embeds": {
+                "title": "لوحة التحكم | الرسائل المضمنة",
+                "description": "أنشئ رسائل مُضمنة جذابة مصممة لهوية سيرفرك. خصّص التخطيطات، الألوان، والمحتوى لعرض فريد ومؤثر."
+            },
+            "protection": {
+                "title": "لوحة التحكم | الحماية",
+                "description": "احمي مجتمع ديسكورد الخاص بك مع ميزات أمان متقدمة من Lutex. استمتع بدفاعات قوية ضد التهديدات مع الحفاظ على بيئة ودية."
+            },
+            "anti-raid": {
+                "title": "لوحة التحكم | مضاد الغارات",
+                "description": "احمي سيرفرك من السبام، الغارات، والهجمات الضارة بأدوات متطورة. حافظ على أمان مجتمعك بإجراءات وقائية استباقية."
+            },
+            "leveling": {
+                "title": "لوحة التحكم | نظام المستويات",
+                "description": "عزز التفاعل بنظام مستويات قابل للتخصيص بالكامل. حدد معدلات XP فريدة، عيّن أدوار مكافأة، واحتفل بإنجازات الأعضاء لتعزيز الحيوية المجتمعية."
+            },
+            "automod": {
+                "title": "لوحة التحكم | الإشراف التلقائي",
+                "description": "بسّط الإشراف بأدوات ذكية. نفّذ القواعد بسهولة وحافظ على بيئة متناغمة مع إعدادات الإشراف التلقائي في Lutex."
+            }
+        }
+    },
+    "global": {
+        "popular": "شائع",
+        "most_popular": "الأكثر شيوعًا",
+        "components": {
+            "mentionSelector": {
+                "removeItem": "إزالة {name}",
+                "searchOptions": "بحث",
+                "noOptions": "لا توجد نتائج."
+            },
+            "401": {
+                "title": "وصول غير مصرح به",
+                "description": "عذرًا، ليس لديك صلاحية الوصول إلى هذه الصفحة. يرجى تسجيل الدخول أو التواصل مع الدعم للمساعدة.",
+                "button": {
+                    "back": "رجوع",
+                    "support": "اتصل بالدعم",
+                    "login": "تسجيل الدخول"
+                }
+            },
+            "403": {
+                "title": "تم الرفض",
+                "description": "غير مصرح لك بمشاهدة هذه الصفحة.",
+                "footer": "إذا كنت تعتقد أن هذا خطأ، يرجى التواصل مع الدعم.",
+                "button": {
+                    "back": "رجوع",
+                    "support": "اتصل بالدعم"
+                }
+            },
+            "404": {
+                "title": "الصفحة غير موجودة",
+                "description": "الصفحة التي تبحث عنها غير موجودة.",
+                "footer": "إذا كنت تعتقد أن هذا خطأ، يرجى التواصل مع الدعم.",
+                "button": {
+                    "back": "رجوع",
+                    "support": "اتصل بالدعم"
+                }
+            },
+            "themes_selector": {
+                "themes": {
+                    "dark": "داكن",
+                    "light": "أبيض"
+                }
+            },
+            "color_picker": {
+                "choose": "اختر لونًا",
+                "hex": "رمز اللون",
+                "invalid": "أدخل رمز لون من ستة أحرف، مثل #4285F4.",
+                "apply": "تطبيق"
+            },
+            "unsaved_content": {
+                "title": "تغييرات غير محفوظة",
+                "buttons": {
+                    "save": "حفظ",
+                    "cancel": "إلغاء"
+                }
+            },
+            "dropdown": {
+                "title": "اختر العناصر",
+                "no_items": "لا توجد عناصر",
+                "searchHolder": "بحث"
+            },
+            "channelsDropdown": {
+                "channel_404": "قناة_محذوفة",
+                "select_channel": "اختر قناة",
+                "no_channels": "لا توجد قنوات"
+            },
+            "rolesDropdown": {
+                "select_roles": "اختر الأدوار",
+                "roles_404": "دور_غير_معروف",
+                "no_roles": "لا توجد أدوار"
+            },
+            "embed": {
+                "author": {
+                    "placeholder": "اسم المؤلف"
+                },
+                "title": {
+                    "placeholder": "عنوان الرسالة المضمنة"
+                },
+                "description": {
+                    "placeholder": "وصف الرسالة المضمنة"
+                },
+                "fields": {
+                    "button": "إضافة حقل جديد",
+                    "title": {
+                        "placeholder": "عنوان الحقل"
+                    },
+                    "value": {
+                        "placeholder": "قيمة الحقل"
+                    }
+                },
+                "footer": {
+                    "placeholder": "تذييل"
+                },
+                "content": {
+                    "placeholder": "محتوى الرسالة المضمنة"
+                }
+            }
+        }
+    },
+    "navbar_component": {
+        "buttons": {
+            "back": "رجوع",
+            "logout": "تسجيل الخروج"
+        }
+    },
+    "sidebar_component": {
+        "channels_label": {
+            "overview": "نظرة عامة",
+            "setup": "إعدادات السيرفر",
+            "dashperms": "صلاحيات اللوحة",
+            "commands": "أوامر السيرفر",
+            "system": "إدارة النظام",
+            "welcomerandgoodbye": "الترحيب والوداع",
+            "autoroles": "الأدوار التلقائية",
+            "audit-logs": "سجلات التدقيق",
+            "auto-responder": "الرد التلقائي",
+            "automod": "الإشراف التلقائي",
+            "embeds": "الرسائل المضمنة",
+            "leveling": "نظام المستويات",
+            "protection": "الحماية",
+            "anti-raid": "مضاد الغارات"
+        },
+        "extended": {
+            "soon": "قريبًا",
+            "maintenance": "صيانة",
+            "new": "جديد"
+        }
+    },
+    "guildSelector": {
+        "account": "الحساب",
+        "back": "رجوع",
+        "servers": "الخوادم",
+        "browseServers": "تصفح الخوادم",
+        "serverSettings": "إعدادات الخادم",
+        "language": "اللغة",
+        "theme": "المظهر",
+        "logout": "تسجيل الخروج",
+        "enabled": "مفعّل",
+        "disabled": "معطّل",
+        "dashboard": "لوحة التحكم",
+        "title": "إدارة خوادم ديسكورد",
+        "description": "اختر خادمًا لفتح لوحة تحكم Lutex وإدارة إعداداته.",
+        "installed": "Lutex مضاف",
+        "notInstalled": "غير مضاف",
+        "members": "عضو",
+        "manage": "إدارة الخادم",
+        "addBot": "إضافة Lutex",
+        "signedIn": "تم تسجيل الدخول",
+        "signInTitle": "سجّل الدخول للمتابعة",
+        "signInDescription": "سجّل الدخول باستخدام ديسكورد لعرض الخوادم التي يمكنك إدارتها.",
+        "signIn": "المتابعة باستخدام ديسكورد",
+        "yourServers": "خوادمك",
+        "installedCount": "مع Lutex",
+        "search": "البحث عن خادم",
+        "refresh": "تحديث الخوادم",
+        "loadError": "تعذّر تحميل خوادمك. حاول تحديث القائمة.",
+        "emptyTitle": "لم يتم العثور على خوادم",
+        "emptySearch": "جرّب كلمة بحث أخرى.",
+        "emptyDescription": "لم يعثر Lutex على خوادم يمكنك إدارتها."
+    },
+    "guildsDropdown": {
+        "search": "البحث عن خادم",
+        "current_server": "الخادم الحالي",
+        "choose_server": "اختر خادمًا للمتابعة",
+        "your_servers": "خوادمك",
+        "no_results": "لا توجد خوادم مطابقة",
+        "no_other_servers": "لا توجد خوادم أخرى متاحة",
+        "select_server": "اختر سيرفر",
+        "profile_overview": "معاينة الملف",
+        "members": "الأعضاء"
+    },
+    "dashboard": {
+        "settingsPage": {
+            "loadError": "تعذّر تحميل إعدادات الخادم. حاول مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "toast_messages": {
+                "success": {
+                    "title": "نجاح",
+                    "message": "تم تحديث الإعدادات بنجاح."
+                },
+                "failed": {
+                    "internal": {
+                        "title": "فشل",
+                        "message": "خطأ داخلي في الخادم."
+                    },
+                    "bad_request": {
+                        "title": "خطأ في الطلب",
+                        "message": "طلب غير صالح. يرجى تحديث الصفحة."
+                    }
+                }
+            },
+            "mainSettings": {
+                "prefix_description": "الرموز المستخدمة قبل الأمر النصي.",
+                "language_description": "اختر لغة البوت في هذا السيرفر.",
+                "title": "الإعدادات الرئيسية",
+                "prefix_title": "بادئة السيرفر",
+                "language_title": "لغة السيرفر",
+                "prefix_holder": "أدخل البادئة"
+            },
+            "plugins": {
+                "heading": "الإضافات",
+                "search": "البحث عن إضافة",
+                "filterLabel": "تصفية الإضافات حسب الحالة",
+                "filterAll": "الكل",
+                "filterOn": "مفعّلة",
+                "filterOff": "معطّلة",
+                "noResults": "لا توجد إضافات تطابق البحث أو التصفية.",
+                "systemPlugins": {
+                    "title": "إضافات النظام",
+                    "description": "مجموعة شاملة من الإضافات المصممة لتبسيط إدارة السيرفر وتعزيز الوظائف.",
+                    "welcomer": {
+                        "title": "الترحيب",
+                        "description": "رحّب بالأعضاء الجدد تلقائيًا."
+                    },
+                    "autoroles": {
+                        "title": "الأدوار التلقائية",
+                        "description": "عيّن الأدوار عند انضمام الأعضاء."
+                    },
+                    "selfroles": {
+                        "title": "الأدوار الذاتية",
+                        "description": "اسمح للأعضاء باختيار أدوارهم."
+                    },
+                    "auditlogs": {
+                        "title": "سجلات التدقيق",
+                        "description": "سجّل أنشطة السيرفر."
+                    },
+                    "responder": {
+                        "title": "الرد التلقائي",
+                        "description": "رد على الرسائل المطابقة."
+                    },
+                    "protection": {
+                        "title": "الحماية",
+                        "description": "احمِ السيرفر من إساءة الاستخدام."
+                    },
+                    "antiraid": {
+                        "title": "مضاد الغارات",
+                        "description": "اكتشف الغارات وأوقفها."
+                    },
+                    "leveling": {
+                        "title": "نظام المستويات",
+                        "description": "كافئ النشاط بالمستويات."
+                    },
+                    "automod": {
+                        "title": "الإشراف التلقائي",
+                        "description": "فلتر المحتوى وطبّق القواعد."
+                    }
+                },
+                "ticketsPlugins": {
+                    "title": "إضافات التذاكر",
+                    "description": "أدوات لإنشاء وإدارة تذاكر الدعم.",
+                    "tickets": {
+                        "title": "التذاكر",
+                        "description": "أدر طلبات دعم الأعضاء."
+                    }
+                },
+                "giveawaysPlugins": {
+                    "title": "إضافات السحوبات",
+                    "description": "ميزات لاستضافة وإدارة السحوبات.",
+                    "giveaways": {
+                        "title": "السحوبات",
+                        "description": "أنشئ السحوبات واختر الفائزين."
+                    }
+                },
+                "invitesPlugins": {
+                    "title": "إضافات الدعوات",
+                    "description": "تتبع وإدارة دعوات السيرفر.",
+                    "trackinvites": {
+                        "title": "تتبع الدعوات",
+                        "description": "تتبّع دعوات السيرفر."
+                    }
+                },
+                "integerationsPlugins": {
+                    "title": "إضافات التكاملات",
+                    "description": "قم بتوصيل سيرفرك بمنصات شهيرة.",
+                    "youtube": {
+                        "title": "تكامل يوتيوب",
+                        "description": "شارك الفيديوهات والبث المباشر."
+                    },
+                    "twitch": {
+                        "title": "تكامل تويتش",
+                        "description": "أعلن عن البث المباشر."
+                    },
+                    "instagram": {
+                        "title": "تكامل إنستجرام",
+                        "description": "شارك تحديثات إنستجرام."
+                    },
+                    "redit": {
+                        "title": "تكامل ريديت",
+                        "description": "شارك تحديثات ريديت."
+                    },
+                    "x": {
+                        "title": "تكامل تويتر",
+                        "description": "شارك المنشورات والنشاط."
+                    },
+                    "facebook": {
+                        "title": "تكامل فيسبوك",
+                        "description": "شارك تحديثات صفحات فيسبوك."
+                    }
+                },
+                "gamesPlugins": {
+                    "title": "إضافات الألعاب",
+                    "description": "ألعاب تفاعلية لتسلية مجتمعك.",
+                    "games": {
+                        "title": "الألعاب",
+                        "description": "أضف ألعابًا تفاعلية."
+                    }
+                }
+            }
+        },
+        "commandsPage": {
+            "directoryTitle": "الأوامر",
+            "directoryDescription": "اختر الأوامر المتاحة وحدد أين يمكن استخدامها.",
+            "settings": "الإعدادات",
+            "decreaseTime": "تقليل وقت {setting}",
+            "increaseTime": "زيادة وقت {setting}",
+            "timeFor": "الوقت بالثواني لـ {setting}",
+            "shortcutDescription": "أضف أسماء بديلة لهذا الأمر.",
+            "shortcutPlaceholder": "أدخل اختصارًا",
+            "addShortcut": "إضافة",
+            "removeItem": "إزالة {name}",
+            "channels": "القنوات",
+            "roles": "الأدوار",
+            "selectChannels": "اختر القنوات",
+            "selectRoles": "اختر الأدوار",
+            "searchOptions": "بحث",
+            "noOptions": "لا توجد نتائج.",
+            "categoryLabel": "فئات الأوامر",
+            "empty": "لا توجد أوامر متاحة لهذا السيرفر.",
+            "noResults": "لا توجد أوامر تطابق بحثك.",
+            "configure": "إعداد الأمر",
+            "loadError": "تعذّر تحميل الأوامر. حاول مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "categories": {
+                "all": "الكل",
+                "general": "عام",
+                "moderation": "الإشراف",
+                "fun": "المرح",
+                "tickets": "التذاكر",
+                "leveling": "نظام المستويات"
+            },
+            "searchTitle": "ابحث عن أمر",
+            "alias": "اختصار الأمر",
+            "toast": {
+                "failed": {
+                    "shortcutlength": {
+                        "title": "فشل",
+                        "message": "طول الاختصار لا يمكن أن يتجاوز 3 أضعاف طول الأمر."
+                    },
+                    "command_404": {
+                        "title": "غير موجود",
+                        "message": "الأمر غير موجود."
+                    },
+                    "duplicated_shortcut": {
+                        "title": "مكرر",
+                        "message": "يجب أن تكون الاختصارات فريدة."
+                    },
+                    "max_shortcuts": {
+                        "title": "الحد الأقصى",
+                        "message": "الحد الأقصى 20 اختصارًا لكل أمر."
+                    },
+                    "max_channels": {
+                        "title": "الحد الأقصى",
+                        "message": "الحد الأقصى 50 قناة مسموح بها."
+                    },
+                    "max_roles": {
+                        "title": "الحد الأقصى",
+                        "message": "الحد الأقصى 50 دورًا مسموح بها."
+                    }
+                },
+                "success": {
+                    "shortcut_removed": {
+                        "title": "نجاح",
+                        "message": "تمت إزالة الاختصار."
+                    },
+                    "shortcut_added": {
+                        "title": "نجاح",
+                        "message": "تمت إضافة الاختصار."
+                    }
+                }
+            },
+            "toggles": {
+                "channels": {
+                    "enabled": "تفعيل في جميع القنوات ما عدا",
+                    "disabled": "تعطيل في جميع القنوات ما عدا"
+                },
+                "roles": {
+                    "enabled": "تفعيل لجميع الأدوار ما عدا",
+                    "disabled": "تعطيل لجميع الأدوار ما عدا"
+                }
+            },
+            "options": {
+                "auto_delete": {
+                    "title": "حذف الأمر (البادئة فقط)",
+                    "description": "حذف رسالة تنفيذ الأمر تلقائيًا."
+                },
+                "response_delete": {
+                    "title": "حذف الرد",
+                    "description": "حذف رد البوت بعد وقت محدد."
+                },
+                "delete_time": {
+                    "placeholder": "أدخل الوقت (الحد الأقصى 60 ثانية)",
+                    "seconds": "ثواني",
+                    "warning": "يجب أن يكون الوقت أقل من دقيقة."
+                }
+            },
+            "toast_saving": {
+                "success": {
+                    "updated": {
+                        "title": "نجاح",
+                        "message": "تم تحديث الأوامر بنجاح."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "خطأ",
+                        "message": "حدث خطأ غير معروف."
+                    },
+                    "roles_channels": {
+                        "title": "تجاوز الحد",
+                        "message": "الأدوار/القنوات لا يمكن أن تتجاوز 50."
+                    },
+                    "shortcuts_length": {
+                        "title": "تجاوز الحد",
+                        "message": "طول الاختصار يتجاوز الحد."
+                    },
+                    "duplicate_shortcut": {
+                        "title": "مكرر",
+                        "message": "الاختصار موجود مسبقًا."
+                    },
+                    "shortcut_string_length": {
+                        "title": "طول غير صالح",
+                        "message": "الاختصار يتجاوز طول اسم الأمر."
+                    },
+                    "deletion_time_range": {
+                        "title": "وقت غير صالح",
+                        "message": "وقت الحذف يجب أن يكون 1-60 ثانية."
+                    },
+                    "unknown_cmd": {
+                        "title": "أمر غير معروف",
+                        "message": "الأمر غير موجود. يرجى التحديث."
+                    }
+                }
+            }
+        },
+        "dashboard-permissions": {
+            "accessExplanation": "اختر صلاحيات استثنائية للرتب في كل صفحة. إن لم تنطبق رتبة، يحصل مسؤولو ديسكورد على صلاحية كاملة ولا يحصل الأعضاء الآخرون على صلاحية. يملك صاحب السيرفر صلاحية كاملة دائمًا.",
+            "accessPrecedence": "إذا انطبقت عدة رتب على العضو، تكون الأولوية للحظر، ثم الصلاحية الكاملة، ثم القراءة.",
+            "noResults": "لا توجد صفحات تطابق بحثك.",
+            "noPages": "لا توجد صفحات متاحة للإعداد.",
+            "roleCount": "{count, plural, zero {لا توجد صلاحيات استثنائية} one {صلاحية استثنائية واحدة} two {صلاحيتان استثنائيتان} few {# صلاحيات استثنائية} many {# صلاحية استثنائية} other {# صلاحية استثنائية}}",
+            "defaultAccess": "الصلاحية الافتراضية",
+            "noRoles": "لا توجد صلاحيات استثنائية للرتب. تطبق الصلاحية الافتراضية.",
+            "rolePermission": "صلاحية {role}",
+            "removeRole": "إزالة {role}",
+            "addRoleDescription": "اختر رتبة ومستوى الوصول إلى {page}.",
+            "roleAlreadyAdded": "لدى هذه الرتبة صلاحية استثنائية في هذه الصفحة بالفعل. غيّرها من القائمة.",
+            "loadError": "تعذر تحميل صلاحيات لوحة التحكم. يرجى المحاولة مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "title": "قائمة الصفحات",
+            "search": {
+                "placeholder": "ابحث عن صفحة"
+            },
+            "tabel": {
+                "roles": "الأدوار",
+                "permissions": "الصلاحيات"
+            },
+            "buttons": {
+                "cancel": "إلغاء",
+                "save": "إضافة دور",
+                "add_role": "إضافة دور"
+            },
+            "add_role": {
+                "role": "اختر دورًا",
+                "permission": "اختر الصلاحيات"
+            },
+            "permissions_options": {
+                "block": {
+                    "title": "حظر",
+                    "description": "منع الدور من الوصول إلى هذه الصفحة."
+                },
+                "read_only": {
+                    "title": "قراءة فقط",
+                    "description": "السماح بالمشاهدة دون التعديل."
+                },
+                "full_access": {
+                    "title": "وصول كامل",
+                    "description": "منح تحكم كامل في الصفحة."
+                }
+            },
+            "toast_saving": {
+                "success": {
+                    "updated": {
+                        "title": "نجاح",
+                        "message": "تم تحديث صلاحيات لوحة التحكم بنجاح."
+                    }
+                },
+                "failed": {
+                    "wrong_page": {
+                        "title": "صفحة غير معروفة",
+                        "message": "الصفحة غير موجودة. يرجى التحديث."
+                    },
+                    "unknown": {
+                        "title": "خطأ",
+                        "message": "حدث خطأ غير معروف. يرجى الإبلاغ."
+                    }
+                }
+            }
+        },
+        "auto-roles": {
+            "loadError": "تعذر تحميل الأدوار التلقائية. حاول مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "main-roles": {
+                "description": "اختر الرتب التي تُمنح للأعضاء أو البوتات عند انضمامهم.",
+                "toast": {
+                    "failed": {
+                        "max_roles": {
+                            "title": "الحد الأقصى",
+                            "description": "الحد الأقصى 50 دورًا مسموحًا بها."
+                        }
+                    }
+                },
+                "title": "الأدوار الرئيسية",
+                "members": {
+                    "title": "أدوار الأعضاء",
+                    "description": "الأدوار المخصصة للأعضاء الجدد."
+                },
+                "bots": {
+                    "title": "أدوار البوتات",
+                    "description": "الأدوار المخصصة للبوتات الجديدة."
+                }
+            },
+            "custom-roles": {
+                "selectAll": "تحديد الكل",
+                "selectInvite": "تحديد {name}",
+                "editInvite": "تعديل {name}",
+                "deleteInvite": "حذف {name}",
+                "deleteSelected": "حذف المحدد ({count})",
+                "roleCount": "{count, plural, zero {لا توجد رتب} one {رتبة واحدة} two {رتبتان} few {# رتب} many {# رتبة} other {# رتبة}}",
+                "title": "أدوار الدعوات المخصصة",
+                "desc": "تعيين أدوار تلقائيًا للأعضاء الذين انضموا عبر دعوات محددة.",
+                "add-role": "إضافة دعوة",
+                "no-custom-roles": "لا توجد دعوات مخصصة.",
+                "drop-down": {
+                    "title": "الإجراءات",
+                    "copyId": "نسخ الرمز",
+                    "delete": "حذف",
+                    "edit": "عرض"
+                },
+                "columns": {
+                    "title": "العنوان",
+                    "code": "الرمز"
+                },
+                "add-invite": {
+                    "editTitle": "تعديل رتب الدعوة",
+                    "description": "اختر الدعوة والرتب التي تُمنح عند الانضمام باستخدامها.",
+                    "title": "إضافة دعوة مخصصة",
+                    "add-role": "إضافة دعوة",
+                    "what-for": "غرض الدعوة",
+                    "what-for-holder": "للأصدقاء",
+                    "invite-code": "رمز الدعوة",
+                    "invite-code-holder": "yawXm42XEX",
+                    "roles-to-add": "الأدوار المضافة",
+                    "max-reached": "وصلت إلى الحد الأقصى للأدوار.",
+                    "cancel": "إلغاء",
+                    "save": "حفظ"
+                },
+                "toast": {
+                    "success": {
+                        "copy": {
+                            "desc": "تم نسخ النص بنجاح."
+                        }
+                    }
+                },
+                "not-found": {
+                    "title": "خذ التحكم: أنشئ أدوار دعوات مخصصة ومكن مجتمعك!",
+                    "firstFeature": "نظم الأدوار بناءً على الداعين لهيكل سيرفر منظم.",
+                    "secondFeature": "رحب بالأعضاء الجدد بأدوار مخصصة للشمولية.",
+                    "add-invite": "إنشاء دعوة مخصصة"
+                }
+            },
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "تم الحفظ!",
+                        "message": "تم حفظ الأدوار التلقائية."
+                    }
+                },
+                "failed": {
+                    "roles_max": {
+                        "title": "الحد الأقصى",
+                        "description": "الحد الأقصى 50 دورًا مسموحًا بها."
+                    },
+                    "characters_max": {
+                        "title": "حد الأحرف",
+                        "description": "العنوان/رمز الدعوة يجب أن يكون ≤100 حرفًا."
+                    },
+                    "unknown": {
+                        "title": "خطأ",
+                        "description": "حدث خطأ غير معروف. يرجى الإبلاغ."
+                    }
+                }
+            }
+        },
+        "embeds": {
+            "loadError": "تعذر تحميل التضمينات. يرجى المحاولة مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "discardTitle": "تجاهل التغييرات؟",
+            "discardDescription": "ستفقد التغييرات غير المحفوظة على هذا التضمين.",
+            "keepEditing": "متابعة التعديل",
+            "discard": "تجاهل",
+            "emptyTitle": "لا توجد تضمينات بعد",
+            "emptyDescription": "أنشئ تضمينًا قابلاً لإعادة الاستخدام في السيرفر.",
+            "unnamed": "تضمين بلا اسم",
+            "channelUnavailable": "القناة غير متاحة",
+            "editNamed": "تعديل {name}",
+            "deleteNamed": "حذف {name}",
+            "noResults": "لا توجد تضمينات تطابق بحثك.",
+            "deleteDescription": "هل تريد حذف «{name}»؟ لا يمكن التراجع عن ذلك.",
+            "deleting": "جارٍ الحذف…",
+            "settingsDescription": "اختر اسمًا وقناة لهذا التضمين.",
+            "nameHint": "استخدم 3 أحرف على الأقل.",
+            "channel": "القناة",
+            "editorTitle": "المحتوى",
+            "editorDescription": "أنشئ رسالتك وشاهد معاينتها.",
+            "messageContent": "محتوى الرسالة",
+            "titleLabel": "العنوان",
+            "color": "اللون",
+            "titleUrl": "رابط العنوان",
+            "descriptionLabel": "الوصف",
+            "authorAndFooter": "المؤلف والتذييل",
+            "author": "اسم المؤلف",
+            "authorUrl": "رابط المؤلف",
+            "footer": "نص التذييل",
+            "timestamp": "إظهار الوقت",
+            "fields": "الحقول",
+            "fieldCount": "{count} / 25 حقلًا",
+            "addField": "إضافة حقل",
+            "fieldNumber": "الحقل {number}",
+            "removeField": "إزالة الحقل {number}",
+            "fieldName": "اسم الحقل {number}",
+            "fieldValue": "قيمة الحقل {number}",
+            "fieldNamePlaceholder": "اسم الحقل",
+            "fieldValuePlaceholder": "قيمة الحقل",
+            "inline": "عرض بجانب الحقول",
+            "images": "الصور",
+            "imageLabels": {
+                "author": "صورة المؤلف",
+                "thumbnail": "الصورة المصغرة",
+                "image": "الصورة الرئيسية",
+                "footer": "صورة التذييل"
+            },
+            "fileSelected": "تم اختيار صورة",
+            "upload": "رفع",
+            "uploadImage": "رفع {name}",
+            "removeImage": "إزالة {name}",
+            "preview": "المعاينة",
+            "previewDescription": "معاينة تقريبية في ديسكورد.",
+            "previewEmpty": "ستظهر معاينة التضمين هنا.",
+            "timestampPreview": "الوقت",
+            "fieldsRequired": "يجب إدخال اسم وقيمة لكل حقل.",
+            "savedMessage": "تم حفظ التضمين بنجاح.",
+            "saving": "جارٍ الحفظ…",
+            "create_embed_button": {
+                "title": "إنشاء رسالة مُضمنة جديدة"
+            },
+            "cancel": "رجوع",
+            "embeds_settings": {
+                "title": "إعدادات الرسالة المضمنة",
+                "name_holder": "اسم الرسالة المضمنة"
+            },
+            "embeds_content": {
+                "save": "حفظ",
+                "title": "محتوى الرسالة المضمنة",
+                "description": "خصّص الرسالة المضمنة لتناسب تفضيلاتك!",
+                "toast": {
+                    "failed": {
+                        "upload": {
+                            "title": "خطأ في التحميل",
+                            "message": "فشل تحميل الصور."
+                        },
+                        "unknown": {
+                            "title": "خطأ",
+                            "message": "فشل حفظ الرسالة المضمنة."
+                        },
+                        "embedNameLength": {
+                            "title": "خطأ في الاسم",
+                            "message": "يجب أن يكون اسم الرسالة المضمنة ≥3 أحرف."
+                        },
+                        "missingChannelName": {
+                            "title": "خطأ في القناة",
+                            "message": "اسم القناة مطلوب."
+                        },
+                        "footerLength": {
+                            "title": "خطأ في التذييل",
+                            "message": "التذييل يجب أن يكون ≤2048 حرفًا."
+                        },
+                        "authorNameLength": {
+                            "title": "خطأ في المؤلف",
+                            "message": "اسم المؤلف يجب أن يكون ≤256 حرفًا."
+                        },
+                        "authorUrlLength": {
+                            "title": "خطأ في الرابط",
+                            "message": "رابط المؤلف يجب أن يكون ≤2000 حرفًا."
+                        },
+                        "titleLength": {
+                            "title": "خطأ في العنوان",
+                            "message": "العنوان يجب أن يكون ≤256 حرفًا."
+                        },
+                        "descriptionLength": {
+                            "title": "خطأ في الوصف",
+                            "message": "الوصف يجب أن يكون ≤4096 حرفًا."
+                        },
+                        "urlLength": {
+                            "title": "خطأ في الرابط",
+                            "message": "الرابط يجب أن يكون ≤2000 حرفًا."
+                        },
+                        "fieldNameLength": {
+                            "title": "خطأ في الحقل",
+                            "message": "اسم الحقل يجب أن يكون ≤256 حرفًا."
+                        },
+                        "fieldValueLength": {
+                            "title": "خطأ في الحقل",
+                            "message": "قيمة الحقل يجب أن تكون ≤256 حرفًا."
+                        },
+                        "labelLength": {
+                            "title": "خطأ في التسمية",
+                            "message": "التسمية يجب أن تكون ≤100 حرفًا."
+                        },
+                        "invalidChannel": {
+                            "title": "قناة غير صالحة",
+                            "message": "أدخل قناة صالحة."
+                        }
+                    },
+                    "success": {
+                        "embed-created": {
+                            "title": "تم إنشاء الرسالة المضمنة",
+                            "description": "تم إنشاء الرسالة المضمنة بنجاح."
+                        }
+                    }
+                }
+            },
+            "embed-list": {
+                "title": "قائمة الرسائل المضمنة",
+                "search-holder": "ابحث بالتسمية",
+                "delete-comp": {
+                    "title": "حذف الرسالة المضمنة؟",
+                    "undone": "لا يمكن التراجع عن هذا.",
+                    "cancel": "إلغاء",
+                    "delete": "حذف"
+                },
+                "toast": {
+                    "success": {
+                        "embed-deleted": {
+                            "title": "تم الحذف",
+                            "message": "تم حذف الرسالة المضمنة بنجاح."
+                        }
+                    },
+                    "failed": {
+                        "embed-not-deleted": {
+                            "title": "فشل",
+                            "message": "فشل حذف الرسالة المضمنة."
+                        }
+                    }
+                }
+            }
+        },
+        "auto-responders": {
+            "builder": {
+                "editTitle": "تعديل الرد التلقائي",
+                "createTitle": "إنشاء رد تلقائي",
+                "description": "حدد متى يرد البوت وما الذي يرسله.",
+                "whenTitle": "عند مطابقة الرسالة",
+                "whenDescription": "المطابقة حساسة لحالة الأحرف. يستخدم البوت أول رد مفعّل يطابق الرسالة.",
+                "trigger": "عبارة التفعيل",
+                "triggerPlaceholder": "أدخل كلمة أو رسالة",
+                "match": "نوع المطابقة",
+                "exact": "الرسالة كاملة",
+                "contains": "تحتوي على العبارة",
+                "responsesTitle": "الردود",
+                "responsesDescription": "يختار البوت ردًا عشوائيًا عند إضافة أكثر من رد.",
+                "responseNumber": "الرد {number}",
+                "responseType": "نوع الرد {number}",
+                "removeResponse": "حذف الرد {number}",
+                "text": "نص",
+                "embed": "رسالة مضمنة",
+                "responsePlaceholder": "اكتب ردًا",
+                "selectEmbed": "اختر رسالة مضمنة",
+                "searchEmbeds": "البحث في الرسائل المضمنة",
+                "noMatchingEmbeds": "لم يتم العثور على رسائل مطابقة.",
+                "embedUnavailable": "الرسالة المضمنة المحددة لم تعد متاحة.",
+                "manageEmbeds": "إدارة الرسائل المضمنة",
+                "createEmbed": "إنشاء رسالة مضمنة",
+                "refreshEmbeds": "تحديث",
+                "opensNewTab": "يفتح في علامة تبويب جديدة",
+                "loadingEmbeds": "جارٍ تحميل الرسائل المضمنة…",
+                "embedError": "تعذر تحميل الرسائل المضمنة.",
+                "addResponse": "إضافة رد",
+                "deliveryTitle": "طريقة الرد",
+                "deliveryDescription": "اختر أين يرسل البوت الرد.",
+                "replyDefault": "الرد باستخدام إعدادات الإشارة الافتراضية",
+                "replyMentions": "الرد مع السماح بالإشارة للأعضاء والرتب",
+                "channelMessage": "إرسال رسالة في القناة",
+                "directMessage": "إرسال رسالة خاصة",
+                "advanced": "التصفية والحذف",
+                "filtersHint": "عند عدم الاختيار، ينطبق الفلتر على الجميع وكل القنوات. يُؤخذ أول رد مطابق فقط في الاعتبار.",
+                "channels": "القنوات",
+                "roles": "الرتب",
+                "onlySelected": "المحدد فقط",
+                "exceptSelected": "الكل ما عدا المحدد",
+                "deleteTrigger": "حذف الرسالة الأصلية",
+                "deleteResponse": "حذف رد البوت",
+                "secondsFor": "الثواني: {setting}",
+                "seconds": "ثوانٍ",
+                "required": "أدخل عبارة التفعيل وأكمل كل رد.",
+                "saveError": "تعذر حفظ الرد التلقائي. تحقق من الحقول وحاول مجددًا.",
+                "cancel": "إلغاء",
+                "saving": "جارٍ الحفظ…",
+                "save": "حفظ الرد",
+                "retry": "إعادة المحاولة",
+                "noEmbeds": "لا توجد رسائل مضمنة محفوظة بعد.",
+                "invalidTime": "اختر وقت حذف بين ثانية واحدة و60 ثانية."
+            },
+            "pageTitle": "الردود التلقائية",
+            "pageDescription": "أنشئ ردودًا تلقائية للرسائل التي تطابق عبارة محددة.",
+            "untitled": "رد تلقائي بلا عنوان",
+            "responseCount": "{count, plural, zero {لا توجد ردود} one {رد واحد} two {ردان} few {# ردود} many {# ردًا} other {# رد}}",
+            "editResponder": "تعديل {name}",
+            "deleteResponder": "حذف {name}",
+            "noResults": "لم يتم العثور على ردود",
+            "noResultsHint": "جرّب البحث بعبارة أخرى.",
+            "emptyTitle": "لا توجد ردود تلقائية بعد",
+            "emptyDescription": "أضف ردًا تلقائيًا للرد على الرسائل المطابقة.",
+            "loadError": "تعذر تحميل الردود التلقائية. حاول مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "تم الحفظ",
+                        "message": "تم حفظ الرد التلقائي بنجاح."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "خطأ",
+                        "message": "فشل حفظ البيانات."
+                    }
+                }
+            },
+            "add_responder": "إضافة رد تلقائي جديد",
+            "no_responders": {
+                "title": "مكن مجتمعك: أنشئ ردودًا تلقائية مخصصة وعزز التفاعل!",
+                "description1": "أنشئ وادر الردود التلقائية على تفاعلات المستخدمين.",
+                "description2": "عيّن أدوارًا تلقائيًا عند استخدام أوامر محددة.",
+                "description3": "اضبط ردودًا متعددة لتفاعلات فعالة."
+            },
+            "responder-list": {
+                "search-holder": "المُحفّز",
+                "search": "ابحث عن رد تلقائي",
+                "card": {
+                    "no_respons": "ردود عشوائية",
+                    "no_embed_responds": "ردود مُضمنة",
+                    "no_text_responds": "ردود نصية",
+                    "edit": "تعديل",
+                    "enabledRoles": "الأدوار المفعّلة",
+                    "disabledRoles": "الأدوار المعطّلة",
+                    "enabledChannels": "القنوات المفعّلة",
+                    "disabledChannels": "القنوات المعطّلة"
+                }
+            },
+            "popup-content": {
+                "editorDescription": "اضبط عبارة التفعيل والردود وأماكن استخدام هذا الرد التلقائي.",
+                "title-create": "رد تلقائي جديد",
+                "title-exists": "التعديل",
+                "trigger": {
+                    "title": "الكلمة المُحفّزة",
+                    "description": "اكتشاف المحتوى المُحفّز في الرسائل."
+                },
+                "reply": {
+                    "title": "رد",
+                    "description": "الرد على الرسالة."
+                },
+                "ping": {
+                    "title": "الإشعار",
+                    "description": "إرسال إشعار للمؤلف عند الرد."
+                },
+                "dm": {
+                    "title": "رسالة مباشرة",
+                    "description": "إرسال رسالة مباشرة للمؤلف."
+                },
+                "response-content": "محتوى الرد",
+                "trigger-holder": "أدخل الرسالة المُحفّزة",
+                "response-type": {
+                    "title": "نوع الرد",
+                    "holder": "اختر النوع",
+                    "text": {
+                        "title": "رد نصي",
+                        "description": "إرسال رسالة نصية."
+                    },
+                    "embed": {
+                        "title": "رد مُضمن",
+                        "description": "إرسال رسالة مُضمنة."
+                    }
+                },
+                "add-response": "إضافة رد",
+                "select-embed": "اختر رسالة مُضمنة",
+                "response-content-holder": "محتوى الرد",
+                "settings-title": "إعدادات الرد التلقائي",
+                "toggles": {
+                    "channels": {
+                        "enabled": "تفعيل في جميع القنوات ما عدا",
+                        "disabled": "تعطيل في جميع القنوات ما عدا"
+                    },
+                    "roles": {
+                        "enabled": "تفعيل لجميع الأدوار ما عدا",
+                        "disabled": "تعطيل لجميع الأدوار ما عدا"
+                    }
+                },
+                "options": {
+                    "auto_delete": {
+                        "title": "حذف الأمر",
+                        "description": "حذف رسالة الأمر."
+                    },
+                    "response_delete": {
+                        "title": "حذف الرد",
+                        "description": "حذف رد البوت بعد وقت محدد."
+                    },
+                    "delete_time": {
+                        "placeholder": "أدخل الوقت (الحد الأقصى 60 ثانية)",
+                        "seconds": "ثواني",
+                        "warning": "الوقت يجب أن يكون ≤60 ثانية."
+                    }
+                },
+                "buttons": {
+                    "save": "حفظ",
+                    "cancel": "إلغاء"
+                },
+                "toast": {
+                    "success": {
+                        "saved": {
+                            "title": "تم الحفظ",
+                            "message": "تم حفظ الرد التلقائي."
+                        }
+                    },
+                    "failed": {
+                        "unknown": {
+                            "title": "خطأ",
+                            "message": "حدث خطأ غير معروف."
+                        },
+                        "toggle-failed": "فشل تبديل الردود."
+                    }
+                },
+                "errors": {
+                    "unknown": "تعذر حفظ الرد التلقائي. حاول مرة أخرى.",
+                    "triggerLength": "المُحفّز يجب أن يكون 1-100 حرفًا.",
+                    "tooManyResponses": "الحد الأقصى 20 ردًا مسموحًا بها.",
+                    "invalidResponseType": "نوع الرد غير صالح.",
+                    "emptyResponses": "الردود لا يمكن أن تكون فارغة.",
+                    "responseLengthExceeded": "الرد يتجاوز 2000 حرفًا أو رسالة مُضمنة غير صالحة.",
+                    "invalidChannelStates": "حالات قنوات غير صالحة.",
+                    "channelsRolesLimit": "القنوات/الأدوار لا يمكن أن تتجاوز 50 معرفًا.",
+                    "deleteTimeLimit": "وقت الحذف يجب أن يكون 0-60 ثانية.",
+                    "invalidRespondTypes": "أنواع رد غير صالحة.",
+                    "responderSaved": "تم حفظ الرد التلقائي.",
+                    "errorHandlingResponder": "خطأ في معالجة الرد التلقائي."
+                }
+            }
+        },
+        "audit-logs": {
+            "directoryTitle": "سجلات التدقيق",
+            "appearance": "المظهر",
+            "filters": "عوامل التصفية",
+            "filtersDescription": "اختر القنوات والرتب التي ينطبق عليها هذا السجل.",
+            "directoryDescription": "اختر الأحداث التي تريد تسجيلها والقنوات التي تُرسل إليها.",
+            "search": "البحث عن الأحداث",
+            "categoryLabel": "فئات السجلات",
+            "noResults": "لا توجد أحداث تطابق بحثك.",
+            "empty": "لا توجد أحداث متاحة لهذا الخادم.",
+            "noChannel": "لم يتم اختيار قناة للسجل",
+            "settings": "الإعدادات",
+            "destination": "قناة السجل",
+            "destinationDescription": "اختر القناة التي سيُرسل إليها هذا الحدث.",
+            "color": "لون الرسالة",
+            "colorDescription": "اختر لون رسالة السجل.",
+            "channels": "القنوات",
+            "roles": "الرتب",
+            "loadError": "تعذر تحميل سجلات التدقيق. حاول مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "config-button": "الإعدادات",
+            "executor": "عرض المُنفّذ",
+            "toggles": {
+                "channels": {
+                    "enabled": "استهداف جميع القنوات ما عدا",
+                    "disabled": "تجاهل جميع القنوات ما عدا"
+                },
+                "roles": {
+                    "enabled": "استهداف جميع الأدوار ما عدا",
+                    "disabled": "تجاهل جميع الأدوار ما عدا"
+                }
+            },
+            "logs-list": {
+                "guild_update": {
+                    "title": "تحديث السيرفر",
+                    "description": "يتم تشغيله عند تعديل إعدادات السيرفر."
+                },
+                "channel_create": {
+                    "title": "تم إنشاء قناة",
+                    "description": "يتم تشغيله عند إنشاء قناة."
+                },
+                "channel_update": {
+                    "title": "تم تحديث القناة",
+                    "description": "يتم تشغيله عند تغيير إعدادات القناة."
+                },
+                "channel_delete": {
+                    "title": "تم حذف القناة",
+                    "description": "يتم تشغيله عند حذف قناة."
+                },
+                "channel_overwrite_create": {
+                    "title": "تم إنشاء صلاحية",
+                    "description": "يتم تشغيله عند إضافة صلاحيات القناة."
+                },
+                "channel_overwrite_update": {
+                    "title": "تم تحديث الصلاحية",
+                    "description": "يتم تشغيله عند تغيير صلاحيات القناة."
+                },
+                "channel_overwrite_delete": {
+                    "title": "تم حذف الصلاحية",
+                    "description": "يتم تشغيله عند إزالة صلاحيات القناة."
+                },
+                "member_kick": {
+                    "title": "تم طرد عضو",
+                    "description": "يتم تشغيله عند طرد عضو."
+                },
+                "member_join": {
+                    "title": "انضم عضو",
+                    "description": "يتم تشغيله عند انضمام عضو."
+                },
+                "member_leave": {
+                    "title": "غادر عضو",
+                    "description": "يتم تشغيله عند مغادرة عضو."
+                },
+                "member_nickname": {
+                    "title": "تم تغيير اللقب",
+                    "description": "يتم تشغيله عند تغيير لقب العضو."
+                },
+                "member_prune": {
+                    "title": "تم تنظيف الأعضاء",
+                    "description": "يتم تشغيله عند إزالة الأعضاء غير النشطين."
+                },
+                "member_ban_add": {
+                    "title": "تم حظر عضو",
+                    "description": "يتم تشغيله عند حظر عضو."
+                },
+                "member_ban_remove": {
+                    "title": "تم إلغاء حظر عضو",
+                    "description": "يتم تشغيله عند إزالة الحظر."
+                },
+                "member_update": {
+                    "title": "تم تحديث العضو",
+                    "description": "يتم تشغيله عند تغيير تفاصيل العضو."
+                },
+                "member_role_update": {
+                    "title": "تم تحديث الأدوار",
+                    "description": "يتم تشغيله عند تغيير أدوار العضو."
+                },
+                "member_move": {
+                    "title": "تم نقل العضو",
+                    "description": "يتم تشغيله عند نقل عضو إلى قناة صوتية أخرى."
+                },
+                "member_vc_join": {
+                    "title": "انضم إلى قناة صوتية",
+                    "description": "يتم تشغيله عند انضمام عضو إلى قناة صوتية."
+                },
+                "member_vc_leave": {
+                    "title": "غادر قناة صوتية",
+                    "description": "يتم تشغيله عند مغادرة عضو لقناة صوتية."
+                },
+                "bot_add": {
+                    "title": "تم إضافة بوت",
+                    "description": "يتم تشغيله عند إضافة بوت."
+                },
+                "role_create": {
+                    "title": "تم إنشاء دور",
+                    "description": "يتم تشغيله عند إنشاء دور."
+                },
+                "role_update": {
+                    "title": "تم تحديث الدور",
+                    "description": "يتم تشغيله عند تغيير إعدادات الدور."
+                },
+                "role_delete": {
+                    "title": "تم حذف دور",
+                    "description": "يتم تشغيله عند حذف دور."
+                },
+                "invite_create": {
+                    "title": "تم إنشاء دعوة",
+                    "description": "يتم تشغيله عند إنشاء دعوة."
+                },
+                "invite_update": {
+                    "title": "تم تحديث الدعوة",
+                    "description": "يتم تشغيله عند تحديث الدعوة."
+                },
+                "invite_delete": {
+                    "title": "تم حذف الدعوة",
+                    "description": "يتم تشغيله عند حذف دعوة."
+                },
+                "webhook_create": {
+                    "title": "تم إنشاء ويب هوك",
+                    "description": "يتم تشغيله عند إنشاء ويب هوك."
+                },
+                "webhook_update": {
+                    "title": "تم تحديث ويب هوك",
+                    "description": "يتم تشغيله عند تحديث ويب هوك."
+                },
+                "webhook_delete": {
+                    "title": "تم حذف ويب هوك",
+                    "description": "يتم تشغيله عند حذف ويب هوك."
+                },
+                "emoji_create": {
+                    "title": "تم إضافة إيموجي",
+                    "description": "يتم تشغيله عند إضافة إيموجي."
+                },
+                "emoji_update": {
+                    "title": "تم تحديث الإيموجي",
+                    "description": "يتم تشغيله عند تعديل إيموجي."
+                },
+                "emoji_delete": {
+                    "title": "تم حذف الإيموجي",
+                    "description": "يتم تشغيله عند إزالة إيموجي."
+                },
+                "message_delete": {
+                    "title": "تم حذف رسالة",
+                    "description": "يتم تشغيله عند حذف رسالة."
+                },
+                "message_bulk_delete": {
+                    "title": "حذف جماعي",
+                    "description": "يتم تشغيله عند حذف عدة رسائل."
+                },
+                "message_pin": {
+                    "title": "تم تثبيت رسالة",
+                    "description": "يتم تشغيله عند تثبيت رسالة."
+                },
+                "message_unpin": {
+                    "title": "تم إلغاء تثبيت رسالة",
+                    "description": "يتم تشغيله عند إلغاء تثبيت رسالة."
+                },
+                "sticker_create": {
+                    "title": "تم إضافة ملصق",
+                    "description": "يتم تشغيله عند إضافة ملصق."
+                },
+                "sticker_update": {
+                    "title": "تم تحديث الملصق",
+                    "description": "يتم تشغيله عند تعديل ملصق."
+                },
+                "sticker_delete": {
+                    "title": "تم حذف الملصق",
+                    "description": "يتم تشغيله عند إزالة ملصق."
+                },
+                "thread_create": {
+                    "title": "تم إنشاء موضوع",
+                    "description": "يتم تشغيله عند إنشاء موضوع."
+                },
+                "thread_update": {
+                    "title": "تم تحديث الموضوع",
+                    "description": "يتم تشغيله عند تعديل موضوع."
+                },
+                "thread_delete": {
+                    "title": "تم حذف الموضوع",
+                    "description": "يتم تشغيله عند حذف موضوع."
+                }
+            },
+            "categories": {
+                "server": "السيرفر",
+                "channels": "القنوات",
+                "members": "الأعضاء",
+                "voice": "الصوت",
+                "moderation": "الإشراف",
+                "roles": "الأدوار",
+                "emotes": "الإيموجيات",
+                "messages": "الرسائل",
+                "all": "الكل"
+            },
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "نجاح",
+                        "message": "تم حفظ السجلات بنجاح."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "خطأ",
+                        "message": "حدث خطأ غير معروف."
+                    }
+                }
+            },
+            "search-holder": "تحديث السيرفر"
+        },
+        "protection-page": {
+            "banDuration": "المدة",
+            "banDurationDescription": "تحدد مدة الحظر المؤقت وفترة احتساب الإجراءات عند تفعيلها.",
+            "settings": "الإعدادات",
+            "thresholdTitle": "شرط التفعيل",
+            "thresholdDescription": "حدد عدد الإجراءات التي تفعّل هذه الحماية للعضو.",
+            "windowTitle": "استخدام فترة زمنية",
+            "windowDescription": "احتساب الإجراءات خلال فترة زمنية محددة. عند التعطيل، تُحتسب جميع الإجراءات المسجلة.",
+            "windowDuration": "الفترة الزمنية",
+            "windowUnit": "الوحدة الزمنية",
+            "punishmentDescription": "الإجراء المتخذ عند بلوغ الحد.",
+            "additionalSettings": "إعدادات إضافية",
+            "whitelistDescription": "يُستثنى الأعضاء الذين لديهم هذه الرتب من هذه الحماية.",
+            "loadError": "تعذر تحميل إعدادات الحماية. يرجى المحاولة مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "list": {
+                "ban": {
+                    "title": "حظر عضو",
+                    "description": "يتم تشغيله عند حظر عضو."
+                },
+                "kick": {
+                    "title": "طرد عضو",
+                    "description": "يتم تشغيله عند طرد عضو."
+                },
+                "role_create": {
+                    "title": "تم إنشاء دور",
+                    "description": "يتم تشغيله عند إنشاء دور."
+                },
+                "role_update": {
+                    "title": "تم تحديث الدور",
+                    "description": "يتم تشغيله عند تحديث دور."
+                },
+                "role_delete": {
+                    "title": "تم حذف دور",
+                    "description": "يتم تشغيله عند حذف دور."
+                },
+                "channel_delete": {
+                    "title": "تم حذف قناة",
+                    "description": "يتم تشغيله عند حذف قناة."
+                },
+                "channel_create": {
+                    "title": "تم إنشاء قناة",
+                    "description": "يتم تشغيله عند إنشاء قناة."
+                },
+                "channel_update": {
+                    "title": "تم تحديث القناة",
+                    "description": "يتم تشغيله عند تحديث قناة."
+                },
+                "guild_name": {
+                    "title": "تم تغيير اسم السيرفر",
+                    "description": "يتم تشغيله عند تغيير اسم السيرفر."
+                },
+                "guild_icon": {
+                    "title": "تم تغيير أيقونة السيرفر",
+                    "description": "يتم تشغيله عند تغيير أيقونة السيرفر."
+                },
+                "prune": {
+                    "title": "تنظيف الأعضاء",
+                    "description": "يتم تشغيله عند إزالة الأعضاء غير النشطين."
+                },
+                "vanity": {
+                    "title": "تم تحديث رابط السيرفر المخصص",
+                    "description": "يتم تشغيله عند تغيير رابط السيرفر المخصص."
+                },
+                "emoji_delete": {
+                    "title": "تم حذف إيموجي",
+                    "description": "يتم تشغيله عند حذف إيموجي."
+                },
+                "emoji_create": {
+                    "title": "تم إنشاء إيموجي",
+                    "description": "يتم تشغيله عند إنشاء إيموجي."
+                },
+                "emoji_update": {
+                    "title": "تم تحديث الإيموجي",
+                    "description": "يتم تشغيله عند تحديث إيموجي."
+                },
+                "invite_delete": {
+                    "title": "تم حذف دعوة",
+                    "description": "يتم تشغيله عند حذف دعوة."
+                },
+                "mention_everyone": {
+                    "title": "تم ذكر @everyone",
+                    "description": "يتم تشغيله عند ذكر @everyone."
+                },
+                "bot_add": {
+                    "title": "تم إضافة بوت",
+                    "description": "يتم تشغيله عند إضافة بوت."
+                },
+                "dangerous_role": {
+                    "title": "تم إنشاء دور خطير",
+                    "description": "يتم تشغيله عند إنشاء دور خطير."
+                },
+                "member_dangerous": {
+                    "title": "نشاط خطير",
+                    "description": "يتم تشغيله بسبب أنشطة خطيرة من الأعضاء."
+                },
+                "message_pin": {
+                    "title": "تم تثبيت رسالة",
+                    "description": "يتم تشغيله عند تثبيت رسالة."
+                },
+                "message_unpin": {
+                    "title": "تم إلغاء تثبيت رسالة",
+                    "description": "يتم تشغيله عند إلغاء تثبيت رسالة."
+                }
+            },
+            "configs": {
+                "log-channel": "قناة السجلات",
+                "whitelist": "القائمة البيضاء",
+                "config": "الإعدادات",
+                "punishment-holder": "اختر العقوبات",
+                "punishment": "العقوبة"
+            },
+            "punishments": {
+                "roles": {
+                    "title": "إزالة الأدوار",
+                    "description": "إزالة جميع الأدوار من المستخدم."
+                },
+                "admin_roles": {
+                    "title": "إزالة أدوار الإدارة",
+                    "description": "إزالة أدوار المدير."
+                },
+                "kick": {
+                    "title": "طرد",
+                    "description": "طرد المستخدم من السيرفر."
+                },
+                "ban": {
+                    "title": "حظر",
+                    "description": "حظر المستخدم من السيرفر."
+                }
+            },
+            "options": {
+                "TimeLimiting": {
+                    "title": "الحدود الزمنية",
+                    "description": "حدد الحدود الزمنية وفترات الإعادة."
+                },
+                "Limiting": "الحد",
+                "limitingHolder": "أدخل الحد",
+                "time-selector": {
+                    "seconds": "ثواني",
+                    "minutes": "دقائق",
+                    "hours": "ساعات",
+                    "days": "أيام",
+                    "months": "شهور"
+                },
+                "configs": {
+                    "recover": {
+                        "title": "تراجع عن الإجراءات",
+                        "description": "التراجع عن التغييرات الناتجة عن المشرفين."
+                    },
+                    "log": "قناة السجلات"
+                }
+            },
+            "no-protection": "لا توجد إعدادات حماية.",
+            "toast": {
+                "success": {
+                    "updated": {
+                        "title": "نجاح",
+                        "message": "تم تحديث الحماية بنجاح."
+                    }
+                },
+                "failed": {
+                    "protection": {
+                        "title": "نوع غير صالح",
+                        "message": "نوع الحماية غير صالح."
+                    },
+                    "time_limit": {
+                        "title": "وقت غير صالح",
+                        "message": "الوقت يجب أن يكون 1 ثانية - 12 شهرًا."
+                    },
+                    "punishment_type": {
+                        "title": "عقوبة غير صالحة",
+                        "message": "نوع العقوبة غير صالح."
+                    },
+                    "whitelist_length": {
+                        "title": "قائمة بيضاء غير صالحة",
+                        "message": "طول القائمة البيضاء غير صالح."
+                    },
+                    "punishment_length": {
+                        "title": "طول غير صالح",
+                        "message": "طول العقوبة غير صالح."
+                    },
+                    "number_of_limits": {
+                        "title": "حدود غير صالحة",
+                        "message": "عدد الحدود غير صالح."
+                    },
+                    "save_error": {
+                        "title": "خطأ",
+                        "message": "فشل حفظ البيانات."
+                    }
+                }
+            }
+        },
+        "anti-raid": {
+            "pageTitle": "الحماية من الغارات",
+            "pageDescription": "اضبط استجابة البوت للارتفاع المفاجئ في الانضمامات أو الرسائل.",
+            "detection": "الكشف",
+            "detectionDescription": "حدد عدد الأنشطة والفترة الزمنية التي تفعّل الحماية.",
+            "accountAgeDuration": "عمر الحساب",
+            "durationUnit": "وحدة المدة",
+            "response": "الإجراء",
+            "action": "الإجراء",
+            "actionDuration": "مدة الإجراء",
+            "lockDuration": "مدة إغلاق القناة",
+            "startVariablesJoin": "المتاح: [count]، [raidStarted]",
+            "startVariablesMessage": "المتاح: [count]، [channel]، [raidStarted]",
+            "endVariablesJoin": "المتاح: [count]، [members]، [membersName]، [raidStarted]، [noActions]",
+            "endVariablesMessage": "المتاح: [count]، [members]، [membersName]، [raidStarted]، [noActions]، [channel]",
+            "loadError": "تعذر تحميل إعدادات الحماية. حاول مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "tabs": {
+                "join": "غارات الانضمام",
+                "messages": "غارات الرسائل"
+            },
+            "vars": {
+                "time-selector": {
+                    "seconds": "ثواني",
+                    "minutes": "دقائق",
+                    "hours": "ساعات",
+                    "days": "أيام",
+                    "months": "شهور"
+                },
+                "actions": {
+                    "ban": {
+                        "title": "حظر المستخدم",
+                        "description": "حظر المستخدم بشكل دائم."
+                    },
+                    "kick": {
+                        "title": "طرد المستخدم",
+                        "description": "إزالة المستخدم."
+                    },
+                    "timeout": {
+                        "title": "تقييد مؤقت",
+                        "description": "تقييد نشاط المستخدم مؤقتًا."
+                    },
+                    "mute": {
+                        "title": "كتم",
+                        "description": "منع المستخدم من إرسال الرسائل."
+                    }
+                }
+            },
+            "joins-spam": {
+                "title": "الإعدادات الرئيسية",
+                "description": "اضبط إعدادات الحماية من غارات الانضمام.",
+                "account-age": {
+                    "title": "عمر الحساب",
+                    "description": "حدد الحد الأدنى لعمر الحساب لمنع الغارات."
+                },
+                "no-users": "حد المستخدمين",
+                "time-interval": "الفاصل الزمني (ثواني)",
+                "action": "الإجراء",
+                "action-holder": "اختر الإجراء",
+                "action-interval": "مدة الإجراء",
+                "welcomer-disable": {
+                    "title": "تعطيل الترحيب",
+                    "description": "تعطيل الترحيب خلال الغارات."
+                },
+                "message-config": {
+                    "title": "إعدادات الرسائل",
+                    "description": "اضبط رسائل بدء/انتهاء الغارة.",
+                    "raid-channel": {
+                        "title": "قناة الغارة"
+                    },
+                    "raid-start-message": {
+                        "title": "رسالة البدء",
+                        "holder": "أدخل رسالة البدء"
+                    },
+                    "raid-end-message": {
+                        "title": "رسالة الانتهاء",
+                        "holder": "أدخل رسالة الانتهاء"
+                    },
+                    "variables-title": "المتغيرات",
+                    "variables": {
+                        "membersName": "اسم/أسماء الأعضاء",
+                        "members": "ذكر المهاجمين",
+                        "count": "عدد المهاجمين",
+                        "raidStartDate": "تاريخ بدء الغارة",
+                        "numberOfActions": "الإجراءات المتخذة"
+                    }
+                }
+            },
+            "message-spam": {
+                "title": "الإعدادات الرئيسية",
+                "description": "اضبط إعدادات الحماية من غارات الرسائل.",
+                "account-age": {
+                    "title": "عمر الحساب",
+                    "description": "حدد الحد الأدنى لعمر الحساب لمنع السبام."
+                },
+                "manual-detect": {
+                    "title": "الكشف اليدوي",
+                    "description": "حدد عتبات الرسائل يدويًا."
+                },
+                "action-holder": "اختر الإجراء",
+                "no-messages": "حد الرسائل",
+                "time-interval": "الفاصل الزمني (ثواني)",
+                "user-action": "إجراء المستخدم",
+                "user-action-holder": "اختر الإجراء",
+                "action-interval": "مدة الإجراء",
+                "channel-lock": {
+                    "title": "قفل القناة",
+                    "description": "قفل القناة خلال السبام."
+                },
+                "message-config": {
+                    "title": "إعدادات الرسائل",
+                    "description": "اضبط رسائل بدء/انتهاء الغارة.",
+                    "raid-channel": {
+                        "title": "قناة الغارة"
+                    },
+                    "raid-start-message": {
+                        "title": "رسالة البدء",
+                        "holder": "أدخل رسالة البدء"
+                    },
+                    "raid-end-message": {
+                        "title": "رسالة الانتهاء",
+                        "holder": "أدخل رسالة الانتهاء"
+                    },
+                    "variables-title": "المتغيرات",
+                    "variables": {
+                        "channel": "ذكر القناة",
+                        "members": "ذكر المهاجمين",
+                        "count": "عدد المهاجمين",
+                        "raidStartDate": "تاريخ بدء الغارة",
+                        "numberOfActions": "الإجراءات المتخذة"
+                    }
+                }
+            }
+        },
+        "leveling-page": {
+            "channelAccess": "الوصول للقنوات",
+            "roleAccess": "الوصول للرتب",
+            "emptyAccess": "عند عدم اختيار أي عناصر، لا يقيّد هذا المرشح اكتساب الخبرة.",
+            "timeUnit": "الوحدة الزمنية",
+            "noRoleRates": "لا توجد معدلات خاصة بالرتب بعد. يستخدم الأعضاء المعدل العام.",
+            "removeRoleRate": "إزالة معدل الرتبة",
+            "noLevels": "لا توجد مستويات بعد. أضف مستويات لبدء منح الخبرة والمكافآت.",
+            "removeLevel": "إزالة المستوى",
+            "announcementChannel": "قناة الإعلان",
+            "announcementMessage": "رسالة الإعلان",
+            "directMessage": "الرسالة الخاصة",
+            "variablesDm": "اختر متغيرًا لإضافته إلى الرسالة الخاصة.",
+            "variablesAnnouncement": "اختر متغيرًا لإضافته إلى رسالة الإعلان.",
+            "loadError": "تعذر تحميل إعدادات المستويات. يرجى المحاولة مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "tabs": {
+                "text": "مستويات الدردشة",
+                "voice": "مستويات الصوت"
+            },
+            "text": {
+                "vars": {
+                    "variables-title": "المتغيرات",
+                    "userName": "اسم المستخدم",
+                    "userGlobalName": "الاسم العام",
+                    "user": "ذكر المستخدم",
+                    "userXP": "XP الحالي",
+                    "levelOld": "المستوى السابق",
+                    "level": "المستوى الحالي",
+                    "levelNext": "المستوى التالي",
+                    "levelRank": "المرتبة في السيرفر",
+                    "nextXP": "XP المطلوب للمستوى التالي",
+                    "nextRole": "الدور التالي (إذا مُنح)",
+                    "nextRoleName": "اسم الدور التالي",
+                    "nextRoleMention": "ذكر الدور التالي",
+                    "rolePrevious": "الدور السابق",
+                    "rolePreviousName": "اسم الدور السابق",
+                    "rolePreviousMention": "ذكر الدور السابق",
+                    "roleCurrent": "الدور الحالي",
+                    "roleCurrentName": "اسم الدور الحالي",
+                    "roleCurrentMention": "ذكر الدور الحالي",
+                    "levelUpTime": "الوقت منذ آخر ترقية"
+                },
+                "main-settings": {
+                    "title": "الإعدادات الرئيسية",
+                    "description": "اضبط وصول المستويات.",
+                    "autodelete": {
+                        "title": "إعادة تعيين تلقائي",
+                        "description": "إعادة تعيين البيانات إذا غادر المستخدم.",
+                        "after": "إعادة التعيين بعد"
+                    },
+                    "channels": {
+                        "title": "القنوات",
+                        "allow": "السماح في جميع القنوات ما عدا",
+                        "disallow": "منع في جميع القنوات ما عدا"
+                    },
+                    "roles": {
+                        "title": "الأدوار",
+                        "allow": "السماح لجميع الأدوار ما عدا",
+                        "disallow": "منع لجميع الأدوار ما عدا"
+                    },
+                    "options": {
+                        "time-selector": {
+                            "seconds": "ثواني",
+                            "minutes": "دقائق",
+                            "hours": "ساعات",
+                            "days": "أيام",
+                            "months": "شهور"
+                        }
+                    }
+                },
+                "xp-rate": {
+                    "rate-title": "المعدل العام",
+                    "rate-description": "معدل XP العام لجميع الأدوار.",
+                    "title": "معدل XP",
+                    "description": "حدد معدلات XP مخصصة للأدوار.",
+                    "custom-roles": {
+                        "title": "معدلات الأدوار المخصصة",
+                        "description": "اضبط معدلات XP لكل دور.",
+                        "addrole": "إضافة دور",
+                        "selected-rate": "المعدل المختار",
+                        "cancel": "إلغاء",
+                        "add": "إضافة"
+                    }
+                },
+                "message-settings": {
+                    "title": "إعدادات الرسائل",
+                    "description": "حدد رسائل الترقية والقنوات.",
+                    "content-holder": "أدخل الرسالة",
+                    "dm": {
+                        "title": "رسالة مباشرة",
+                        "description": "إرسال رسالة مباشرة عند الترقية."
+                    }
+                },
+                "current-levels": {
+                    "title": "المستويات",
+                    "description": "خصّص مستويات السيرفر والمكافآت.",
+                    "popup": {
+                        "add-levels": "إضافة مستويات",
+                        "title": "إضافة مستويات",
+                        "description": "إضافة عدة مستويات دفعة واحدة.",
+                        "no-lvl": "عدد المستويات",
+                        "xp-between": "XP بين المستويات",
+                        "increase": {
+                            "title": "معدل الزيادة",
+                            "description": "معدل زيادة XP لكل مستوى."
+                        }
+                    },
+                    "level": "المستوى",
+                    "role-reward": "مكافأة الدور",
+                    "required-xp": "XP المطلوب",
+                    "higher-reward": {
+                        "title": "إزالة الدور السابق",
+                        "description": "إزالة الدور عند الوصول إلى مستوى أعلى."
+                    },
+                    "dm-message": {
+                        "title": "رسالة مباشرة",
+                        "description": "إرسال رسالة مباشرة عند الترقية."
+                    },
+                    "announce-message": {
+                        "title": "رسالة الإعلان",
+                        "description": "الإعلان عن الترقية في القنوات."
+                    }
+                }
+            },
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "تم الحفظ",
+                        "message": "تم حفظ التغييرات."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "خطأ",
+                        "message": "فشل حفظ البيانات."
+                    },
+                    "levels_exceed_200": {
+                        "title": "حد المستويات",
+                        "message": "الحد الأقصى 200 مستوى."
+                    },
+                    "roles_channels_limit": {
+                        "title": "تجاوز الحد",
+                        "message": "الأدوار/القنوات ≤50."
+                    },
+                    "roles_rate_limit": {
+                        "title": "حد المعدل",
+                        "message": "معدلات الأدوار ≤30."
+                    },
+                    "levels_xp_limit": {
+                        "title": "حد XP",
+                        "message": "XP يجب أن تكون ≤100k."
+                    },
+                    "messages_length_limit": {
+                        "title": "حد الرسائل",
+                        "message": "الرسائل يجب أن تكون ≤2000 حرفًا."
+                    },
+                    "update_leveling_failed": {
+                        "title": "فشل التحديث",
+                        "message": "فشل تحديث نظام المستويات."
+                    }
+                }
+            }
+        },
+        "automod-page": {
+            "wordsLabel": "الكلمات المحظورة",
+            "wordsPlaceholder": "أضف كلمة",
+            "addValue": "إضافة",
+            "removeValue": "إزالة {value}",
+            "directoryTitle": "قواعد الإشراف",
+            "directoryDescription": "اختر قواعد الرسائل المفعّلة واضبط الإجراء لكل قاعدة.",
+            "settings": "الإعدادات",
+            "duration": "المدة",
+            "durationUnit": "وحدة المدة",
+            "channels": "القنوات",
+            "roles": "الرتب",
+            "loadError": "تعذر تحميل إعدادات الإشراف. حاول مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "config-button": "الإعدادات",
+            "global": {
+                "time-selector": {
+                    "seconds": "ثواني",
+                    "minutes": "دقائق",
+                    "hours": "ساعات",
+                    "days": "أيام",
+                    "months": "شهور"
+                },
+                "mod-settings": "إعدادات الإشراف",
+                "message-action": "إجراء الرسالة",
+                "delete-message": {
+                    "title": "حذف الرسالة",
+                    "description": "حذف الرسائل المخالفة."
+                },
+                "user-action": "إجراء المستخدم",
+                "user-punishment": {
+                    "title": "عقوبة المستخدم",
+                    "label": "اختر العقوبة"
+                },
+                "warn-user": {
+                    "title": "تحذير المستخدم",
+                    "description": "تحذير المستخدمين على المخالفات."
+                },
+                "punishments": {
+                    "kick": {
+                        "title": "طرد",
+                        "description": "طرد المستخدم."
+                    },
+                    "ban": {
+                        "title": "حظر",
+                        "description": "حظر المستخدم مؤقتًا."
+                    },
+                    "timeout": {
+                        "title": "تقييد مؤقت",
+                        "description": "تقييد نشاط المستخدم."
+                    },
+                    "mute": {
+                        "title": "كتم",
+                        "description": "منع المستخدم من إرسال الرسائل."
+                    }
+                },
+                "access-limit": "هدف الإشراف",
+                "toggles": {
+                    "channels": {
+                        "enabled": "استهداف جميع القنوات ما عدا",
+                        "disabled": "تجاهل جميع القنوات ما عدا"
+                    },
+                    "roles": {
+                        "enabled": "استهداف جميع الأدوار ما عدا",
+                        "disabled": "تجاهل جميع الأدوار ما عدا"
+                    }
+                }
+            },
+            "mods": {
+                "nsfw": {
+                    "title": "الإشراف على المحتوى غير اللائق",
+                    "description": "مراقبة وإدارة المحتوى غير اللائق."
+                },
+                "spam": {
+                    "title": "الإشراف على السبام",
+                    "description": "اكتشاف وحظر رسائل السبام."
+                },
+                "badwords": {
+                    "title": "الكلمات السيئة",
+                    "description": "تصفية اللغة غير المناسبة."
+                },
+                "duplicated_text": {
+                    "title": "نص مكرر",
+                    "description": "منع النص المتكرر."
+                },
+                "repeated_message": {
+                    "title": "رسائل متكررة",
+                    "description": "حظر الرسائل المتكررة."
+                },
+                "discord_invites": {
+                    "title": "دعوات ديسكورد",
+                    "description": "حظر الدعوات غير المصرح بها."
+                },
+                "links": {
+                    "title": "الروابط",
+                    "description": "تقييد الروابط غير المعتمدة."
+                },
+                "spammed_caps": {
+                    "title": "حروف كبيرة مفرطة",
+                    "description": "حظر الاستخدام المفرط للحروف الكبيرة."
+                },
+                "spammed_emoji": {
+                    "title": "إيموجيات مفرطة",
+                    "description": "الحد من الإفراط في استخدام الإيموجيات."
+                },
+                "mass_mention": {
+                    "title": "الإشارات الجماعية",
+                    "description": "حظر الإشارات المفرطة."
+                },
+                "long_messages": {
+                    "title": "رسائل طويلة",
+                    "description": "تقييد الرسائل الطويلة."
+                }
+            },
+            "pages": {
+                "nsfw": {
+                    "settings": {
+                        "level": "مستوى الحماية",
+                        "level-holder": "اختر المستوى",
+                        "levels": {
+                            "1": {
+                                "title": "آمن جدًا",
+                                "description": "لا يوجد محتوى صريح."
+                            },
+                            "2": {
+                                "title": "آمن",
+                                "description": "محتوى ذو مخاطر قليلة."
+                            },
+                            "3": {
+                                "title": "محايد",
+                                "description": "محتوى محايد يحتاج مراجعة."
+                            },
+                            "4": {
+                                "title": "متوسط",
+                                "description": "محتوى ذو بعض المخاطر."
+                            },
+                            "5": {
+                                "title": "عالية المخاطر",
+                                "description": "محتوى صريح/غير لائق."
+                            }
+                        }
+                    }
+                },
+                "spam": {
+                    "auto-cooldown": {
+                        "title": "فترة تبريد تلقائية",
+                        "description": "اضبط الفترة التبريد بناءً على معدل السبام."
+                    },
+                    "speed": {
+                        "veryslow": {
+                            "title": "بطيء جدًا",
+                            "description": "فترة تبريد طويلة للنشاط القليل."
+                        },
+                        "slow": {
+                            "title": "بطيء",
+                            "description": "فترة تبريد متوسطة."
+                        },
+                        "moderate": {
+                            "title": "متوسط",
+                            "description": "فترة تبريد متوازنة."
+                        },
+                        "fast": {
+                            "title": "سريع",
+                            "description": "فترة تبريد قصيرة للدردشات النشطة."
+                        },
+                        "veryfast": {
+                            "title": "سريع جدًا",
+                            "description": "فترة تبريد قصيرة جدًا."
+                        }
+                    },
+                    "speedtitle": "اختر السرعة",
+                    "announce-message": {
+                        "title": "إعلان فترة التبريد",
+                        "description": "إعلام الأعضاء بتغييرات فترة التبريد."
+                    }
+                },
+                "duplicated_text": {
+                    "no-message": "حد الرسائل",
+                    "period-time": "الفاصل الزمني (ثواني)",
+                    "min-words": "الحد الأدنى للكلمات"
+                },
+                "repeated_message": {
+                    "no-message": "حد الرسائل",
+                    "period-time": "الفاصل الزمني (ثواني)",
+                    "min-words": "الحد الأدنى للأحرف"
+                },
+                "discord_invites": {
+                    "allowed-links": "الروابط المسموحة",
+                    "add-link": "إضافة رابط"
+                },
+                "links": {
+                    "allowed-links": "الروابط المسموحة",
+                    "add-link": "إضافة رابط"
+                },
+                "spammed_caps": {
+                    "caps-percentage": "نسبة الحروف الكبيرة",
+                    "no-characters": "الحد الأدنى للأحرف"
+                },
+                "spammed_emoji": {
+                    "emoji-percentage": "نسبة الإيموجيات",
+                    "no-characters": "الحد الأدنى للأحرف"
+                },
+                "mass_mention": {
+                    "no-mentions": "حد الإشارات",
+                    "detect-roles": {
+                        "title": "كشف الأدوار",
+                        "description": "تضمين إشارات الأدوار."
+                    }
+                },
+                "long_messages": {
+                    "no-characters": "الحد الأقصى للأحرف"
+                }
+            }
+        },
+        "welcomer": {
+            "imageNeedsWelcome": "فعّل رسالة الترحيب واختر قناتها لإرسال الصورة معها أو قبلها.",
+            "loadError": "تعذر تحميل إعدادات الترحيب. يرجى المحاولة مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "messageLabel": "الرسالة",
+            "variablesTitle": "متغيرات الرسالة",
+            "variablesHint": "اختر متغيرًا لإدراجه في الرسالة. تتوفر بيانات الداعي عند إمكانية تحديد الدعوة فقط.",
+            "imagePreview": "معاينة الصورة",
+            "dragHint": "اسحب العناصر لتغيير موضعها",
+            "imageTools": "أدوات الصورة",
+            "backgroundType": "نوع الخلفية",
+            "uploadBackground": "رفع الخلفية",
+            "backgroundSelected": "تم اختيار صورة الخلفية.",
+            "backgroundMissing": "اختر صورة لاستخدامها كخلفية.",
+            "noImageText": "لا توجد عناصر نصية بعد.",
+            "imageTextNumber": "النص {number}",
+            "removeImageText": "إزالة النص {number}",
+            "toast": {
+                "upload": {
+                    "warning": {
+                        "loading": {
+                            "title": "جاري التحميل",
+                            "description": "جاري تحميل الصورة، يرجى الانتظار."
+                        }
+                    },
+                    "success": {
+                        "uploaded": {
+                            "title": "تم التحميل",
+                            "description": "تم تحميل الصورة بنجاح."
+                        }
+                    },
+                    "failed": {
+                        "upload_failed": {
+                            "title": "فشل",
+                            "description": "فشل تحميل الصورة."
+                        }
+                    }
+                },
+                "success": {
+                    "saved": {
+                        "title": "تم الحفظ",
+                        "description": "تم حفظ إعدادات الترحيب."
+                    }
+                },
+                "failed": {
+                    "sizes": {
+                        "title": "أحجام غير صالحة",
+                        "description": "أبعاد اللوحة غير صالحة."
+                    },
+                    "length": {
+                        "title": "حد الأحرف",
+                        "description": "تم تجاوز حد الأحرف."
+                    },
+                    "unknown": {
+                        "title": "خطأ",
+                        "description": "حدث خطأ غير معروف."
+                    }
+                },
+                "warning": {
+                    "saving": {
+                        "title": "جاري الحفظ",
+                        "description": "جاري حفظ الإعدادات، يرجى الانتظار."
+                    }
+                }
+            },
+            "texts": {
+                "channel": "اختر قناة",
+                "type": "اختر نوع الترحيب"
+            },
+            "tabs": {
+                "welcomer": "الترحيب",
+                "goodbye": "الوداع"
+            },
+            "types": {
+                "normal": {
+                    "title": "دعوة عادية",
+                    "description": "انضم عبر دعوة عادية مع مُدعٍ معروف."
+                },
+                "unknown": {
+                    "title": "دعوة غير معروفة",
+                    "description": "انضم عبر دعوة بمُدعٍ غير معروف."
+                },
+                "vanity": {
+                    "title": "دعوة مخصصة",
+                    "description": "انضم عبر رابط مخصص."
+                },
+                "self": {
+                    "title": "دعوة ذاتية",
+                    "description": "انضم عبر دعوة أنشأها بنفسه."
+                },
+                "bot": {
+                    "title": "دعوة بوت",
+                    "description": "انضم البوت عبر دعوة."
+                }
+            },
+            "variables": {
+                "member": "العضو المنضم",
+                "memberName": "الاسم العام للعضو",
+                "memberUsername": "اسم المستخدم للعضو",
+                "memberId": "معرّف العضو",
+                "memberCreated": "تاريخ إنشاء الحساب",
+                "inviteCode": "رمز الدعوة المستخدم",
+                "inviter": "المُدعِي",
+                "inviterName": "الاسم العام للمُدعِي",
+                "inviterUsername": "اسم مستخدم المُدعِي",
+                "inviterId": "معرّف المُدعِي",
+                "inviterCreated": "تاريخ إنشاء حساب المُدعِي",
+                "inviterJoined": "تاريخ انضمام المُدعِي",
+                "fakeInvites": "دعوات المُدعِي المزيفة",
+                "leaves": "مغادرات المُدعِي",
+                "guild": "اسم السيرفر",
+                "guildCount": "عدد الأعضاء",
+                "invites": "إجمالي دعوات المُدعِي"
+            },
+            "options": {
+                "welcomerText": {
+                    "title": "نص الترحيب",
+                    "description": "إرسال رسالة عند انضمام مستخدم."
+                },
+                "welcomerImage": {
+                    "title": "صورة الترحيب",
+                    "description": "إرسال صورة مخصصة عند الانضمام."
+                },
+                "dmWelcomer": {
+                    "title": "رسالة مباشرة",
+                    "description": "إرسال رسالة مباشرة للأعضاء الجدد."
+                },
+                "goodbye": {
+                    "title": "نص الوداع",
+                    "description": "إرسال رسالة عند مغادرة مستخدم."
+                }
+            },
+            "image": {
+                "title": "صورة الترحيب",
+                "description": "خصّص صور الترحيب للأعضاء الجدد.",
+                "editor": {
+                    "layers": "العناصر",
+                    "layersHint": "اختر عنصرًا لتعديله",
+                    "background": "الخلفية",
+                    "coordinateHint": "تُحفظ المواقع والأحجام بإحداثيات بكسل اللوحة الأصلية، وهي القيم نفسها التي يستخدمها البوت.",
+                    "preview": "معاينة اللوحة",
+                    "previewData": "بيانات المعاينة",
+                    "sampleMember": "اسم العضو",
+                    "sampleUsername": "اسم المستخدم",
+                    "sampleCount": "عدد أعضاء السيرفر",
+                    "sampleAvatar": "اختيار صورة عضو للمعاينة",
+                    "replaceSampleAvatar": "استبدال صورة المعاينة",
+                    "previewOnly": "تؤثر هذه القيم على المعاينة فقط ولا يتم حفظها.",
+                    "zoomOut": "تصغير",
+                    "zoomIn": "تكبير",
+                    "fit": "ملاءمة اللوحة",
+                    "backgroundHint": "اضبط أبعاد اللوحة وصورة الخلفية.",
+                    "backgroundType": "نوع الخلفية",
+                    "replaceBackground": "استبدال الصورة",
+                    "removeBackground": "إزالة صورة الخلفية",
+                    "backgroundReady": "تم تحميل صورة الخلفية",
+                    "canvasWidth": "عرض اللوحة (بكسل)",
+                    "canvasHeight": "ارتفاع اللوحة (بكسل)",
+                    "backgroundScaleHint": "يمدّ البوت هذه الصورة لتطابق أبعاد اللوحة.",
+                    "xPosition": "الموقع الأفقي (بكسل)",
+                    "yPosition": "الموقع الرأسي (بكسل)",
+                    "width": "العرض (بكسل)",
+                    "height": "الارتفاع (بكسل)",
+                    "cornerRadius": "استدارة الزوايا (%)",
+                    "radiusHint": "عند 50% أو أكثر، يقصّ البوت الصورة بشكل دائري.",
+                    "layerVisibility": "إظهار العنصر في المعاينة وصورة البوت",
+                    "textLayer": "النص {number}",
+                    "textHint": "يستخدم النص خط Rubik وإحداثيات اللوحة المحفوظة نفسها التي يستخدمها البوت.",
+                    "fontSize": "حجم الخط (بكسل)",
+                    "deleteText": "حذف النص",
+                    "untitledText": "نص بلا عنوان",
+                    "dragHint": "اسحب العنصر لتحريكه، واسحب إحدى زواياه لتغيير حجمه، أو أدخل القيم بالبكسل بدقة."
+                },
+                "tabs": {
+                    "background": "الخلفية",
+                    "text": "النص",
+                    "userimage": "الصور",
+                    "settings": "الإعدادات",
+                    "templates": "القوالب"
+                },
+                "comps": {
+                    "background": {
+                        "list": {
+                            "background": {
+                                "title": "خلفية الصورة",
+                                "description": "استخدم صورة مرفوعة كخلفية."
+                            },
+                            "transparent": {
+                                "title": "خلفية شفافة",
+                                "description": "استخدم خلفية شفافة."
+                            }
+                        },
+                        "transparent": {
+                            "height": "الارتفاع",
+                            "width": "العرض"
+                        }
+                    },
+                    "texts": {
+                        "label": "تسمية النص",
+                        "color": "لون النص",
+                        "x": "الموقع الأفقي",
+                        "y": "الموقع الرأسي",
+                        "width": "عرض النص",
+                        "size": "حجم النص",
+                        "wrap": "تفاف النص",
+                        "wrapDesc": "لف النص إذا تجاوز العرض.",
+                        "add-text": "إضافة نص",
+                        "aligns": {
+                            "label": "المحاذاة",
+                            "left": {
+                                "title": "يسار",
+                                "description": "محاذاة النص إلى اليسار."
+                            },
+                            "center": {
+                                "title": "مركز",
+                                "description": "محاذاة النص إلى الوسط."
+                            },
+                            "right": {
+                                "title": "يمين",
+                                "description": "محاذاة النص إلى اليمين."
+                            }
+                        }
+                    },
+                    "images": {
+                        "user": {
+                            "title": "صورة المستخدم",
+                            "description": "عرض صورة المستخدم.",
+                            "x": "الموقع الأفقي",
+                            "y": "الموقع الرأسي",
+                            "width": "العرض",
+                            "height": "الارتفاع",
+                            "radius": "نصف قطر الحدود"
+                        },
+                        "guild": {
+                            "title": "صورة السيرفر",
+                            "description": "عرض صورة السيرفر."
+                        }
+                    },
+                    "settings": {
+                        "title": "الإعدادات",
+                        "description": "اضبط إرسال الصور.",
+                        "sendingTypes": {
+                            "label": "طريقة الإرسال",
+                            "title": "الطريقة",
+                            "channel": "إلى القناة",
+                            "message": "مع رسالة الترحيب",
+                            "before": "قبل رسالة الترحيب"
+                        },
+                        "sendingChannel": "قناة الصور"
+                    }
+                }
+            }
+        }
+    }
+}

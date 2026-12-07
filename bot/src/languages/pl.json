@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Link",
+    "timeoutMessages": [
+      "Hej, zwolnij! Spróbuj użyć tej komendy ponownie",
+      "Czekaj! Możesz spróbować jeszcze raz",
+      "Chwila! Zaraz będziesz mógł kontynuować"
+    ],
+    "warning": {
+      "content": "Cześć [user], Otrzymałeś ostrzeżenie!",
+      "issuer": "Ostrzegający",
+      "date": "Data",
+      "reason": "Powód"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Wspomniano mnie?",
+        "description": "Hej! Mój prefix na tym serwerze to [prefix]\n:pushpin: Jeśli potrzebujesz pomocy, dołącz na nasz serwer wsparcia korzystając z przycisku poniżej"
+      },
+      "button": {
+        "invite": "Dodaj mnie",
+        "support": "Serwer Pomocy",
+        "dashboard": "Panel"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Ta komenda jest dostępna tylko na serwerach. Proszę spróbować ponownie na serwerze.",
+        "Przepraszamy! Ta komenda działa wyłącznie na serwerach, nie w DM.",
+        "Ze względów bezpieczeństwa i funkcjonalności, ta komenda może być użyta tylko na serwerze."
+      ],
+      "command_not_found": [
+        "Ta komenda nie istnieje. Sprawdź pisownię lub zajrzyj do pomocy.",
+        "Ups! Nie znaleźliśmy tej komendy. Jeśli to błąd, skontaktuj się z pomocą.",
+        "Nieznana komenda. Upewnij się, że używasz poprawnej składni lub sprawdź listę komend.",
+        "Ta komenda jest niedostępna. Sprawdź aktualne opcje w liście komend.",
+        "Nie udało się znaleźć komendy. Być może twórcy bota nad nią pracują."
+      ],
+      "plugin_not_enabled": [
+        "Ta wtyczka jest wyłączona. Możesz ją aktywować pod adresem {link}.",
+        "Funkcja niedostępna! Aby użyć tej komendy, włącz wymaganą wtyczkę przez {link}.",
+        "Ta funkcja wymaga aktywnej wtyczki. Aktywuj ją pod adresem {link}."
+      ],
+      "command_disabled": [
+        "Ta komenda została wyłączona przez administratorów serwera.",
+        "Administratorzy serwera zdezaktywowali tę komendę.",
+        "Ta funkcja jest obecnie wyłączona. Jeśli to błąd, skontaktuj się z adminem.",
+        "Odmowa dostępu! Ta komenda została ręcznie wyłączona przez administratorów."
+      ],
+      "has_no_enabled_role": [
+        "Nie masz wymaganej roli, aby użyć tej komendy.",
+        "Brak uprawnień! Ta komenda jest ograniczona do konkretnych ról.",
+        "Twoje obecne role nie dają dostępu do tej komendy.",
+        "Ta komenda jest dostępna tylko dla użytkowników z odpowiednimi uprawnieniami ról."
+      ],
+      "has_disabled_role": [
+        "Dostęp zablokowany! Twoja rola nie pozwala na użycie tej komendy.",
+        "Nie masz autoryzacji do tej komendy z powodu ograniczeń ról.",
+        "Odmowa dostępu. Twoja rola nie posiada wymaganych uprawnień.",
+        "Twoja rola jest zablokowana dla tej komendy."
+      ],
+      "no_permission": [
+        "Brak wymaganych uprawnień do użycia tej komendy.",
+        "Odmowa dostępu! Nie masz przywilejów do wykonania tej komendy."
+      ],
+      "not_enabled_channel": [
+        "Ta komenda nie jest aktywna na tym kanale.",
+        "Ten kanał nie obsługuje tej komendy.",
+        "Wykonanie komendy zablokowane! Ten kanał nie pozwala na jej użycie."
+      ],
+      "disabled_channel": [
+        "Ta komenda jest zablokowana na tym kanale.",
+        "Ustawienia kanału uniemożliwiają użycie tej komendy.",
+        "Ta komenda jest wyłączona dla tego kanału."
+      ],
+      "button_not_found": "Ten przycisk już nie istnieje. Mógł zostać zaktualizowany lub usunięty."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Nowy wygląd!",
+          "Tytuł zaktualizowany!",
+          "Świeży styl!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Potrzebujesz pomocy? Jesteśmy tutaj!",
+          "Spokojnie, pomożemy!",
+          "Chętnie ci pomożemy!"
+        ],
+        "helpDescription": "Oto przydatne zasoby:",
+        "helpLinksDash": "Wejdź na panel i przejmij kontrolę",
+        "helpLinksCommands": "Ciekaw, co potrafimy? Sprawdź nasze komendy tutaj",
+        "helpLinksSupport": "Szukasz odpowiedzi? Nasz zespół cię wspomoże"
+      },
+      "banner": {
+        "no_banner": "Brak baneru"
+      },
+      "user": {
+        "username": "Nazwa użytkownika",
+        "globalname": "Wyświetlana nazwa",
+        "id": "ID",
+        "nickname": "Pseudonim",
+        "roles": "Liczba ról",
+        "joined_discord": "Dołączył do Discord",
+        "joined_server": "Dołączył na serwer",
+        "acknowledgements": {
+          "title": "Uprawnienia",
+          "member": "Członek",
+          "moderator": "Moderator",
+          "manager": "Menadżer",
+          "admin": "Admin",
+          "owner": "Właściciel"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Opóźnienie bota",
+        "api": "Opóźnienie API",
+        "database": "Opóźnienie bazy danych",
+        "socket": "Opóźnienie połączenia",
+        "offline": "Offline",
+        "error": "Błąd"
+      },
+      "server": {
+        "full_name": "Nazwa serwera",
+        "identification": "ID",
+        "roles": "Role",
+        "created": "Utworzono",
+        "member_count": "Liczba członków",
+        "bots_count": "Liczba botów",
+        "verification_level": "Poziom weryfikacji",
+        "boosts_count": "Liczba boostów",
+        "emoji_count": "Liczba emoji",
+        "sticker_count": "Liczba naklejek",
+        "owner": "Właściciel serwera",
+        "channels": "Kanały",
+        "text_channels": "Kanały tekstowe",
+        "voice_channels": "Kanały głosowe",
+        "locale": "Język",
+        "invites_created": "Utworzone zaproszenia",
+        "description": "Opis serwera",
+        "no_description": "Brak opisu"
+      },
+      "invite": {
+        "description": "Chcesz podnieść poziom swojego serwera z Lutex? Kliknij poniżej, aby dołączyć do wyjątkowego doświadczenia z botem Discord!",
+        "add": "Dodaj teraz!"
+      },
+      "invites": {
+        "title": "Śledzone przez Lutex",
+        "fake": "Fałszywe zaproszenia",
+        "left": "Opuszczone zaproszenia",
+        "joined": "Łączne dołączenia",
+        "total": "Łączne zaproszenia [user] na [guild]:",
+        "total1": "Łączne zaproszenia na [guild]:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "Wskaż użytkownika do wyrzucenia",
+        "invalid_permissions": "Nie masz uprawnień do wyrzucenia tego użytkownika",
+        "self_invalid_permissions": "Nie mam uprawnień do wyrzucenia tego użytkownika",
+        "kicked": "[user] został wyrzucony | **Powód**: [reason]",
+        "no_reason": "Brak podanego powodu"
+      },
+      "ban": {
+        "no_target": "Wskaż użytkownika do zbanowania",
+        "invalid_permissions": "Nie masz uprawnień do zbanowania tego użytkownika",
+        "self_invalid_permissions": "Nie mam uprawnień do zbanowania tego użytkownika",
+        "banned": "[user] został zbanowany | **Powód**: [reason]",
+        "no_reason": "Brak podanego powodu"
+      },
+      "unban": {
+        "no_target": "Wskaż użytkownika do odbanowania",
+        "invalid_permissions": "Nie masz uprawnień do odbanowania",
+        "self_invalid_permissions": "Nie mam uprawnień do odbanowania",
+        "unbanned": "[user] został odbanowany",
+        "no_reason": "Brak podanego powodu",
+        "failed": "Nie udało się odbanować [user]",
+        "invalid_user": "Nieprawidłowe ID użytkownika"
+      },
+      "mute": {
+        "no_target": "Wskaż użytkownika do wyciszenia",
+        "invalid_permissions": "Nie masz uprawnień do wyciszenia",
+        "self_invalid_permissions": "Nie mam uprawnień do wyciszenia",
+        "muted": "[user] został wyciszony | **Powód**: [reason]",
+        "no_reason": "Brak podanego powodu",
+        "failed": "Nie udało się wyciszyć użytkownika",
+        "self_mute": "Nie możesz wyciszyć siebie!"
+      },
+      "mute-check": {
+        "not_muted": "[user] nie jest wyciszony",
+        "title": "Sprawdź wyciszenie",
+        "user": "Wyciszony przez",
+        "time": "Pozostały czas",
+        "reason": "Powód",
+        "unlimited": "Bez limitu",
+        "unknown": "Nieznany",
+        "type": "Typ"
+      },
+      "timeout": {
+        "no_target": "Wskaż użytkownika do timeoutu",
+        "invalid_permissions": "Nie masz uprawnień do timeoutu",
+        "self_invalid_permissions": "Nie mam uprawnień do timeoutu",
+        "timed_out": "[user] dostał timeout | **Powód**: [reason]",
+        "no_reason": "Brak podanego powodu",
+        "failed": "Nie udało się zastosować timeoutu",
+        "invalid_time": "Nieprawidłowy format czasu",
+        "long_time": "Timeout nie może trwać dłużej niż 28 dni"
+      },
+      "nickname": {
+        "no_target": "Wskaż użytkownika do zmiany nicku",
+        "error": "Błąd przetwarzania",
+        "changed": [
+          "[user] ma nowy nick: [new]!",
+          "[user] będzie teraz znany jako [new]!",
+          "Nowy nick [user]: [new]",
+          "[user] zmienił się na [new]",
+          "[user] jest teraz [new]"
+        ],
+        "reset": "Nick [user] został zresetowany",
+        "failed": "Nie udało się zmienić nicku. Sprawdź uprawnienia i pozycję ról",
+        "invalid_permissions": "Nie możesz zmienić nicku [user]"
+      },
+      "vkick": {
+        "no_target": "Wskaż użytkownika do wyrzucenia z kanału głosowego",
+        "no_vc": "[user] nie jest na kanale głosowym",
+        "failed": "Nie udało się wyrzucić. Sprawdź uprawnienia i pozycję ról",
+        "kicked": "[user] wyrzucony z [channel]",
+        "invalid_permissions": "Nie możesz wyrzucić [user] z kanału głosowego",
+        "self_kick": "Nie możesz wyrzucić siebie! Po prostu wyjdź z kanału."
+      },
+      "voice-mute": {
+        "no_target": "Wskaż użytkownika do wyciszenia na kanale głosowym",
+        "no_vc": "[user] nie jest na kanale głosowym",
+        "failed": "Nie udało się wyciszyć. Sprawdź uprawnienia",
+        "muted": "[user] wyciszony na [channel]",
+        "invalid_permissions": "Nie możesz wyciszyć [user] na głosie",
+        "no_reason": "Brak podanego powodu",
+        "self_mute": "Nie możesz wyciszyć siebie!"
+      },
+      "voice-unmute": {
+        "no_target": "Wskaż użytkownika do odciszenia na kanale głosowym",
+        "no_vc": "[user] nie jest na kanale głosowym",
+        "failed": "Nie udało się odciszyć. Sprawdź uprawnienia",
+        "unmuted": "[user] odciszony na [channel]",
+        "invalid_permissions": "Nie możesz odciszyć [user] na głosie",
+        "no_reason": "Brak podanego powodu",
+        "self_unmute": "Nie możesz odciszyć siebie!"
+      },
+      "unmute": {
+        "no_target": "Wskaż użytkownika do odciszenia",
+        "failed": "Nie udało się odciszyć. Sprawdź uprawnienia",
+        "unmuted": "[user] został odciszony",
+        "invalid_permissions": "Nie możesz odciszyć [user]",
+        "no_reason": "Brak podanego powodu",
+        "self_unmute": "Nie możesz odciszyć siebie!"
+      },
+      "untimeout": {
+        "no_target": "Wskaż użytkownika do usunięcia timeoutu",
+        "invalid_permissions": "Nie masz uprawnień do usunięcia timeoutu",
+        "self_invalid_permissions": "Nie mam uprawnień do usunięcia timeoutu",
+        "timed_out": "Timeout [user] usunięty",
+        "no_reason": "Brak podanego powodu",
+        "failed": "Nie udało się usunąć timeoutu"
+      },
+      "clear": {
+        "nan": "Podaj prawidłową liczbę",
+        "clearing": "Czyszczenie wiadomości...",
+        "cleared": "Usunięto [number] wiadomości"
+      },
+      "move": {
+        "no_target": "Wybierz użytkownika do przeniesienia",
+        "wrong_type": "Wybierz prawidłowy kanał głosowy",
+        "no_channel": "Nie znaleziono kanału docelowego",
+        "no_vc": "[user] nie jest na kanale głosowym",
+        "failed": "Nie udało się przenieść [user] do [channel]. Sprawdź uprawnienia",
+        "sameChannel": "[user] jest już na [channel]",
+        "moved": "[user] przeniesiony do [channel]"
+      },
+      "move_all": {
+        "wrong_type": "Nieprawidłowy kanał głosowy",
+        "no_from": "Nie znaleziono kanału źródłowego",
+        "no_to": "Nie znaleziono kanału docelowego",
+        "sameChannel": "Nie można przenieść do tego samego kanału",
+        "moved": "Przeniesiono członków do [channel]\n> Sukces: [success]\n> Błędy: [fails]"
+      },
+      "role": {
+        "no_target": "Wskaż użytkownika",
+        "highest": "Nie możesz przypisać ról wyższych niż twoje",
+        "failed": "Nie udało się zmodyfikować ról. Sprawdź uprawnienia",
+        "added": "[role] dodana do [user]",
+        "removed": "[role] usunięta z [user]",
+        "no_role": "Wybierz role do przypisania"
+      },
+      "points_set": {
+        "no_target": "Wybierz użytkownika",
+        "invalid_points": "Nieprawidłowa liczba punktów",
+        "set": "Punkty [user] ustawione na [points]"
+      },
+      "points": {
+        "info": "[user] ma [points] punktów!",
+        "title": "Strona",
+        "member": "Członek",
+        "no_points": "Brak punktów na [guild]",
+        "points": "Punkty",
+        "failed": "Nie udało się pobrać punktów",
+        "nan": "Nieprawidłowy numer strony"
+      },
+      "points_inc": {
+        "no_target": "Wybierz użytkownika",
+        "invalid_points": "Nieprawidłowa liczba punktów",
+        "set": "Punkty [user] zwiększone o [points]"
+      },
+      "points_dec": {
+        "no_target": "Wybierz użytkownika",
+        "invalid_points": "Nieprawidłowa liczba punktów",
+        "set": "Punkty [user] zmniejszone o [points]"
+      },
+      "points_reset": {
+        "reset": "Punkty [user] zresetowane",
+        "title": "Uwaga!",
+        "description": "Czy na pewno chcesz ZRESETOWAĆ WSZYSTKIE punkty? Tej akcji nie można cofnąć!",
+        "cancel": "Anuluj",
+        "confirm": "Potwierdź",
+        "not_same": "Nie ty rozpocząłeś tę komendę",
+        "global_reset": "Zresetowano [count] członków"
+      },
+      "lock": {
+        "failed": "Nie udało się zablokować [role] na [channel]. Sprawdź uprawnienia",
+        "success": "[role] zablokowana na [channel]"
+      },
+      "unlock": {
+        "failed": "Nie udało się odblokować [role] na [channel]. Sprawdź uprawnienia",
+        "success": "[role] odblokowana na [channel]"
+      },
+      "hide": {
+        "failed": "Nie udało się ukryć [channel] dla [role]. Sprawdź uprawnienia",
+        "success": "[channel] ukryty dla [role]"
+      },
+      "show": {
+        "failed": "Nie udało się pokazać [channel] dla [role]. Sprawdź uprawnienia",
+        "success": "[channel] widoczny dla [role]"
+      },
+      "slowmode": {
+        "reset": "Slowmode wyłączony",
+        "failed": "Nie udało się ustawić slowmode. Sprawdź uprawnienia",
+        "set": "Slowmode ustawiony na [time]"
+      },
+      "warn": {
+        "no_target": "Wskaż użytkownika",
+        "no_reason": "Podaj powód",
+        "title": "Otrzymałeś ostrzeżenie!",
+        "by": "Przez",
+        "date": "Data",
+        "reason": "Powód",
+        "content": "Cześć [user], dostałeś ostrzeżenie!",
+        "warned": "[user] ostrzeżony!",
+        "invalid_permissions": "Nie możesz ostrzec [user]",
+        "reason_too_long": "Powód przekracza limit długości",
+        "self_warn": "Nie możesz ostrzec siebie",
+        "bots": "Nie można ostrzegać botów"
+      },
+      "warn-remove": {
+        "removed": "Usunięto [number] ostrzeżeń"
+      },
+      "warnings": {
+        "nan": "Nieprawidłowy numer strony",
+        "no_warnings": "Brak ostrzeżeń na [guild]",
+        "no_warnings_user": "[user] nie ma ostrzeżeń",
+        "title": "Ostrzeżenia",
+        "by": "Przez",
+        "to": "Użytkownik",
+        "no_target": "Nieprawidłowy użytkownik",
+        "not_same_user": "Nie ty wydałeś tę komendę"
+      },
+      "roles": {
+        "title": "Strona",
+        "members": "Członkowie"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "Całkowite XP",
+        "rank": "Ranga",
+        "error": "Błąd pobierania rangi",
+        "nobots": "Boty nie mają publicznych profili"
+      },
+      "top": {
+        "title": "Ranking",
+        "text": "XP tekstowe",
+        "voice": "XP głosowe",
+        "xp": "XP",
+        "no_record": "Brak danych XP"
+      },
+      "xp_add": {
+        "no_target": "Wskaż użytkownika",
+        "invalid_type": "Wybierz typ: [types]",
+        "invalid_xp": "Nieprawidłowa ilość XP",
+        "added": "+[xp] XP dla [member]"
+      },
+      "xp_remove": {
+        "no_target": "Wskaż użytkownika",
+        "invalid_type": "Wybierz typ: [types]",
+        "invalid_xp": "Nieprawidłowa ilość XP",
+        "added": "-[xp] XP od [member]"
+      },
+      "xp_set": {
+        "no_target": "Wskaż użytkownika",
+        "invalid_type": "Wybierz typ: [types]",
+        "invalid_xp": "Nieprawidłowa ilość XP",
+        "added": "XP [member] ustawione na [xp]"
+      },
+      "xp_reset": {
+        "reseted": "XP [member] zresetowane",
+        "title": "Uwaga!",
+        "description": "To ZRESETUJE WSZYSTKIE XP. Potwierdź poniżej:",
+        "reset": "Resetuj",
+        "invalid_type": "Wybierz typ: [types]",
+        "reset_server": "Zresetowano [count] członków",
+        "not_allowed": "Akcja niedozwolona"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Dzienniki Audytu",
+    "global": {
+      "changes": "Zmiany",
+      "old": "Stara wartość",
+      "new": "Nowa wartość",
+      "channel": {
+        "name": "Nazwa kanału",
+        "id": "ID kanału",
+        "parent": "Kategoria",
+        "parentId": "ID kategorii",
+        "unknown": "Nieznany",
+        "perms": {
+          "title": "Uprawnienia",
+          "desc": "Łączne uprawnienia",
+          "allow": "Zezwól",
+          "deny": "Zablokuj"
+        },
+        "type": "Typ kanału",
+        "types": {
+          "0": "Tekstowy",
+          "1": "DM",
+          "2": "Głosowy",
+          "3": "Grupowy DM",
+          "4": "Kategoria",
+          "5": "Ogłoszeniowy",
+          "10": "Wątek ogłoszeniowy",
+          "11": "Publiczny wątek",
+          "12": "Prywatny wątek",
+          "13": "Scena",
+          "14": "Katalog",
+          "15": "Forum",
+          "16": "Media"
+        }
+      },
+      "perms": {
+        "no-data": "Brak danych",
+        "changed-for": "Cel",
+        "tg-channel": "Kanał",
+        "allowed": "Zezwolono",
+        "old-perms": "Poprzednie uprawnienia",
+        "new-perms": "Nowe uprawnienia",
+        "deny": "Zablokowano",
+        "allow": "Zezwolono"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Serwer Zaktualizowany",
+        "description": "Zmieniono ustawienia serwera"
+      },
+      "channel_create": {
+        "title": "Kanał Utworzony",
+        "description": "Utworzono nowy kanał"
+      },
+      "channel_update": {
+        "title": "Kanał Zaktualizowany",
+        "description": "Zmieniono ustawienia kanału"
+      },
+      "channel_delete": {
+        "title": "Kanał Usunięty",
+        "description": "Usunięto kanał"
+      },
+      "channel_overwrite_create": {
+        "title": "Uprawnienie Dodane",
+        "description": "Utworzono uprawnienie kanału"
+      },
+      "channel_overwrite_update": {
+        "title": "Uprawnienie Zaktualizowane",
+        "description": "Zmodyfikowano uprawnienie kanału"
+      },
+      "channel_overwrite_delete": {
+        "title": "Uprawnienie Usunięte",
+        "description": "Usunięto uprawnienie kanału"
+      },
+      "member_kick": {
+        "title": "Członek Wyrzucony",
+        "description": "Usunięto członka z serwera"
+      },
+      "member_join": {
+        "title": "Członek Dołączył",
+        "description": "Nowy członek dołączył"
+      },
+      "member_leave": {
+        "title": "Członek Opuścił",
+        "description": "Członek opuścił serwer"
+      },
+      "member_prune": {
+        "title": "Członkowie Usunięci",
+        "description": "Usunięto nieaktywnych członków"
+      },
+      "member_ban_add": {
+        "title": "Członek Zbanowany",
+        "description": "Członek został zbanowany"
+      },
+      "member_ban_remove": {
+        "title": "Członek Odbanowany",
+        "description": "Zbanowanie cofnięte"
+      },
+      "member_update": {
+        "title": "Członek Zaktualizowany",
+        "description": "Zmieniono dane członka"
+      },
+      "member_role_update": {
+        "title": "Role Zaktualizowane",
+        "description": "Zmodyfikowano role członka"
+      },
+      "member_move": {
+        "title": "Członek Przeniesiony",
+        "description": "Przeniesiony między kanałami głosowymi"
+      },
+      "member_vc_join": {
+        "title": "Dołączenie na Głos",
+        "description": "Dołączył na kanał głosowy"
+      },
+      "member_vc_leave": {
+        "title": "Opuścił Głos",
+        "description": "Opuścił kanał głosowy"
+      },
+      "bot_add": {
+        "title": "Bot Dodany",
+        "description": "Dodano nowego bota na serwer"
+      },
+      "role_create": {
+        "title": "Rola Utworzona",
+        "description": "Utworzono nową rolę"
+      },
+      "role_update": {
+        "title": "Rola Zaktualizowana",
+        "description": "Zmieniono ustawienia roli"
+      },
+      "role_delete": {
+        "title": "Rola Usunięta",
+        "description": "Usunięto rolę"
+      },
+      "invite_create": {
+        "title": "Zaproszenie Utworzone",
+        "description": "Wygenerowano nowe zaproszenie"
+      },
+      "invite_update": {
+        "title": "Zaproszenie Zaktualizowane",
+        "description": "Zmodyfikowano ustawienia zaproszenia"
+      },
+      "invite_delete": {
+        "title": "Zaproszenie Usunięte",
+        "description": "Usunięto zaproszenie"
+      },
+      "webhook_create": {
+        "title": "Webhook Utworzony",
+        "description": "Dodano nowy webhook"
+      },
+      "webhook_update": {
+        "title": "Webhook Zaktualizowany",
+        "description": "Zmieniono ustawienia webhooka"
+      },
+      "webhook_delete": {
+        "title": "Webhook Usunięty",
+        "description": "Usunięto webhook"
+      },
+      "emoji_create": {
+        "title": "Emoji Dodane",
+        "description": "Utworzono nowe emoji"
+      },
+      "emoji_update": {
+        "title": "Emoji Zaktualizowane",
+        "description": "Zmodyfikowano emoji"
+      },
+      "emoji_delete": {
+        "title": "Emoji Usunięte",
+        "description": "Usunięto emoji"
+      },
+      "message_delete": {
+        "title": "Wiadomość Usunięta",
+        "description": "Usunięto wiadomość"
+      },
+      "message_bulk_delete": {
+        "title": "Masowe Usuwanie",
+        "description": "Usunięto wiele wiadomości"
+      },
+      "message_pin": {
+        "title": "Wiadomość Przypięta",
+        "description": "Przypięto wiadomość"
+      },
+      "message_unpin": {
+        "title": "Wiadomość Odpięta",
+        "description": "Odpięto wiadomość"
+      },
+      "sticker_create": {
+        "title": "Naklejka Dodana",
+        "description": "Utworzono nową naklejkę"
+      },
+      "sticker_update": {
+        "title": "Naklejka Zaktualizowana",
+        "description": "Zmodyfikowano naklejkę"
+      },
+      "sticker_delete": {
+        "title": "Naklejka Usunięta",
+        "description": "Usunięto naklejkę"
+      },
+      "thread_create": {
+        "title": "Wątek Utworzony",
+        "description": "Utworzono nowy wątek"
+      },
+      "thread_update": {
+        "title": "Wątek Zaktualizowany",
+        "description": "Zmieniono ustawienia wątku"
+      },
+      "thread_delete": {
+        "title": "Wątek Usunięty",
+        "description": "Usunięto wątek"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Użytkownik",
+        "globalName": "Globalna nazwa",
+        "id": "ID użytkownika",
+        "creationDate": "Data utworzenia konta",
+        "reason": "Powód",
+        "joinedDate": "Dołączył na serwer"
+      },
+      "member_join": {
+        "member": "Członek",
+        "created_date": "Data dołączenia do Discord",
+        "display": "Wyświetlana nazwa",
+        "count": "Numer członka"
+      },
+      "member_leave": {
+        "member": "Członek",
+        "created_date": "Data dołączenia do Discord",
+        "joined_date": "Data dołączenia na serwer",
+        "display": "Wyświetlana nazwa",
+        "count": "Łączna liczba członków"
+      },
+      "member_prune": {
+        "removed": "Usunięci użytkownicy",
+        "days": "Próg dni"
+      },
+      "member_update": {
+        "target": "Zaktualizowany członek"
+      },
+      "member_roles_update": {
+        "user_updated": "Członek",
+        "added_roles": "Dodane role",
+        "removed_roles": "Usunięte role"
+      },
+      "member_vc_join": {
+        "joined_channel": "Kanał",
+        "user": "Użytkownik"
+      },
+      "member_vc_leave": {
+        "left_channel": "Kanał",
+        "user": "Użytkownik"
+      },
+      "member_vc_move": {
+        "oldChannel": "Z",
+        "newChannel": "Do",
+        "user": "Użytkownik"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Dodany przez"
+      },
+      "role_create": {
+        "role": "Rola",
+        "name": "Nazwa",
+        "id": "ID",
+        "color": "Kolor",
+        "permissions": "Uprawnienia"
+      },
+      "invite_create": {
+        "code": "Kod",
+        "channel": "Kanał",
+        "maxAge": "Wygaśnięcie",
+        "maxUses": "Maks. użyć",
+        "temporary": "Tymczasowe",
+        "inviter": "Twórca"
+      },
+      "webhook_create": {
+        "id": "ID",
+        "channel": "Kanał",
+        "name": "Nazwa"
+      },
+      "emoji_create": {
+        "emoji": "Emoji",
+        "id": "ID",
+        "name": "Nazwa"
+      },
+      "message_delete": {
+        "content": "Treść",
+        "noembeds": "Osadzenia",
+        "noattach": "Załączniki",
+        "channel": "Kanał"
+      },
+      "message_bulk_delete": {
+        "channel": "Kanał",
+        "number": "Usunięte wiadomości"
+      },
+      "message_pin": {
+        "message": "Wiadomość",
+        "channel": "Kanał",
+        "by": "Autor",
+        "link": "Link"
+      },
+      "sticker_create": {
+        "name": "Nazwa",
+        "id": "ID",
+        "description": "Opis"
+      },
+      "thread_create": {
+        "name": "Nazwa",
+        "parent": "Kanał nadrzędny",
+        "id": "ID"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Kanał zablokowany z powodu aktywności rajdowej",
+      "channel-locked-duration": "Odblokowanie za [duration]",
+      "channel-unlocked": "Kanał odblokowany"
+    }
+  },
+  "leveling": {
+    "minutes": "minut",
+    "from": "Od"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Niedozwolony język",
+      "warn": "Niedozwolone słowa"
+    },
+    "spam": {
+      "new_cooldown": "Cooldown kanału ustawiony na: ",
+      "seconds": "sekund"
+    },
+    "dupli_text": {
+      "warn": "Powtórzony tekst"
+    },
+    "dupli_message": {
+      "warn": "Powtórzona wiadomość"
+    },
+    "spammed_caps": {
+      "warn": "Nadmiar wielkich liter"
+    },
+    "spammed_emoji": {
+      "warn": "Nadmiar emoji"
+    },
+    "mass_mention": {
+      "warn": "Masowe oznaczenia"
+    },
+    "long_messages": {
+      "warn": "Długa wiadomość"
+    },
+    "links": {
+      "warn": "Udostępniono linki"
+    },
+    "invites": {
+      "warn": "Udostępniono zaproszenia"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] użył [limit] z limitu [type] ([usage] pozostało)",
+        "exceeded": "[user] przekroczył limit [type]",
+        "recovered": "Akcja cofnięta",
+        "punished": "[user] ukarany"
+      },
+      "noTime": "Brak limitu czasu"
+    },
+    "ban": {
+      "reason": "Przekroczono limit banów"
+    },
+    "kick": {
+      "reason": "Przekroczono limit wyrzuceń"
+    },
+    "role_create": {
+      "reason": "Przekroczono limit tworzenia ról"
+    },
+    "role_update": {
+      "reason": "Przekroczono limit aktualizacji ról"
+    },
+    "role_delete": {
+      "reason": "Przekroczono limit usuwania ról"
+    },
+    "dangerous_role": {
+      "reason": "Przekroczono limit niebezpiecznych ról"
+    },
+    "channel_delete": {
+      "reason": "Przekroczono limit usuwania kanałów"
+    },
+    "channel_create": {
+      "reason": "Przekroczono limit tworzenia kanałów"
+    },
+    "channel_update": {
+      "reason": "Przekroczono limit aktualizacji kanałów"
+    },
+    "guild_name": {
+      "reason": "Przekroczono limit zmian nazwy serwera"
+    },
+    "guild_icon": {
+      "reason": "Przekroczono limit zmian ikony serwera"
+    },
+    "member_prune": {
+      "reason": "Przekroczono limit czyszczenia członków"
+    },
+    "vanity": {
+      "reason": "Przekroczono limit zmian vanity"
+    },
+    "emoji_delete": {
+      "reason": "Przekroczono limit usuwania emoji"
+    },
+    "emoji_create": {
+      "reason": "Przekroczono limit tworzenia emoji"
+    },
+    "emoji_update": {
+      "reason": "Przekroczono limit aktualizacji emoji"
+    },
+    "invite_delete": {
+      "reason": "Przekroczono limit tworzenia zaproszeń"
+    },
+    "bot_add": {
+      "reason": "Przekroczono limit dodawania botów"
+    },
+    "member_dangerous": {
+      "reason": "Niebezpieczne przypisanie roli"
+    },
+    "message_pin": {
+      "reason": "Przekroczono limit przypinania"
+    },
+    "message_unpin": {
+      "reason": "Przekroczono limit odpinania"
+    }
+  }
+}

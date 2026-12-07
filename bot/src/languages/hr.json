@@ -1,0 +1,865 @@
+{
+  "utilities": {
+    "link": "Link",
+    "timeoutMessages": [
+      "Hej, uspori malo! Pokušaj ponovno upotrijebiti tu naredbu",
+      "Stani malo! Možeš pokušati ponovno",
+      "Strpljenje! Bit ćeš spreman za trenutak"
+    ],
+    "warning": {
+      "content": "Bok [user], Dobio si upozorenje!",
+      "issuer": "Izdavač",
+      "date": "Datum",
+      "reason": "Razlog"
+    },
+    "botMention": {
+      "embed": {
+        "title": "Netko me spomenuo?",
+        "description": "Bok! Moj prefiks na ovom serveru je [prefix]\n:pushpin: Ako trebaš pomoć, pridruži se našem support serveru pomoću donjeg gumba"
+      },
+      "button": {
+        "invite": "Dodaj me",
+        "support": "Support Server",
+        "dashboard": "Upravljačka ploča"
+      }
+    }
+  },
+  "interactionCreate": {
+    "errors": {
+      "not_in_server": [
+        "Ova naredba je dostupna samo na serverima. Pokušaj ponovno unutar servera.",
+        "Nažalost! Ova naredba se ne može koristiti u privatnim porukama.",
+        "Iz sigurnosnih razloga, ova naredba se može izvršiti samo na serveru."
+      ],
+      "command_not_found": [
+        "Čini se da ova naredba ne postoji. Provjeri pravopis ili pogledaj pomoć.",
+        "Ups! Nismo pronašli tu naredbu. Ako misliš da je greška, kontaktiraj support.",
+        "Naredba nije prepoznata. Provjeri sintaksu ili dostupne naredbe.",
+        "Ova naredba trenutno nije dostupna. Pogledaj popis naredbi.",
+        "Naredbu nije moguće pronaći. Možda je u izradi."
+      ],
+      "plugin_not_enabled": [
+        "Ovaj plugin je isključen. Možeš ga uključiti na {link}.",
+        "Ova funkcionalnost zahtijeva aktiviran plugin. Uključi ga na {link}.",
+        "Plugin nije aktivan. Aktiviraj ga putem {link}."
+      ],
+      "command_disabled": [
+        "Ova naredba je onemogućena od strane vlasnika servera.",
+        "Administratori servera su isključili ovu naredbu.",
+        "Ova funkcionalnost je privremeno onemogućena. Kontaktiraj administratora.",
+        "Pristup odbijen! Naredba je onemogućena."
+      ],
+      "has_no_enabled_role": [
+        "Nemaš potrebnu ulogu za ovu naredbu.",
+        "Dozvola odbijena! Naredba je ograničena na određene uloge.",
+        "Tvoje uloge ne dopuštaju korištenje ove naredbe.",
+        "Ova naredba je dostupna samo korisnicima s odgovarajućim ulogama."
+      ],
+      "has_disabled_role": [
+        "Pristup ograničen! Tvoja uloga ne dopušta korištenje ove naredbe.",
+        "Nisi ovlašten izvršiti ovu naredbu zbog ograničenja uloga.",
+        "Dozvola odbijena. Tvoja uloga nema potrebne ovlasti.",
+        "Tvoja uloga je blokirala ovu naredbu."
+      ],
+      "no_permission": [
+        "Nemaš potrebne ovlasti za ovu naredbu.",
+        "Pristup odbijen! Nedostaju ti ovlasti."
+      ],
+      "not_enabled_channel": [
+        "Ova naredba nije omogućena u ovom kanalu.",
+        "Ovaj kanal ne podržava ovu naredbu.",
+        "Izvršavanje naredbe je ograničeno u ovom kanalu."
+      ],
+      "disabled_channel": [
+        "Ova naredba je blokirana u ovom kanalu.",
+        "Postavke kanala onemogućuju ovu naredbu.",
+        "Naredba je onemogućena za ovaj kanal."
+      ],
+      "button_not_found": "Gumb koji si kliknuo više nije dostupan. Možda je ažuriran ili uklonjen."
+    }
+  },
+  "commands": {
+    "general": {
+      "aboutme": {
+        "updated": [
+          "Izgledaš svježe!",
+          "Naslov ažuriran!",
+          "Novi izgled!"
+        ]
+      },
+      "help": {
+        "helpTitles": [
+          "Trebaš pomoć? Evo nas!",
+          "Ne brini, tu smo da pomognemo!",
+          "Rado ćemo ti pomoći!"
+        ],
+        "helpDescription": "Evo nekih korisnih resursa!",
+        "helpLinksDash": "Posjeti upravljačku ploču za postavke",
+        "helpLinksCommands": "Zanima te što sve možemo? Pogledaj popis naredbi",
+        "helpLinksSupport": "Trebaš pomoć? Naš support tim ti stoji na raspolaganju"
+      },
+      "banner": {
+        "no_banner": "Nema dostupnog banera"
+      },
+      "user": {
+        "username": "Korisničko ime",
+        "globalname": "Prikazano ime",
+        "id": "ID",
+        "nickname": "Nadimak",
+        "roles": "Broj uloga",
+        "joined_discord": "Pridružio se Discordu",
+        "joined_server": "Pridružio se serveru",
+        "acknowledgements": {
+          "title": "Priznanja",
+          "member": "Član",
+          "moderator": "Moderator",
+          "manager": "Menadžer",
+          "admin": "Admin",
+          "owner": "Vlasnik"
+        }
+      },
+      "ping": {
+        "pong": "Pong!",
+        "bot": "Latencija bota",
+        "api": "Latencija API-ja",
+        "database": "Latencija baze podataka",
+        "socket": "Latencija socketa",
+        "offline": "Nedostupan",
+        "error": "Greška"
+      },
+      "server": {
+        "full_name": "Ime servera",
+        "identification": "ID",
+        "roles": "Uloge",
+        "created": "Stvoren",
+        "member_count": "Broj članova",
+        "bots_count": "Broj botova",
+        "verification_level": "Razina verifikacije",
+        "boosts_count": "Broj boostova",
+        "emoji_count": "Broj emojija",
+        "sticker_count": "Broj stickera",
+        "owner": "Vlasnik servera",
+        "channels": "Kanali",
+        "text_channels": "Tekstualni kanali",
+        "voice_channels": "Glasovni kanali",
+        "locale": "Lokal",
+        "invites_created": "Stvoreni pozivi",
+        "description": "Opis servera",
+        "no_description": "Nema opisa"
+      },
+      "invite": {
+        "description": "Želiš unaprijediti svoj server s Lutexom? Klikni donji gumb za jedinstveno Discord iskustvo!",
+        "add": "Dodaj odmah!"
+      },
+      "invites": {
+        "title": "Prati Lutex",
+        "fake": "Lažni pozivi",
+        "left": "Izašli pozivi",
+        "joined": "Ukupno pridruživanja",
+        "total": "[user] ima ukupno poziva na [guild]:",
+        "total1": "Ukupno poziva na [guild]:"
+      }
+    },
+    "moderation": {
+      "kick": {
+        "no_target": "Označi korisnika za izbacivanje",
+        "invalid_permissions": "Nemaš ovlasti izbaciti ovog korisnika",
+        "self_invalid_permissions": "Nemam ovlasti izbaciti ovog korisnika",
+        "kicked": "[user] je izbačen | **Razlog**: [reason]",
+        "no_reason": "Razlog nije naveden"
+      },
+      "ban": {
+        "no_target": "Označi korisnika za ban",
+        "invalid_permissions": "Nemaš ovlasti banati ovog korisnika",
+        "self_invalid_permissions": "Nemam ovlasti banati ovog korisnika",
+        "banned": "[user] je banan | **Razlog**: [reason]",
+        "no_reason": "Razlog nije naveden"
+      },
+      "unban": {
+        "no_target": "Označi korisnika za unban",
+        "invalid_permissions": "Nemaš ovlasti unbanati ovog korisnika",
+        "self_invalid_permissions": "Nemam ovlasti unbanati ovog korisnika",
+        "unbanned": "[user] je unbanan",
+        "no_reason": "Razlog nije naveden",
+        "failed": "Greška pri unbanu [user]",
+        "invalid_user": "Netočan ID korisnika"
+      },
+      "mute": {
+        "no_target": "Označi korisnika za mute",
+        "invalid_permissions": "Nemaš ovlasti mutirati ovog korisnika",
+        "self_invalid_permissions": "Nemam ovlasti mutirati ovog korisnika",
+        "muted": "[user] je mutiran | **Razlog**: [reason]",
+        "no_reason": "Razlog nije naveden",
+        "failed": "Greška pri mutiranju",
+        "self_mute": "Ne možeš mutirati samog sebe!"
+      },
+      "mute-check": {
+        "not_muted": "[user] nije mutiran",
+        "title": "Provjera Mutea",
+        "user": "Mutirao/la",
+        "time": "Preostalo vrijeme",
+        "reason": "Razlog",
+        "unlimited": "Beskonačno",
+        "unknown": "Nepoznato",
+        "type": "Tip"
+      },
+      "timeout": {
+        "no_target": "Označi korisnika za timeout",
+        "invalid_permissions": "Nemaš ovlasti timeoutati ovog korisnika",
+        "self_invalid_permissions": "Nemam ovlasti timeoutati ovog korisnika",
+        "timed_out": "[user] je timeoutan | **Razlog**: [reason]",
+        "no_reason": "Razlog nije naveden",
+        "failed": "Greška pri timeoutu",
+        "invalid_time": "Netočan format vremena",
+        "long_time": "Timeout ne smije biti duži od 28 dana"
+      },
+      "nickname": {
+        "no_target": "Označi korisnika za preimenovanje",
+        "error": "Greška pri obradi",
+        "changed": [
+          "[user] sada se zove [new]!",
+          "[user] će se sada zvati [new]!",
+          "Novi nadimak za [user]: [new]",
+          "[user] je promijenio/la nadimak u [new]",
+          "[user] je sada [new]"
+        ],
+        "reset": "Nadimak [user] je resetiran",
+        "failed": "Greška pri promjeni nadimka. Provjeri moje ovlasti i poziciju uloga.",
+        "invalid_permissions": "Ne možeš promijeniti nadimak [user]"
+      },
+      "vkick": {
+        "no_target": "Označi korisnika za izbacivanje iz voice kanala",
+        "no_vc": "[user] nije u voice kanalu",
+        "failed": "Greška pri izbacivanju. Provjeri ovlasti i poziciju uloga.",
+        "kicked": "[user] izbačen iz [channel]",
+        "invalid_permissions": "Ne možeš izbaciti [user] iz voice kanala",
+        "self_kick": "Ne možeš izbaciti samog sebe! Samo napusti kanal."
+      },
+      "voice-mute": {
+        "no_target": "Označi korisnika za mute u voiceu",
+        "no_vc": "[user] nije u voice kanalu",
+        "failed": "Greška pri mutiranju. Provjeri ovlasti i poziciju uloga.",
+        "muted": "[user] mutiran u [channel]",
+        "invalid_permissions": "Ne možeš mutirati [user] u voiceu",
+        "no_reason": "Razlog nije naveden",
+        "self_mute": "Ne možeš mutirati samog sebe!"
+      },
+      "voice-unmute": {
+        "no_target": "Označi korisnika za unmute u voiceu",
+        "no_vc": "[user] nije u voice kanalu",
+        "failed": "Greška pri unmuteu. Provjeri ovlasti i poziciju uloga.",
+        "unmuted": "[user] unmutean u [channel]",
+        "invalid_permissions": "Ne možeš unmuteati [user] u voiceu",
+        "no_reason": "Razlog nije naveden",
+        "self_unmute": "Ne možeš unmuteati samog sebe!"
+      },
+      "unmute": {
+        "no_target": "Označi korisnika za unmute",
+        "failed": "Greška pri unmuteu. Provjeri ovlasti i poziciju uloga.",
+        "unmuted": "[user] je unmutean",
+        "invalid_permissions": "Ne možeš unmuteati [user]",
+        "no_reason": "Razlog nije naveden",
+        "self_unmute": "Ne možeš unmuteati samog sebe!"
+      },
+      "untimeout": {
+        "no_target": "Označi korisnika za uklanjanje timeouta",
+        "invalid_permissions": "Nemaš ovlasti ukloniti timeout",
+        "self_invalid_permissions": "Nemam ovlasti ukloniti timeout",
+        "timed_out": "Timeout [user] uklonjen",
+        "no_reason": "Razlog nije naveden",
+        "failed": "Greška pri uklanjanju timeouta"
+      },
+      "clear": {
+        "nan": "Unesi valjan broj",
+        "clearing": "Brišem poruke...",
+        "cleared": "[number] poruka izbrisano"
+      },
+      "move": {
+        "no_target": "Označi korisnika za premještanje",
+        "wrong_type": "Odaberi valjani voice kanal",
+        "no_channel": "Odredišni kanal nije pronađen",
+        "no_vc": "[user] nije u voiceu",
+        "failed": "Greška pri premještanju [user] u [channel]. Provjeri ovlasti.",
+        "sameChannel": "[user] je već u [channel]",
+        "moved": "[user] premješten u [channel]"
+      },
+      "move_all": {
+        "wrong_type": "Nevaljani voice kanal",
+        "no_from": "Izvorni kanal nije pronađen",
+        "no_to": "Odredišni kanal nije pronađen",
+        "sameChannel": "Ne možeš premjestiti u isti kanal",
+        "moved": "Članovi premješteni u [channel]\n> Uspješno: [success]\n> Neuspješno: [fails]"
+      },
+      "role": {
+        "no_target": "Označi korisnika",
+        "highest": "Ne možeš dodati ulogu višu od svojih",
+        "failed": "Greška pri promjeni uloga. Provjeri ovlasti.",
+        "added": "Uloga [role] dodana [user]",
+        "removed": "Uloga [role] uklonjena od [user]",
+        "no_role": "Odaberi uloge za dodjelu"
+      },
+      "points_set": {
+        "no_target": "Označi člana",
+        "invalid_points": "Nevaljana vrijednost bodova",
+        "set": "Bodovi [user] postavljeni na [points]"
+      },
+      "points": {
+        "info": "[user] ima [points] bodova!",
+        "title": "Stranica",
+        "member": "Član",
+        "no_points": "Nema bodova na [guild]",
+        "points": "Bodovi",
+        "failed": "Greška pri dohvaćanju bodova",
+        "nan": "Nevaljan broj stranice"
+      },
+      "points_inc": {
+        "no_target": "Označi člana",
+        "invalid_points": "Nevaljana vrijednost bodova",
+        "set": "Bodovi [user] povećani za [points]"
+      },
+      "points_dec": {
+        "no_target": "Označi člana",
+        "invalid_points": "Nevaljana vrijednost bodova",
+        "set": "Bodovi [user] smanjeni za [points]"
+      },
+      "points_reset": {
+        "reset": "Bodovi [user] resetirani",
+        "title": "Upozorenje!",
+        "description": "Ovo će TRAJNO resetirati SVE bodove. Potvrdi:",
+        "cancel": "Odustani",
+        "confirm": "Potvrdi",
+        "not_same": "Nisi ti pokrenuo/la ovu naredbu",
+        "global_reset": "[count] članova resetirano"
+      },
+      "lock": {
+        "failed": "Greška pri zaključavanju [role] u [channel]. Provjeri ovlasti.",
+        "success": "[role] zaključan u [channel]"
+      },
+      "unlock": {
+        "failed": "Greška pri otključavanju [role] u [channel]. Provjeri ovlasti.",
+        "success": "[role] otključan u [channel]"
+      },
+      "hide": {
+        "failed": "Greška pri skrivanju [channel] od [role]. Provjeri ovlasti.",
+        "success": "[channel] skriven od [role]"
+      },
+      "show": {
+        "failed": "Greška pri prikazivanju [channel] za [role]. Provjeri ovlasti.",
+        "success": "[channel] vidljiv za [role]"
+      },
+      "slowmode": {
+        "reset": "Slowmode isključen",
+        "failed": "Greška pri postavljanju slowmodea. Provjeri ovlasti.",
+        "set": "Slowmode postavljen na [time]"
+      },
+      "warn": {
+        "no_target": "Označi korisnika",
+        "no_reason": "Navedi razlog",
+        "title": "Dobio/la si upozorenje!",
+        "by": "Od",
+        "date": "Datum",
+        "reason": "Razlog",
+        "content": "Bok [user], dobio/la si upozorenje!",
+        "warned": "[user] upozoren!",
+        "invalid_permissions": "Ne možeš upozoriti [user]",
+        "reason_too_long": "Razlog predugačak",
+        "self_warn": "Ne možeš upozoriti samog sebe",
+        "bots": "Ne možeš upozoriti botove"
+      },
+      "warn-remove": {
+        "removed": "[number] upozorenja uklonjeno"
+      },
+      "warnings": {
+        "nan": "Nevaljan broj stranice",
+        "no_warnings": "Nema upozorenja na [guild]",
+        "no_warnings_user": "[user] nema upozorenja",
+        "title": "Upozorenja",
+        "by": "Od",
+        "to": "Korisnik",
+        "no_target": "Nevaljan korisnik",
+        "not_same_user": "Nisi ti izdao/la ovu naredbu"
+      },
+      "roles": {
+        "title": "Stranica",
+        "members": "Članovi"
+      }
+    },
+    "leveling": {
+      "rank": {
+        "totalxp": "Ukupno XP-a",
+        "rank": "Rang",
+        "error": "Greška pri dohvaćanju ranga",
+        "nobots": "Botovi nemaju javne profile"
+      },
+      "top": {
+        "title": "Ljestvica",
+        "text": "Tekst XP",
+        "voice": "Glasovni XP",
+        "xp": "XP",
+        "no_record": "Nema podataka o XP-u"
+      },
+      "xp_add": {
+        "no_target": "Označi člana",
+        "invalid_type": "Odaberi tip: [types]",
+        "invalid_xp": "Nevaljan iznos XP-a",
+        "added": "+[xp] XP dodano [member]"
+      },
+      "xp_remove": {
+        "no_target": "Označi člana",
+        "invalid_type": "Odaberi tip: [types]",
+        "invalid_xp": "Nevaljan iznos XP-a",
+        "added": "-[xp] XP uklonjeno od [member]"
+      },
+      "xp_set": {
+        "no_target": "Označi člana",
+        "invalid_type": "Odaberi tip: [types]",
+        "invalid_xp": "Nevaljan iznos XP-a",
+        "added": "XP [member] postavljen na [xp]"
+      },
+      "xp_reset": {
+        "reseted": "XP [member] resetiran",
+        "title": "Upozorenje!",
+        "description": "Ovo će TRAJNO resetirati SAV XP. Potvrdi:",
+        "reset": "Resetiraj",
+        "invalid_type": "Odaberi tip: [types]",
+        "reset_server": "[count] članova resetirano",
+        "not_allowed": "Radnja nije dopuštena"
+      }
+    }
+  },
+  "audit-logs": {
+    "title": "Revizijski zapisi",
+    "global": {
+      "changes": "Promjene",
+      "old": "Stara vrijednost",
+      "new": "Nova vrijednost",
+      "channel": {
+        "name": "Ime kanala",
+        "id": "ID kanala",
+        "parent": "Kategorija",
+        "parentId": "ID kategorije",
+        "unknown": "Nepoznato",
+        "perms": {
+          "title": "Dozvole",
+          "desc": "Ukupne dozvole",
+          "allow": "Dozvoljeno",
+          "deny": "Odbijeno"
+        },
+        "type": "Tip kanala",
+        "types": {
+          "0": "Tekst",
+          "1": "DM",
+          "2": "Glas",
+          "3": "Grupni DM",
+          "4": "Kategorija",
+          "5": "Najava",
+          "10": "Najavni thread",
+          "11": "Javni thread",
+          "12": "Privatni thread",
+          "13": "Stage",
+          "14": "Direktorij",
+          "15": "Forum",
+          "16": "Mediji"
+        }
+      },
+      "perms": {
+        "no-data": "Nema podataka",
+        "changed-for": "Cilj",
+        "tg-channel": "Kanal",
+        "allowed": "Dozvoljeno",
+        "old-perms": "Prethodne dozvole",
+        "new-perms": "Nove dozvole",
+        "deny": "Odbijeno",
+        "allow": "Dozvoljeno"
+      }
+    },
+    "list": {
+      "guild_update": {
+        "title": "Server ažuriran",
+        "description": "Postavke servera promijenjene"
+      },
+      "channel_create": {
+        "title": "Kanal stvoren",
+        "description": "Novi kanal stvoren"
+      },
+      "channel_update": {
+        "title": "Kanal ažuriran",
+        "description": "Postavke kanala promijenjene"
+      },
+      "channel_delete": {
+        "title": "Kanal obrisan",
+        "description": "Kanal uklonjen"
+      },
+      "channel_overwrite_create": {
+        "title": "Dozvola dodana",
+        "description": "Dozvola kanala stvorena"
+      },
+      "channel_overwrite_update": {
+        "title": "Dozvola ažurirana",
+        "description": "Dozvola kanala promijenjena"
+      },
+      "channel_overwrite_delete": {
+        "title": "Dozvola uklonjena",
+        "description": "Dozvola kanala obrisana"
+      },
+      "member_kick": {
+        "title": "Član izbačen",
+        "description": "Član uklonjen s servera"
+      },
+      "member_join": {
+        "title": "Član se pridružio",
+        "description": "Novi član pridružen"
+      },
+      "member_leave": {
+        "title": "Član napustio",
+        "description": "Član napustio server"
+      },
+      "member_prune": {
+        "title": "Članovi uklonjeni",
+        "description": "Neaktivni članovi uklonjeni"
+      },
+      "member_ban_add": {
+        "title": "Član banan",
+        "description": "Član banan"
+      },
+      "member_ban_remove": {
+        "title": "Član unbanan",
+        "description": "Ban uklonjen"
+      },
+      "member_update": {
+        "title": "Član ažuriran",
+        "description": "Detalji člana promijenjeni"
+      },
+      "member_role_update": {
+        "title": "Uloge ažurirane",
+        "description": "Uloge člana promijenjene"
+      },
+      "member_move": {
+        "title": "Član premješten",
+        "description": "Premješten između voice kanala"
+      },
+      "member_vc_join": {
+        "title": "Ulazak u voice",
+        "description": "Pridružio se voice kanalu"
+      },
+      "member_vc_leave": {
+        "title": "Izlazak iz voicea",
+        "description": "Napustio voice kanal"
+      },
+      "bot_add": {
+        "title": "Bot dodan",
+        "description": "Novi bot dodan na server"
+      },
+      "role_create": {
+        "title": "Uloga stvorena",
+        "description": "Nova uloga stvorena"
+      },
+      "role_update": {
+        "title": "Uloga ažurirana",
+        "description": "Postavke uloge promijenjene"
+      },
+      "role_delete": {
+        "title": "Uloga obrisana",
+        "description": "Uloga uklonjena"
+      },
+      "invite_create": {
+        "title": "Poziv stvoren",
+        "description": "Novi poziv generiran"
+      },
+      "invite_update": {
+        "title": "Poziv ažuriran",
+        "description": "Postavke poziva promijenjene"
+      },
+      "invite_delete": {
+        "title": "Poziv obrisan",
+        "description": "Poziv uklonjen"
+      },
+      "webhook_create": {
+        "title": "Webhook stvoren",
+        "description": "Novi webhook dodan"
+      },
+      "webhook_update": {
+        "title": "Webhook ažuriran",
+        "description": "Postavke webhooka promijenjene"
+      },
+      "webhook_delete": {
+        "title": "Webhook obrisan",
+        "description": "Webhook uklonjen"
+      },
+      "emoji_create": {
+        "title": "Emoji dodan",
+        "description": "Novi emoji stvoren"
+      },
+      "emoji_update": {
+        "title": "Emoji ažuriran",
+        "description": "Emoji promijenjen"
+      },
+      "emoji_delete": {
+        "title": "Emoji obrisan",
+        "description": "Emoji uklonjen"
+      },
+      "message_delete": {
+        "title": "Poruka obrisana",
+        "description": "Poruka uklonjena"
+      },
+      "message_bulk_delete": {
+        "title": "Masovno brisanje",
+        "description": "Više poruka obrisano"
+      },
+      "message_pin": {
+        "title": "Poruka prikvačena",
+        "description": "Poruka prikvačena"
+      },
+      "message_unpin": {
+        "title": "Poruka otkvačena",
+        "description": "Prikvačena poruka uklonjena"
+      },
+      "sticker_create": {
+        "title": "Sticker dodan",
+        "description": "Novi sticker stvoren"
+      },
+      "sticker_update": {
+        "title": "Sticker ažuriran",
+        "description": "Sticker promijenjen"
+      },
+      "sticker_delete": {
+        "title": "Sticker obrisan",
+        "description": "Sticker uklonjen"
+      },
+      "thread_create": {
+        "title": "Thread stvoren",
+        "description": "Novi thread započet"
+      },
+      "thread_update": {
+        "title": "Thread ažuriran",
+        "description": "Postavke threada promijenjene"
+      },
+      "thread_delete": {
+        "title": "Thread obrisan",
+        "description": "Thread uklonjen"
+      }
+    },
+    "actions": {
+      "member_kick": {
+        "user": "Korisnik",
+        "globalName": "Globalno ime",
+        "id": "ID korisnika",
+        "creationDate": "Račun stvoren",
+        "reason": "Razlog",
+        "joinedDate": "Pridružio se serveru"
+      },
+      "member_join": {
+        "member": "Član",
+        "created_date": "Datum pridruživanja Discordu",
+        "display": "Prikazano ime",
+        "count": "Broj člana"
+      },
+      "member_leave": {
+        "member": "Član",
+        "created_date": "Datum pridruživanja Discordu",
+        "joined_date": "Datum pridruživanja serveru",
+        "display": "Prikazano ime",
+        "count": "Ukupno članova"
+      },
+      "member_prune": {
+        "removed": "Korisnika uklonjeno",
+        "days": "Prag dana"
+      },
+      "member_update": {
+        "target": "Ažurirani član"
+      },
+      "member_roles_update": {
+        "user_updated": "Član",
+        "added_roles": "Dodane uloge",
+        "removed_roles": "Uklonjene uloge"
+      },
+      "member_vc_join": {
+        "joined_channel": "Kanal",
+        "user": "Korisnik"
+      },
+      "member_vc_leave": {
+        "left_channel": "Kanal",
+        "user": "Korisnik"
+      },
+      "member_vc_move": {
+        "oldChannel": "Od",
+        "newChannel": "Do",
+        "user": "Korisnik"
+      },
+      "bot_add": {
+        "bot": "Bot",
+        "added_by": "Dodao/la"
+      },
+      "role_create": {
+        "role": "Uloga",
+        "name": "Ime",
+        "id": "ID",
+        "color": "Boja",
+        "permissions": "Dozvole"
+      },
+      "invite_create": {
+        "code": "Kod",
+        "channel": "Kanal",
+        "maxAge": "Istek",
+        "maxUses": "Maksimalno korištenja",
+        "temporary": "Privremeno",
+        "inviter": "Kreator"
+      },
+      "webhook_create": {
+        "id": "ID",
+        "channel": "Kanal",
+        "name": "Ime"
+      },
+      "emoji_create": {
+        "emoji": "Emoji",
+        "id": "ID",
+        "name": "Ime"
+      },
+      "message_delete": {
+        "content": "Sadržaj",
+        "noembeds": "Embedovi",
+        "noattach": "Prilozi",
+        "channel": "Kanal"
+      },
+      "message_bulk_delete": {
+        "channel": "Kanal",
+        "number": "Poruka obrisano"
+      },
+      "message_pin": {
+        "message": "Poruka",
+        "channel": "Kanal",
+        "by": "Autor",
+        "link": "Link"
+      },
+      "sticker_create": {
+        "name": "Ime",
+        "id": "ID",
+        "description": "Opis"
+      },
+      "thread_create": {
+        "name": "Ime",
+        "parent": "Roditeljski kanal",
+        "id": "ID"
+      }
+    }
+  },
+  "anti-raid": {
+    "message": {
+      "channel-locked": "Kanal zaključan zbog rajd aktivnosti",
+      "channel-locked-duration": "Otključava se za [duration]",
+      "channel-unlocked": "Kanal otključan"
+    }
+  },
+  "leveling": {
+    "minutes": "minuta",
+    "from": "Od"
+  },
+  "automod": {
+    "badwords": {
+      "not_allowed": "Zabranjeni izrazi",
+      "warn": "Neodgovarajući jezik"
+    },
+    "spam": {
+      "new_cooldown": "Cooldown kanala postavljen na: ",
+      "seconds": "sekundi"
+    },
+    "dupli_text": {
+      "warn": "Dupli tekst"
+    },
+    "dupli_message": {
+      "warn": "Dupla poruka"
+    },
+    "spammed_caps": {
+      "warn": "Previše velikih slova"
+    },
+    "spammed_emoji": {
+      "warn": "Previše emojija"
+    },
+    "mass_mention": {
+      "warn": "Masovno spominjanje"
+    },
+    "long_messages": {
+      "warn": "Duga poruka"
+    },
+    "links": {
+      "warn": "Objavljeni linkovi"
+    },
+    "invites": {
+      "warn": "Objavljeni pozivi"
+    }
+  },
+  "protection": {
+    "global": {
+      "usage": {
+        "still": "[user] iskoristio/la [limit] od [type] limita ([usage] preostalo)",
+        "exceeded": "[user] premašio/la [type] limit",
+        "recovered": "Radnja poništena",
+        "punished": "[user] kažnjen/a"
+      },
+      "noTime": "Nema postavljenog vremenskog limita"
+    },
+    "ban": {
+      "reason": "Limit banova premašen"
+    },
+    "kick": {
+      "reason": "Limit izbacivanja premašen"
+    },
+    "role_create": {
+      "reason": "Limit stvaranja uloga"
+    },
+    "role_update": {
+      "reason": "Limit ažuriranja uloga"
+    },
+    "role_delete": {
+      "reason": "Limit brisanja uloga"
+    },
+    "dangerous_role": {
+      "reason": "Limit opasnih uloga"
+    },
+    "channel_delete": {
+      "reason": "Limit brisanja kanala"
+    },
+    "channel_create": {
+      "reason": "Limit stvaranja kanala"
+    },
+    "channel_update": {
+      "reason": "Limit ažuriranja kanala"
+    },
+    "guild_name": {
+      "reason": "Limit promjena imena servera"
+    },
+    "guild_icon": {
+      "reason": "Limit promjena ikone servera"
+    },
+    "member_prune": {
+      "reason": "Limit uklanjanja članova"
+    },
+    "vanity": {
+      "reason": "Limit promjena vanity URL-a"
+    },
+    "emoji_delete": {
+      "reason": "Limit brisanja emojija"
+    },
+    "emoji_create": {
+      "reason": "Limit stvaranja emojija"
+    },
+    "emoji_update": {
+      "reason": "Limit ažuriranja emojija"
+    },
+    "invite_delete": {
+      "reason": "Limit stvaranja poziva"
+    },
+    "bot_add": {
+      "reason": "Limit dodavanja botova"
+    },
+    "member_dangerous": {
+      "reason": "Dodjela opasnih uloga"
+    },
+    "message_pin": {
+      "reason": "Limit prikvačivanja poruka"
+    },
+    "message_unpin": {
+      "reason": "Limit otkvačivanja poruka"
+    }
+  }
+}

@@ -1,0 +1,2221 @@
+{
+    "metadata": {
+        "main": {
+            "title": "Lutex | Discord Bot",
+            "description": "Transform your Discord server with Lutex – the ultimate all-in-one bot that streamlines server management, boosts engagement, and secures your community. Experience advanced moderation, anti-raid protection, automated giveaways, and efficient ticket management, all designed to enhance your server’s performance and user interaction."
+        },
+        "dashboard": {
+            "settings": {
+                "title": "Dashboard | Settings",
+                "description": "Effortlessly configure your server settings using Lutex's intuitive dashboard. Adjust languages, prefixes, and plugin options to tailor your Discord experience."
+            },
+            "commands": {
+                "title": "Dashboard | Commands",
+                "description": "Optimize your server operations by customizing every Lutex command. Enable or disable commands and set role-based permissions to ensure smooth functionality."
+            },
+            "dashboard-perms": {
+                "title": "Dashboard | Dashboard Permissions",
+                "description": "Manage access to your server dashboard with precision. Set custom permissions to maintain security and streamline your administrative workflow."
+            },
+            "welcomer": {
+                "title": "Dashboard | Welcomer",
+                "description": "Make a stellar first impression with personalized welcome and goodbye messages. Enhance your server's ambiance by greeting new members professionally."
+            },
+            "autoroles": {
+                "title": "Dashboard | Auto Roles",
+                "description": "Simplify community management by automating role assignments for members, bots, and specific invites. Ensure a seamless onboarding process and organized server structure."
+            },
+            "logs": {
+                "title": "Dashboard | Audit Log",
+                "description": "Keep your community secure with comprehensive audit logs. Track every server activity in detail and stay informed with real-time updates."
+            },
+            "responder": {
+                "title": "Dashboard | Auto Responder",
+                "description": "Enhance user engagement with automated responses to common queries. Set up dynamic replies to improve support and streamline communication."
+            },
+            "embeds": {
+                "title": "Dashboard | Embed Messages",
+                "description": "Create visually striking embed messages tailored to your server’s identity. Customize layouts, colors, and content for a unique and engaging presentation."
+            },
+            "protection": {
+                "title": "Dashboard | Protection",
+                "description": "Protect your Discord community with Lutex's advanced automated security features. Enjoy robust defenses against threats while maintaining a friendly environment."
+            },
+            "anti-raid": {
+                "title": "Dashboard | Anti Raid",
+                "description": "Defend your server from spam, raids, and malicious attacks with cutting-edge anti-raid tools. Keep your community safe with proactive protection measures."
+            },
+            "leveling": {
+                "title": "Dashboard | Leveling",
+                "description": "Boost engagement with a fully customizable leveling system. Set unique XP rates, assign reward roles, and celebrate member achievements to foster a lively community."
+            },
+            "automod": {
+                "title": "Dashboard | Automod",
+                "description": "Streamline moderation with intelligent automated tools. Enforce rules effortlessly and maintain a harmonious environment with Lutex's smart automod settings."
+            }
+        }
+    },
+    "global": {
+        "popular": "Popular",
+        "most_popular": "Most Popular",
+        "components": {
+            "mentionSelector": {
+                "removeItem": "Remove {name}",
+                "searchOptions": "Search",
+                "noOptions": "No results found."
+            },
+            "themes_selector": {
+                "themes": {
+                    "dark": "Dark",
+                    "light": "White"
+                }
+            },
+            "color_picker": {
+                "choose": "Choose color",
+                "hex": "Hex color",
+                "invalid": "Enter a six-digit hex color, such as #4285F4.",
+                "apply": "Apply"
+            },
+            "unsaved_content": {
+                "title": "Unsaved Changes",
+                "buttons": {
+                    "save": "Save",
+                    "cancel": "Cancel"
+                }
+            },
+            "dropdown": {
+                "title": "Select Items",
+                "no_items": "No items found",
+                "searchHolder": "Search"
+            },
+            "channelsDropdown": {
+                "channel_404": "deleted_channel",
+                "select_channel": "Select Channel",
+                "no_channels": "No channels found"
+            },
+            "rolesDropdown": {
+                "select_roles": "Select Roles",
+                "roles_404": "unknown_role",
+                "no_roles": "No roles found"
+            },
+            "embed": {
+                "author": {
+                    "placeholder": "Author Name"
+                },
+                "title": {
+                    "placeholder": "Embed Title"
+                },
+                "description": {
+                    "placeholder": "Embed Description"
+                },
+                "fields": {
+                    "button": "Add New Field",
+                    "title": {
+                        "placeholder": "Field title"
+                    },
+                    "value": {
+                        "placeholder": "Field value"
+                    }
+                },
+                "footer": {
+                    "placeholder": "Footer"
+                },
+                "content": {
+                    "placeholder": "Embed Content"
+                }
+            },
+            "403": {
+                "title": "Access Denied",
+                "description": "You are not authorized to view this page.",
+                "footer": "If you believe this is an error, please contact support.",
+                "button": {
+                    "back": "Back",
+                    "support": "Contact Support"
+                }
+            },
+            "401": {
+                "title": "Unauthorized Access",
+                "description": "Sorry, you don't have permission to access this page. Please log in or contact support for assistance.",
+                "button": {
+                    "back": "Back",
+                    "support": "Contact Support",
+                    "login": "Login"
+                }
+            },
+            "404": {
+                "title": "Page Not Found",
+                "description": "The page you are looking for does not exist.",
+                "footer": "If you believe this is an error, please contact support.",
+                "button": {
+                    "back": "Back",
+                    "support": "Contact Support"
+                }
+            }
+        }
+    },
+    "navbar_component": {
+        "buttons": {
+            "back": "Back",
+            "logout": "Logout"
+        }
+    },
+    "sidebar_component": {
+        "channels_label": {
+            "overview": "Overview",
+            "setup": "Server Configurations",
+            "dashperms": "Dashboard Permissions",
+            "commands": "Server Commands",
+            "system": "System Management",
+            "welcomerandgoodbye": "Welcomer & Goodbye",
+            "autoroles": "Auto Roles",
+            "audit-logs": "Audit Logs",
+            "auto-responder": "Auto Responder",
+            "automod": "Auto-Moderation",
+            "embeds": "Embed Messages",
+            "leveling": "Leveling",
+            "protection": "Protection",
+            "anti-raid": "Anti Raid",
+            "ticket": "Ticket Management",
+            "ticketpanels": "Panels",
+            "tickets": "Active Tickets",
+            "ticketstats": "Statistics",
+            "giveaway": "Giveaway Management",
+            "giveawaysettings": "Settings",
+            "giveaways": "Giveaways",
+            "giveawaytemplates": "Templates",
+            "giveawaystats": "Statistics"
+        },
+        "extended": {
+            "soon": "Soon",
+            "maintenance": "Maintenance",
+            "new": "New"
+        }
+    },
+    "guildSelector": {
+        "account": "Account",
+        "back": "Back",
+        "servers": "servers",
+        "browseServers": "Browse servers",
+        "serverSettings": "Server settings",
+        "language": "Language",
+        "theme": "Appearance",
+        "logout": "Sign out",
+        "enabled": "Enabled",
+        "disabled": "Disabled",
+        "dashboard": "Dashboard",
+        "title": "Manage your Discord servers",
+        "description": "Choose a server to open its Lutex dashboard and manage its settings.",
+        "installed": "Lutex added",
+        "notInstalled": "Not added",
+        "members": "members",
+        "manage": "Manage server",
+        "addBot": "Add Lutex",
+        "signedIn": "Signed in",
+        "signInTitle": "Sign in to continue",
+        "signInDescription": "Sign in with Discord to see the servers you can manage.",
+        "signIn": "Continue with Discord",
+        "yourServers": "Your servers",
+        "installedCount": "with Lutex",
+        "search": "Search servers",
+        "refresh": "Refresh servers",
+        "loadError": "We could not load your servers. Try refreshing the list.",
+        "emptyTitle": "No servers found",
+        "emptySearch": "Try another search term.",
+        "emptyDescription": "Lutex could not find any servers you can manage."
+    },
+    "guildsDropdown": {
+        "search": "Search servers",
+        "current_server": "Current server",
+        "choose_server": "Choose a server to continue",
+        "your_servers": "Your servers",
+        "no_results": "No matching servers",
+        "no_other_servers": "No other servers available",
+        "select_server": "Select Server",
+        "profile_overview": "Profile Preview",
+        "members": "Members",
+        "no-guilds": "No guilds found. Please try refreshing or signing in again."
+    },
+    "dashboard": {
+        "settingsPage": {
+            "loadError": "Could not load server settings. Please try again.",
+            "retry": "Try again",
+            "toast_messages": {
+                "success": {
+                    "title": "Success",
+                    "message": "Settings have been updated successfully."
+                },
+                "failed": {
+                    "internal": {
+                        "title": "Failed",
+                        "message": "Internal server error."
+                    },
+                    "bad_request": {
+                        "title": "Request Error",
+                        "message": "Invalid request. Please refresh the page."
+                    }
+                }
+            },
+            "mainSettings": {
+                "prefix_description": "The characters used before a text command.",
+                "language_description": "Choose the language used by the bot in this server.",
+                "title": "Main Settings",
+                "prefix_title": "Server Prefix",
+                "language_title": "Server Language",
+                "prefix_holder": "Enter Prefix"
+            },
+            "plugins": {
+                "heading": "Plugins",
+                "search": "Search plugins",
+                "filterLabel": "Filter plugins by status",
+                "filterAll": "All",
+                "filterOn": "On",
+                "filterOff": "Off",
+                "noResults": "No plugins match your search or filter.",
+                "systemPlugins": {
+                    "title": "System Plugins",
+                    "description": "A comprehensive set of plugins designed to streamline server management and enhance functionality.",
+                    "welcomer": {
+                        "title": "Welcomer",
+                        "description": "Welcome new members automatically."
+                    },
+                    "autoroles": {
+                        "title": "Auto Roles",
+                        "description": "Assign roles when members join."
+                    },
+                    "selfroles": {
+                        "title": "Self Roles",
+                        "description": "Let members choose their roles."
+                    },
+                    "auditlogs": {
+                        "title": "Audit Logs",
+                        "description": "Record server activity."
+                    },
+                    "responder": {
+                        "title": "Auto Responder",
+                        "description": "Reply to matching messages."
+                    },
+                    "protection": {
+                        "title": "Protection",
+                        "description": "Protect your server from abuse."
+                    },
+                    "antiraid": {
+                        "title": "Anti-Raid",
+                        "description": "Detect and stop raids."
+                    },
+                    "leveling": {
+                        "title": "Leveling",
+                        "description": "Reward activity with levels."
+                    },
+                    "automod": {
+                        "title": "Auto Moderation",
+                        "description": "Filter content and enforce rules."
+                    }
+                },
+                "ticketsPlugins": {
+                    "title": "Tickets Plugins",
+                    "description": "Tools for creating and managing support tickets.",
+                    "tickets": {
+                        "title": "Tickets",
+                        "description": "Manage member support requests."
+                    }
+                },
+                "giveawaysPlugins": {
+                    "title": "Giveaways Plugins",
+                    "description": "Features for hosting and managing giveaways.",
+                    "giveaways": {
+                        "title": "Giveaways",
+                        "description": "Run giveaways and pick winners."
+                    }
+                },
+                "invitesPlugins": {
+                    "title": "Invites Plugins",
+                    "description": "Track and manage server invitations.",
+                    "trackinvites": {
+                        "title": "Invite Tracker",
+                        "description": "Track server invitations."
+                    }
+                },
+                "integerationsPlugins": {
+                    "title": "Integrations Plugins",
+                    "description": "Connect your server with popular platforms.",
+                    "youtube": {
+                        "title": "YouTube Integration",
+                        "description": "Share new videos and live streams."
+                    },
+                    "twitch": {
+                        "title": "Twitch Integration",
+                        "description": "Announce live streams."
+                    },
+                    "instagram": {
+                        "title": "Instagram Integration",
+                        "description": "Share Instagram updates."
+                    },
+                    "redit": {
+                        "title": "Reddit Integration",
+                        "description": "Share subreddit updates."
+                    },
+                    "x": {
+                        "title": "Twitter Integration",
+                        "description": "Share posts and activity."
+                    },
+                    "facebook": {
+                        "title": "Facebook Integration",
+                        "description": "Share Facebook page updates."
+                    }
+                },
+                "gamesPlugins": {
+                    "title": "Games Plugins",
+                    "description": "Engaging games to entertain your community.",
+                    "games": {
+                        "title": "Games",
+                        "description": "Add interactive games."
+                    }
+                }
+            }
+        },
+        "commandsPage": {
+            "directoryTitle": "Commands",
+            "directoryDescription": "Choose which commands are available and configure where they can be used.",
+            "settings": "Settings",
+            "decreaseTime": "Decrease time for {setting}",
+            "increaseTime": "Increase time for {setting}",
+            "timeFor": "Time in seconds for {setting}",
+            "shortcutDescription": "Add alternative names for this command.",
+            "shortcutPlaceholder": "Enter a shortcut",
+            "addShortcut": "Add",
+            "removeItem": "Remove {name}",
+            "channels": "Channels",
+            "roles": "Roles",
+            "selectChannels": "Select channels",
+            "selectRoles": "Select roles",
+            "searchOptions": "Search",
+            "noOptions": "No results found.",
+            "categoryLabel": "Command categories",
+            "empty": "No commands are available for this server.",
+            "noResults": "No commands match your search.",
+            "configure": "Configure command",
+            "loadError": "Could not load commands. Please try again.",
+            "retry": "Try again",
+            "categories": {
+                "all": "All",
+                "general": "General",
+                "moderation": "Moderation",
+                "fun": "Fun",
+                "tickets": "Tickets",
+                "leveling": "Leveling"
+            },
+            "searchTitle": "Search for a command",
+            "alias": "Command Shortcut",
+            "toast": {
+                "failed": {
+                    "shortcutlength": {
+                        "title": "Failed",
+                        "message": "Shortcut length cannot exceed 3x the command length."
+                    },
+                    "command_404": {
+                        "title": "Not Found",
+                        "message": "Command not found."
+                    },
+                    "duplicated_shortcut": {
+                        "title": "Duplicate",
+                        "message": "Shortcuts must be unique."
+                    },
+                    "max_shortcuts": {
+                        "title": "Max Reached",
+                        "message": "Maximum 20 shortcuts per command."
+                    },
+                    "max_channels": {
+                        "title": "Max Reached",
+                        "message": "Maximum 50 channels allowed."
+                    },
+                    "max_roles": {
+                        "title": "Max Reached",
+                        "message": "Maximum 50 roles allowed."
+                    }
+                },
+                "success": {
+                    "shortcut_removed": {
+                        "title": "Success",
+                        "message": "Shortcut removed."
+                    },
+                    "shortcut_added": {
+                        "title": "Success",
+                        "message": "Shortcut added."
+                    }
+                }
+            },
+            "toggles": {
+                "channels": {
+                    "enabled": "Enable in all channels except",
+                    "disabled": "Disable in all channels except"
+                },
+                "roles": {
+                    "enabled": "Enable for all roles except",
+                    "disabled": "Disable for all roles except"
+                }
+            },
+            "options": {
+                "auto_delete": {
+                    "title": "Command Deletion (Prefix Only)",
+                    "description": "Auto-delete the command invocation message."
+                },
+                "response_delete": {
+                    "title": "Response Deletion",
+                    "description": "Auto-delete the bot's reply after a set time."
+                },
+                "delete_time": {
+                    "placeholder": "Enter time (max 60 seconds)",
+                    "seconds": "Seconds",
+                    "warning": "Time must be less than 1 minute."
+                }
+            },
+            "toast_saving": {
+                "success": {
+                    "updated": {
+                        "title": "Success",
+                        "message": "Commands updated successfully."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "Error",
+                        "message": "An unknown error occurred."
+                    },
+                    "roles_channels": {
+                        "title": "Limit Exceeded",
+                        "message": "Roles/channels cannot exceed 50."
+                    },
+                    "shortcuts_length": {
+                        "title": "Limit Exceeded",
+                        "message": "Shortcut length exceeds limit."
+                    },
+                    "duplicate_shortcut": {
+                        "title": "Duplicate",
+                        "message": "Shortcut already exists."
+                    },
+                    "shortcut_string_length": {
+                        "title": "Invalid Length",
+                        "message": "Shortcut exceeds command name length."
+                    },
+                    "deletion_time_range": {
+                        "title": "Invalid Time",
+                        "message": "Deletion time must be 1-60 seconds."
+                    },
+                    "unknown_cmd": {
+                        "title": "Unknown Command",
+                        "message": "Command not found. Please refresh."
+                    }
+                }
+            }
+        },
+        "dashboard-permissions": {
+            "accessExplanation": "Choose role overrides for each page. Without a matching role, Discord administrators have full access and other members have no access. The server owner always has full access.",
+            "accessPrecedence": "If a member has multiple matching roles, Block takes priority, followed by Full Access, then Read.",
+            "noResults": "No pages match your search.",
+            "noPages": "No configurable pages are available.",
+            "roleCount": "{count, plural, one {# role override} other {# role overrides}}",
+            "defaultAccess": "Default access",
+            "noRoles": "No role overrides. Default access applies.",
+            "rolePermission": "Permission for {role}",
+            "removeRole": "Remove {role}",
+            "addRoleDescription": "Choose a role and access level for {page}.",
+            "roleAlreadyAdded": "This role already has an override on this page. Change it in the list.",
+            "loadError": "Could not load dashboard permissions. Please try again.",
+            "retry": "Try again",
+            "title": "Pages List",
+            "search": {
+                "placeholder": "Search for a page"
+            },
+            "tabel": {
+                "roles": "Roles",
+                "permissions": "Permissions"
+            },
+            "buttons": {
+                "cancel": "Cancel",
+                "save": "Add Role",
+                "add_role": "Add Role"
+            },
+            "add_role": {
+                "role": "Select a role",
+                "permission": "Select Permissions"
+            },
+            "permissions_options": {
+                "block": {
+                    "title": "Block",
+                    "description": "Block role from accessing this page."
+                },
+                "read_only": {
+                    "title": "Read",
+                    "description": "Allow viewing without editing."
+                },
+                "full_access": {
+                    "title": "Full Access",
+                    "description": "Grant full control of the page."
+                }
+            },
+            "toast_saving": {
+                "success": {
+                    "updated": {
+                        "title": "Success",
+                        "message": "Dashboard permissions updated successfully."
+                    }
+                },
+                "failed": {
+                    "wrong_page": {
+                        "title": "Unknown Page",
+                        "message": "Page not found. Please refresh."
+                    },
+                    "unknown": {
+                        "title": "Error",
+                        "message": "An unknown error occurred. Please report."
+                    }
+                }
+            }
+        },
+        "auto-roles": {
+            "loadError": "Could not load auto roles. Please try again.",
+            "retry": "Try again",
+            "main-roles": {
+                "description": "Choose the roles assigned when members or bots join.",
+                "toast": {
+                    "failed": {
+                        "max_roles": {
+                            "title": "Max Reached",
+                            "description": "Maximum 50 roles allowed."
+                        }
+                    }
+                },
+                "title": "Main Roles",
+                "members": {
+                    "title": "Member Roles",
+                    "description": "Roles assigned to new members."
+                },
+                "bots": {
+                    "title": "Bot Roles",
+                    "description": "Roles assigned to new bots."
+                }
+            },
+            "custom-roles": {
+                "selectAll": "Select all",
+                "selectInvite": "Select {name}",
+                "editInvite": "Edit {name}",
+                "deleteInvite": "Delete {name}",
+                "deleteSelected": "Delete selected ({count})",
+                "roleCount": "{count, plural, one {# role} other {# roles}}",
+                "title": "Custom Invite Roles",
+                "desc": "Automatically assign roles to members who joined via specific invites.",
+                "add-role": "Add Invite",
+                "no-custom-roles": "No custom invites found.",
+                "drop-down": {
+                    "title": "Actions",
+                    "copyId": "Copy Code",
+                    "delete": "Delete",
+                    "edit": "View"
+                },
+                "columns": {
+                    "title": "Title",
+                    "code": "Code"
+                },
+                "add-invite": {
+                    "editTitle": "Edit invite roles",
+                    "description": "Choose the invite and the roles assigned when someone joins with it.",
+                    "title": "Add Custom Invite",
+                    "add-role": "Add Invite",
+                    "what-for": "Invite purpose",
+                    "what-for-holder": "For friends",
+                    "invite-code": "Invite Code",
+                    "invite-code-holder": "yawXm42XEX",
+                    "roles-to-add": "Roles to add",
+                    "max-reached": "Maximum roles reached.",
+                    "cancel": "Cancel",
+                    "save": "Save"
+                },
+                "toast": {
+                    "success": {
+                        "copy": {
+                            "desc": "Text copied successfully."
+                        }
+                    }
+                },
+                "not-found": {
+                    "title": "Take Control: Create Custom Invite Roles & Empower Your Community!",
+                    "firstFeature": "Organize roles based on inviters for a structured server.",
+                    "secondFeature": "Welcome new members with personalized roles for inclusivity.",
+                    "add-invite": "Create Custom Invite"
+                }
+            },
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "Saved!",
+                        "message": "Auto roles saved."
+                    }
+                },
+                "failed": {
+                    "roles_max": {
+                        "title": "Max Reached",
+                        "description": "Maximum 50 roles allowed."
+                    },
+                    "characters_max": {
+                        "title": "Character Limit",
+                        "description": "Title/invite code must be ≤100 characters."
+                    },
+                    "unknown": {
+                        "title": "Error",
+                        "description": "An unknown error occurred. Please report."
+                    }
+                }
+            }
+        },
+        "embeds": {
+            "loadError": "Could not load embeds. Please try again.",
+            "retry": "Try again",
+            "discardTitle": "Discard changes?",
+            "discardDescription": "Your unsaved changes to this embed will be lost.",
+            "keepEditing": "Keep editing",
+            "discard": "Discard",
+            "emptyTitle": "No embeds yet",
+            "emptyDescription": "Create a reusable embed to use in your server.",
+            "unnamed": "Untitled embed",
+            "channelUnavailable": "Channel unavailable",
+            "editNamed": "Edit {name}",
+            "deleteNamed": "Delete {name}",
+            "noResults": "No embeds match your search.",
+            "deleteDescription": "Delete “{name}”? This cannot be undone.",
+            "deleting": "Deleting…",
+            "settingsDescription": "Choose a name and channel for this embed.",
+            "nameHint": "Use at least 3 characters.",
+            "channel": "Channel",
+            "editorTitle": "Content",
+            "editorDescription": "Build your message and see how it will look.",
+            "messageContent": "Message content",
+            "titleLabel": "Title",
+            "color": "Color",
+            "titleUrl": "Title URL",
+            "descriptionLabel": "Description",
+            "authorAndFooter": "Author and footer",
+            "author": "Author name",
+            "authorUrl": "Author URL",
+            "footer": "Footer text",
+            "timestamp": "Show timestamp",
+            "fields": "Fields",
+            "fieldCount": "{count} / 25 fields",
+            "addField": "Add field",
+            "fieldNumber": "Field {number}",
+            "removeField": "Remove field {number}",
+            "fieldName": "Field {number} name",
+            "fieldValue": "Field {number} value",
+            "fieldNamePlaceholder": "Field name",
+            "fieldValuePlaceholder": "Field value",
+            "inline": "Display inline",
+            "images": "Images",
+            "imageLabels": {
+                "author": "Author icon",
+                "thumbnail": "Thumbnail",
+                "image": "Main image",
+                "footer": "Footer icon"
+            },
+            "fileSelected": "Image selected",
+            "upload": "Upload",
+            "uploadImage": "Upload {name}",
+            "removeImage": "Remove {name}",
+            "preview": "Preview",
+            "previewDescription": "An approximate Discord preview.",
+            "previewEmpty": "Your embed preview will appear here.",
+            "timestampPreview": "Timestamp",
+            "fieldsRequired": "Every field needs a name and a value.",
+            "savedMessage": "Embed saved successfully.",
+            "saving": "Saving…",
+            "create_embed_button": {
+                "title": "Create New Embed"
+            },
+            "cancel": "Back",
+            "embeds_settings": {
+                "title": "Embed Settings",
+                "name_holder": "Embed Name"
+            },
+            "embeds_content": {
+                "save": "Save",
+                "title": "Embed Content",
+                "description": "Customize the embed to match your preferences!",
+                "toast": {
+                    "failed": {
+                        "upload": {
+                            "title": "Upload Error",
+                            "message": "Failed to upload images."
+                        },
+                        "unknown": {
+                            "title": "Error",
+                            "message": "Failed to save embed."
+                        },
+                        "embedNameLength": {
+                            "title": "Name Error",
+                            "message": "Embed name must be ≥3 characters."
+                        },
+                        "missingChannelName": {
+                            "title": "Channel Error",
+                            "message": "Channel name required."
+                        },
+                        "footerLength": {
+                            "title": "Footer Error",
+                            "message": "Footer must be ≤2048 characters."
+                        },
+                        "authorNameLength": {
+                            "title": "Author Error",
+                            "message": "Author name must be ≤256 characters."
+                        },
+                        "authorUrlLength": {
+                            "title": "URL Error",
+                            "message": "Author URL must be ≤2000 characters."
+                        },
+                        "titleLength": {
+                            "title": "Title Error",
+                            "message": "Title must be ≤256 characters."
+                        },
+                        "descriptionLength": {
+                            "title": "Description Error",
+                            "message": "Description must be ≤4096 characters."
+                        },
+                        "urlLength": {
+                            "title": "URL Error",
+                            "message": "URL must be ≤2000 characters."
+                        },
+                        "fieldNameLength": {
+                            "title": "Field Error",
+                            "message": "Field name must be ≤256 characters."
+                        },
+                        "fieldValueLength": {
+                            "title": "Field Error",
+                            "message": "Field value must be ≤256 characters."
+                        },
+                        "labelLength": {
+                            "title": "Label Error",
+                            "message": "Label must be ≤100 characters."
+                        },
+                        "invalidChannel": {
+                            "title": "Invalid Channel",
+                            "message": "Enter a valid channel."
+                        }
+                    },
+                    "success": {
+                        "embed-created": {
+                            "title": "Embed Created",
+                            "description": "Embed created successfully."
+                        }
+                    }
+                }
+            },
+            "embed-list": {
+                "title": "Embed List",
+                "search-holder": "Search by label",
+                "delete-comp": {
+                    "title": "Delete Embed?",
+                    "undone": "This cannot be undone.",
+                    "cancel": "Cancel",
+                    "delete": "Delete"
+                },
+                "toast": {
+                    "success": {
+                        "embed-deleted": {
+                            "title": "Deleted",
+                            "message": "Embed deleted successfully."
+                        }
+                    },
+                    "failed": {
+                        "embed-not-deleted": {
+                            "title": "Failed",
+                            "message": "Failed to delete embed."
+                        }
+                    }
+                }
+            }
+        },
+        "auto-responders": {
+            "builder": {
+                "editTitle": "Edit responder",
+                "createTitle": "Create responder",
+                "description": "Decide when the bot should respond and what it should send.",
+                "whenTitle": "When a message matches",
+                "whenDescription": "Matching is case sensitive. The bot uses the first matching enabled responder.",
+                "trigger": "Trigger text",
+                "triggerPlaceholder": "Enter a word or message",
+                "match": "Match type",
+                "exact": "Exact message",
+                "contains": "Contains text",
+                "responsesTitle": "Responses",
+                "responsesDescription": "The bot sends one response at random when more than one is added.",
+                "responseNumber": "Response {number}",
+                "responseType": "Response {number} type",
+                "removeResponse": "Remove response {number}",
+                "text": "Text",
+                "embed": "Embed",
+                "responsePlaceholder": "Write a response",
+                "selectEmbed": "Select an embed",
+                "searchEmbeds": "Search embeds",
+                "noMatchingEmbeds": "No matching embeds found.",
+                "embedUnavailable": "Selected embed is no longer available.",
+                "manageEmbeds": "Manage embeds",
+                "createEmbed": "Create an embed",
+                "refreshEmbeds": "Refresh",
+                "opensNewTab": "Opens in a new tab",
+                "loadingEmbeds": "Loading embeds…",
+                "embedError": "Could not load embeds.",
+                "addResponse": "Add response",
+                "deliveryTitle": "How to respond",
+                "deliveryDescription": "Choose where the bot sends the response.",
+                "replyDefault": "Reply using default mention settings",
+                "replyMentions": "Reply and allow user and role mentions",
+                "channelMessage": "Send a channel message",
+                "directMessage": "Send a direct message",
+                "advanced": "Filters and deletion",
+                "filtersHint": "With no selections, the filter applies to everyone and every channel. Only the first matching responder is considered.",
+                "channels": "Channels",
+                "roles": "Roles",
+                "onlySelected": "Only selected",
+                "exceptSelected": "All except selected",
+                "deleteTrigger": "Delete the original message",
+                "deleteResponse": "Delete the bot response",
+                "secondsFor": "Seconds: {setting}",
+                "seconds": "seconds",
+                "required": "Enter a trigger and complete each response.",
+                "saveError": "Could not save the responder. Check the fields and try again.",
+                "cancel": "Cancel",
+                "saving": "Saving…",
+                "save": "Save responder",
+                "retry": "Try again",
+                "noEmbeds": "No saved embeds are available yet.",
+                "invalidTime": "Choose a deletion time between 1 and 60 seconds."
+            },
+            "pageTitle": "Auto responders",
+            "pageDescription": "Create automatic replies when messages match a trigger.",
+            "untitled": "Untitled responder",
+            "responseCount": "{count, plural, one {# response} other {# responses}}",
+            "editResponder": "Edit {name}",
+            "deleteResponder": "Delete {name}",
+            "noResults": "No responders found",
+            "noResultsHint": "Try a different search.",
+            "emptyTitle": "No auto responders yet",
+            "emptyDescription": "Add a responder to automatically reply to matching messages.",
+            "loadError": "Could not load auto responders. Please try again.",
+            "retry": "Try again",
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "Saved",
+                        "message": "Responder saved successfully."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "Error",
+                        "message": "Failed to save data."
+                    }
+                }
+            },
+            "add_responder": "Add New Responder",
+            "no_responders": {
+                "title": "Empower Your Community: Build Custom Auto Responders & Enhance Engagement!",
+                "description1": "Create and manage automated responses to user interactions.",
+                "description2": "Assign roles automatically when specific commands are used.",
+                "description3": "Configure multiple responses for efficient interactions."
+            },
+            "responder-list": {
+                "search-holder": "Trigger",
+                "search": "Search for a responder",
+                "card": {
+                    "no_respons": "Random Responses",
+                    "no_embed_responds": "Embed Responses",
+                    "no_text_responds": "Text Responses",
+                    "edit": "Edit",
+                    "enabledRoles": "Enabled Roles",
+                    "disabledRoles": "Disabled Roles",
+                    "enabledChannels": "Enabled Channels",
+                    "disabledChannels": "Disabled Channels"
+                }
+            },
+            "popup-content": {
+                "editorDescription": "Configure the trigger, responses, and where this responder can be used.",
+                "title-create": "New Responder",
+                "title-exists": "Editing",
+                "trigger": {
+                    "title": "Target Word",
+                    "description": "Detect trigger content in messages."
+                },
+                "reply": {
+                    "title": "Reply",
+                    "description": "Reply to the message."
+                },
+                "ping": {
+                    "title": "Ping",
+                    "description": "Ping the message author when replying."
+                },
+                "dm": {
+                    "title": "Direct Message",
+                    "description": "Send a DM to the author."
+                },
+                "response-content": "Responder Content",
+                "trigger-holder": "Enter target message",
+                "response-type": {
+                    "title": "Response Type",
+                    "holder": "Choose Type",
+                    "text": {
+                        "title": "Text Response",
+                        "description": "Send a text message."
+                    },
+                    "embed": {
+                        "title": "Embed Response",
+                        "description": "Send an embed."
+                    }
+                },
+                "add-response": "Add Response",
+                "select-embed": "Select Embed",
+                "response-content-holder": "Response Content",
+                "settings-title": "Responder Settings",
+                "toggles": {
+                    "channels": {
+                        "enabled": "Enable in all channels except",
+                        "disabled": "Disable in all channels except"
+                    },
+                    "roles": {
+                        "enabled": "Enable for all roles except",
+                        "disabled": "Disable for all roles except"
+                    }
+                },
+                "options": {
+                    "auto_delete": {
+                        "title": "Command Deletion",
+                        "description": "Delete the command message."
+                    },
+                    "response_delete": {
+                        "title": "Response Deletion",
+                        "description": "Delete the bot's reply after a set time."
+                    },
+                    "delete_time": {
+                        "placeholder": "Enter time (max 60 seconds)",
+                        "seconds": "Seconds",
+                        "warning": "Time must be ≤60 seconds."
+                    }
+                },
+                "buttons": {
+                    "save": "Save",
+                    "cancel": "Cancel"
+                },
+                "toast": {
+                    "success": {
+                        "saved": {
+                            "title": "Saved",
+                            "message": "Responder saved."
+                        }
+                    },
+                    "failed": {
+                        "unknown": {
+                            "title": "Error",
+                            "message": "Unknown error occurred."
+                        },
+                        "toggle-failed": "Failed to toggle responses."
+                    }
+                },
+                "errors": {
+                    "unknown": "Could not save the responder. Please try again.",
+                    "triggerLength": "Trigger must be 1-100 characters.",
+                    "tooManyResponses": "Maximum 20 responses allowed.",
+                    "invalidResponseType": "Invalid response type.",
+                    "emptyResponses": "Responses cannot be empty.",
+                    "responseLengthExceeded": "Response exceeds 2000 characters or invalid embed.",
+                    "invalidChannelStates": "Invalid channel states.",
+                    "channelsRolesLimit": "Channels/roles cannot exceed 50 IDs.",
+                    "deleteTimeLimit": "Delete time must be 0-60 seconds.",
+                    "invalidRespondTypes": "Invalid response types.",
+                    "responderSaved": "Responder saved.",
+                    "errorHandlingResponder": "Error handling responder."
+                }
+            }
+        },
+        "audit-logs": {
+            "directoryTitle": "Audit logs",
+            "appearance": "Appearance",
+            "filters": "Filters",
+            "filtersDescription": "Choose which channels and roles this log applies to.",
+            "directoryDescription": "Choose which events to log and where they should be sent.",
+            "search": "Search events",
+            "categoryLabel": "Log categories",
+            "noResults": "No events match your search.",
+            "empty": "No log events are available for this server.",
+            "noChannel": "No destination channel selected",
+            "settings": "Settings",
+            "destination": "Destination channel",
+            "destinationDescription": "Choose where this event will be logged.",
+            "color": "Embed color",
+            "colorDescription": "Choose the color used for this log.",
+            "channels": "Channels",
+            "roles": "Roles",
+            "loadError": "Could not load audit logs. Please try again.",
+            "retry": "Try again",
+            "config-button": "Configurations",
+            "executor": "Show Executor",
+            "toggles": {
+                "channels": {
+                    "enabled": "Target all channels except",
+                    "disabled": "Ignore all channels except"
+                },
+                "roles": {
+                    "enabled": "Target all roles except",
+                    "disabled": "Ignore all roles except"
+                }
+            },
+            "logs-list": {
+                "guild_update": {
+                    "title": "Guild Update",
+                    "description": "Triggered when server settings are modified."
+                },
+                "channel_create": {
+                    "title": "Channel Created",
+                    "description": "Triggered when a channel is created."
+                },
+                "channel_update": {
+                    "title": "Channel Updated",
+                    "description": "Triggered when channel settings change."
+                },
+                "channel_delete": {
+                    "title": "Channel Deleted",
+                    "description": "Triggered when a channel is deleted."
+                },
+                "channel_overwrite_create": {
+                    "title": "Permission Created",
+                    "description": "Triggered when channel permissions are added."
+                },
+                "channel_overwrite_update": {
+                    "title": "Permission Updated",
+                    "description": "Triggered when channel permissions change."
+                },
+                "channel_overwrite_delete": {
+                    "title": "Permission Deleted",
+                    "description": "Triggered when channel permissions are removed."
+                },
+                "member_kick": {
+                    "title": "Member Kicked",
+                    "description": "Triggered when a member is kicked."
+                },
+                "member_join": {
+                    "title": "Member Joined",
+                    "description": "Triggered when a member joins."
+                },
+                "member_leave": {
+                    "title": "Member Left",
+                    "description": "Triggered when a member leaves."
+                },
+                "member_nickname": {
+                    "title": "Nickname Changed",
+                    "description": "Triggered when a member's nickname changes."
+                },
+                "member_prune": {
+                    "title": "Members Pruned",
+                    "description": "Triggered when inactive members are removed."
+                },
+                "member_ban_add": {
+                    "title": "Member Banned",
+                    "description": "Triggered when a member is banned."
+                },
+                "member_ban_remove": {
+                    "title": "Member Unbanned",
+                    "description": "Triggered when a ban is removed."
+                },
+                "member_update": {
+                    "title": "Member Updated",
+                    "description": "Triggered when member details change."
+                },
+                "member_role_update": {
+                    "title": "Roles Updated",
+                    "description": "Triggered when member roles change."
+                },
+                "member_move": {
+                    "title": "Member Moved",
+                    "description": "Triggered when a member is moved to another voice channel."
+                },
+                "member_vc_join": {
+                    "title": "Joined Voice Channel",
+                    "description": "Triggered when a member joins a voice channel."
+                },
+                "member_vc_leave": {
+                    "title": "Left Voice Channel",
+                    "description": "Triggered when a member leaves a voice channel."
+                },
+                "bot_add": {
+                    "title": "Bot Added",
+                    "description": "Triggered when a bot is added."
+                },
+                "role_create": {
+                    "title": "Role Created",
+                    "description": "Triggered when a role is created."
+                },
+                "role_update": {
+                    "title": "Role Updated",
+                    "description": "Triggered when role settings change."
+                },
+                "role_delete": {
+                    "title": "Role Deleted",
+                    "description": "Triggered when a role is deleted."
+                },
+                "invite_create": {
+                    "title": "Invite Created",
+                    "description": "Triggered when an invite is created."
+                },
+                "invite_update": {
+                    "title": "Invite Updated",
+                    "description": "Triggered when an invite is updated."
+                },
+                "invite_delete": {
+                    "title": "Invite Deleted",
+                    "description": "Triggered when an invite is deleted."
+                },
+                "webhook_create": {
+                    "title": "Webhook Created",
+                    "description": "Triggered when a webhook is created."
+                },
+                "webhook_update": {
+                    "title": "Webhook Updated",
+                    "description": "Triggered when a webhook is updated."
+                },
+                "webhook_delete": {
+                    "title": "Webhook Deleted",
+                    "description": "Triggered when a webhook is deleted."
+                },
+                "emoji_create": {
+                    "title": "Emoji Created",
+                    "description": "Triggered when an emoji is added."
+                },
+                "emoji_update": {
+                    "title": "Emoji Updated",
+                    "description": "Triggered when an emoji is modified."
+                },
+                "emoji_delete": {
+                    "title": "Emoji Deleted",
+                    "description": "Triggered when an emoji is removed."
+                },
+                "message_delete": {
+                    "title": "Message Deleted",
+                    "description": "Triggered when a message is deleted."
+                },
+                "message_bulk_delete": {
+                    "title": "Bulk Deletion",
+                    "description": "Triggered when multiple messages are deleted."
+                },
+                "message_pin": {
+                    "title": "Message Pinned",
+                    "description": "Triggered when a message is pinned."
+                },
+                "message_unpin": {
+                    "title": "Message Unpinned",
+                    "description": "Triggered when a message is unpinned."
+                },
+                "sticker_create": {
+                    "title": "Sticker Created",
+                    "description": "Triggered when a sticker is added."
+                },
+                "sticker_update": {
+                    "title": "Sticker Updated",
+                    "description": "Triggered when a sticker is modified."
+                },
+                "sticker_delete": {
+                    "title": "Sticker Deleted",
+                    "description": "Triggered when a sticker is removed."
+                },
+                "thread_create": {
+                    "title": "Thread Created",
+                    "description": "Triggered when a thread is created."
+                },
+                "thread_update": {
+                    "title": "Thread Updated",
+                    "description": "Triggered when a thread is modified."
+                },
+                "thread_delete": {
+                    "title": "Thread Deleted",
+                    "description": "Triggered when a thread is deleted."
+                }
+            },
+            "categories": {
+                "server": "Server",
+                "channels": "Channels",
+                "members": "Members",
+                "voice": "Voice",
+                "moderation": "Moderation",
+                "roles": "Roles",
+                "emotes": "Emotes",
+                "messages": "Messages",
+                "all": "All"
+            },
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "Success",
+                        "message": "Logs saved successfully."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "Error",
+                        "message": "Unknown error occurred."
+                    }
+                }
+            },
+            "search-holder": "Guild Update"
+        },
+        "protection-page": {
+            "banDuration": "Duration",
+            "banDurationDescription": "Sets the temporary ban duration and, when enabled, the time window for counting actions.",
+            "settings": "Settings",
+            "thresholdTitle": "Trigger",
+            "thresholdDescription": "Choose how many actions trigger this protection for a member.",
+            "windowTitle": "Use a time window",
+            "windowDescription": "Count actions within a time window. When disabled, all recorded actions count.",
+            "windowDuration": "Time window",
+            "windowUnit": "Time unit",
+            "punishmentDescription": "The action taken when the limit is reached.",
+            "additionalSettings": "Additional settings",
+            "whitelistDescription": "Members with these roles are exempt from this protection.",
+            "loadError": "Could not load protection settings. Please try again.",
+            "retry": "Retry",
+            "list": {
+                "ban": {
+                    "title": "Ban Member",
+                    "description": "Triggered when a member is banned."
+                },
+                "kick": {
+                    "title": "Kick Member",
+                    "description": "Triggered when a member is kicked."
+                },
+                "role_create": {
+                    "title": "Role Created",
+                    "description": "Triggered when a role is created."
+                },
+                "role_update": {
+                    "title": "Role Updated",
+                    "description": "Triggered when a role is updated."
+                },
+                "role_delete": {
+                    "title": "Role Deleted",
+                    "description": "Triggered when a role is deleted."
+                },
+                "channel_delete": {
+                    "title": "Channel Deleted",
+                    "description": "Triggered when a channel is deleted."
+                },
+                "channel_create": {
+                    "title": "Channel Created",
+                    "description": "Triggered when a channel is created."
+                },
+                "channel_update": {
+                    "title": "Channel Updated",
+                    "description": "Triggered when a channel is updated."
+                },
+                "guild_name": {
+                    "title": "Guild Name Changed",
+                    "description": "Triggered when the server name changes."
+                },
+                "guild_icon": {
+                    "title": "Guild Icon Changed",
+                    "description": "Triggered when the server icon changes."
+                },
+                "prune": {
+                    "title": "Prune Members",
+                    "description": "Triggered when inactive members are pruned."
+                },
+                "vanity": {
+                    "title": "Vanity URL Updated",
+                    "description": "Triggered when the vanity URL changes."
+                },
+                "emoji_delete": {
+                    "title": "Emoji Deleted",
+                    "description": "Triggered when an emoji is deleted."
+                },
+                "emoji_create": {
+                    "title": "Emoji Created",
+                    "description": "Triggered when an emoji is created."
+                },
+                "emoji_update": {
+                    "title": "Emoji Updated",
+                    "description": "Triggered when an emoji is updated."
+                },
+                "invite_delete": {
+                    "title": "Invite Deleted",
+                    "description": "Triggered when an invite is deleted."
+                },
+                "mention_everyone": {
+                    "title": "@everyone Mention",
+                    "description": "Triggered when @everyone is mentioned."
+                },
+                "bot_add": {
+                    "title": "Bot Added",
+                    "description": "Triggered when a bot is added."
+                },
+                "dangerous_role": {
+                    "title": "Dangerous Role Created",
+                    "description": "Triggered when a risky role is created."
+                },
+                "member_dangerous": {
+                    "title": "Dangerous Activity",
+                    "description": "Triggered by risky member actions."
+                },
+                "message_pin": {
+                    "title": "Message Pinned",
+                    "description": "Triggered when a message is pinned."
+                },
+                "message_unpin": {
+                    "title": "Message Unpinned",
+                    "description": "Triggered when a message is unpinned."
+                }
+            },
+            "configs": {
+                "log-channel": "Log Channel",
+                "whitelist": "Whitelist",
+                "config": "Configurations",
+                "punishment-holder": "Select Punishments",
+                "punishment": "Punishment"
+            },
+            "punishments": {
+                "roles": {
+                    "title": "Remove Roles",
+                    "description": "Remove all roles from the user."
+                },
+                "admin_roles": {
+                    "title": "Remove Admin Roles",
+                    "description": "Remove administrator roles."
+                },
+                "kick": {
+                    "title": "Kick",
+                    "description": "Kick the user from the server."
+                },
+                "ban": {
+                    "title": "Ban",
+                    "description": "Ban the user from the server."
+                }
+            },
+            "options": {
+                "TimeLimiting": {
+                    "title": "Time Limiting",
+                    "description": "Set time limits and reset intervals."
+                },
+                "Limiting": "Limit",
+                "limitingHolder": "Enter limit",
+                "time-selector": {
+                    "seconds": "Seconds",
+                    "minutes": "Minutes",
+                    "hours": "Hours",
+                    "days": "Days",
+                    "months": "Months"
+                },
+                "configs": {
+                    "recover": {
+                        "title": "Undo Actions",
+                        "description": "Reverse changes caused by moderators."
+                    },
+                    "log": "Log Channel"
+                }
+            },
+            "no-protection": "No protections configured.",
+            "toast": {
+                "success": {
+                    "updated": {
+                        "title": "Success",
+                        "message": "Protection updated successfully."
+                    }
+                },
+                "failed": {
+                    "protection": {
+                        "title": "Invalid Type",
+                        "message": "Invalid protection type."
+                    },
+                    "time_limit": {
+                        "title": "Invalid Time",
+                        "message": "Time must be 1 second - 12 months."
+                    },
+                    "punishment_type": {
+                        "title": "Invalid Punishment",
+                        "message": "Invalid punishment type."
+                    },
+                    "whitelist_length": {
+                        "title": "Invalid Whitelist",
+                        "message": "Invalid whitelist length."
+                    },
+                    "punishment_length": {
+                        "title": "Invalid Length",
+                        "message": "Invalid punishment length."
+                    },
+                    "number_of_limits": {
+                        "title": "Invalid Limits",
+                        "message": "Invalid number of limits."
+                    },
+                    "save_error": {
+                        "title": "Error",
+                        "message": "Failed to save data."
+                    }
+                }
+            }
+        },
+        "anti-raid": {
+            "pageTitle": "Raid protection",
+            "pageDescription": "Configure how the bot responds to sudden bursts of joins or messages.",
+            "detection": "Detection",
+            "detectionDescription": "Set the activity threshold and time window that trigger protection.",
+            "accountAgeDuration": "Account age",
+            "durationUnit": "Duration unit",
+            "response": "Response",
+            "action": "Action",
+            "actionDuration": "Action duration",
+            "lockDuration": "Lock duration",
+            "startVariablesJoin": "Available: [count], [raidStarted]",
+            "startVariablesMessage": "Available: [count], [channel], [raidStarted]",
+            "endVariablesJoin": "Available: [count], [members], [membersName], [raidStarted], [noActions]",
+            "endVariablesMessage": "Available: [count], [members], [membersName], [raidStarted], [noActions], [channel]",
+            "loadError": "Could not load raid protection. Please try again.",
+            "retry": "Try again",
+            "tabs": {
+                "join": "Join Spam",
+                "messages": "Message Spam"
+            },
+            "vars": {
+                "time-selector": {
+                    "seconds": "Seconds",
+                    "minutes": "Minutes",
+                    "hours": "Hours",
+                    "days": "Days",
+                    "months": "Months"
+                },
+                "actions": {
+                    "ban": {
+                        "title": "Ban User",
+                        "description": "Permanently ban the user."
+                    },
+                    "kick": {
+                        "title": "Kick User",
+                        "description": "Remove the user."
+                    },
+                    "timeout": {
+                        "title": "Timeout",
+                        "description": "Temporarily restrict the user."
+                    },
+                    "mute": {
+                        "title": "Mute",
+                        "description": "Silence the user."
+                    }
+                }
+            },
+            "joins-spam": {
+                "title": "Main Settings",
+                "description": "Configure join-spam protections.",
+                "account-age": {
+                    "title": "Account Age",
+                    "description": "Set minimum account age to prevent raids."
+                },
+                "no-users": "User Threshold",
+                "time-interval": "Time Interval (seconds)",
+                "action": "Action",
+                "action-holder": "Select Action",
+                "action-interval": "Action Duration",
+                "welcomer-disable": {
+                    "title": "Disable Welcomer",
+                    "description": "Disable welcomer during raids."
+                },
+                "message-config": {
+                    "title": "Message Configurations",
+                    "description": "Configure raid start/end messages.",
+                    "raid-channel": {
+                        "title": "Raid Channel"
+                    },
+                    "raid-start-message": {
+                        "title": "Start Message",
+                        "holder": "Enter start message"
+                    },
+                    "raid-end-message": {
+                        "title": "End Message",
+                        "holder": "Enter end message"
+                    },
+                    "variables-title": "Variables",
+                    "variables": {
+                        "membersName": "Member name(s)",
+                        "members": "Mention raiders",
+                        "count": "Raider count",
+                        "raidStartDate": "Raid start date",
+                        "numberOfActions": "Actions taken"
+                    }
+                }
+            },
+            "message-spam": {
+                "title": "Main Settings",
+                "description": "Configure message-spam protections.",
+                "account-age": {
+                    "title": "Account Age",
+                    "description": "Set minimum account age to prevent spam."
+                },
+                "manual-detect": {
+                    "title": "Manual Detection",
+                    "description": "Set message thresholds manually."
+                },
+                "action-holder": "Select Action",
+                "no-messages": "Message Threshold",
+                "time-interval": "Time Interval (seconds)",
+                "user-action": "User Action",
+                "user-action-holder": "Select Action",
+                "action-interval": "Action Duration",
+                "channel-lock": {
+                    "title": "Lock Channel",
+                    "description": "Lock channel during spam."
+                },
+                "message-config": {
+                    "title": "Message Configurations",
+                    "description": "Configure raid start/end messages.",
+                    "raid-channel": {
+                        "title": "Raid Channel"
+                    },
+                    "raid-start-message": {
+                        "title": "Start Message",
+                        "holder": "Enter start message"
+                    },
+                    "raid-end-message": {
+                        "title": "End Message",
+                        "holder": "Enter end message"
+                    },
+                    "variables-title": "Variables",
+                    "variables": {
+                        "channel": "Channel mention",
+                        "members": "Mention raiders",
+                        "count": "Raider count",
+                        "raidStartDate": "Raid start date",
+                        "numberOfActions": "Actions taken"
+                    }
+                }
+            }
+        },
+        "leveling-page": {
+            "channelAccess": "Channel access",
+            "roleAccess": "Role access",
+            "emptyAccess": "When no items are selected, this filter does not restrict XP.",
+            "timeUnit": "Time unit",
+            "noRoleRates": "No role-specific rates yet. Members use the global rate.",
+            "removeRoleRate": "Remove role rate",
+            "noLevels": "No levels yet. Add levels to start awarding XP and rewards.",
+            "removeLevel": "Remove level",
+            "announcementChannel": "Announcement channel",
+            "announcementMessage": "Announcement message",
+            "directMessage": "Direct message",
+            "variablesDm": "Select a variable to add it to the direct message.",
+            "variablesAnnouncement": "Select a variable to add it to the announcement message.",
+            "loadError": "Could not load leveling settings. Please try again.",
+            "retry": "Retry",
+            "tabs": {
+                "text": "Text Leveling",
+                "voice": "Voice Leveling"
+            },
+            "text": {
+                "vars": {
+                    "variables-title": "Variables",
+                    "userName": "Username",
+                    "userGlobalName": "Global display name",
+                    "user": "User mention",
+                    "userXP": "Current XP",
+                    "levelOld": "Previous level",
+                    "level": "Current level",
+                    "levelNext": "Next level",
+                    "levelRank": "Server rank",
+                    "nextXP": "XP needed for next level",
+                    "nextRole": "Next role (if assigned)",
+                    "nextRoleName": "Next role name",
+                    "nextRoleMention": "Next role mention",
+                    "rolePrevious": "Previous role",
+                    "rolePreviousName": "Previous role name",
+                    "rolePreviousMention": "Previous role mention",
+                    "roleCurrent": "Current role",
+                    "roleCurrentName": "Current role name",
+                    "roleCurrentMention": "Current role mention",
+                    "levelUpTime": "Time since last level-up"
+                },
+                "main-settings": {
+                    "title": "Main Settings",
+                    "description": "Configure leveling access.",
+                    "autodelete": {
+                        "title": "Auto Reset",
+                        "description": "Reset data if user leaves.",
+                        "after": "Reset after"
+                    },
+                    "channels": {
+                        "title": "Channels",
+                        "allow": "Allow in all channels except",
+                        "disallow": "Disallow in all channels except"
+                    },
+                    "roles": {
+                        "title": "Roles",
+                        "allow": "Allow all roles except",
+                        "disallow": "Disallow all roles except"
+                    },
+                    "options": {
+                        "time-selector": {
+                            "seconds": "Seconds",
+                            "minutes": "Minutes",
+                            "hours": "Hours",
+                            "days": "Days",
+                            "months": "Months"
+                        }
+                    }
+                },
+                "xp-rate": {
+                    "rate-title": "Global Rate",
+                    "rate-description": "Global XP rate for all roles.",
+                    "title": "XP Rate",
+                    "description": "Set custom XP rates for roles.",
+                    "custom-roles": {
+                        "title": "Custom Role Rates",
+                        "description": "Adjust XP rates per role.",
+                        "addrole": "Add Role",
+                        "selected-rate": "Selected Rate",
+                        "cancel": "Cancel",
+                        "add": "Add"
+                    }
+                },
+                "message-settings": {
+                    "title": "Message Configuration",
+                    "description": "Set level-up messages and channels.",
+                    "content-holder": "Enter message",
+                    "dm": {
+                        "title": "DM Message",
+                        "description": "Send DM on level-up."
+                    }
+                },
+                "current-levels": {
+                    "title": "Levels",
+                    "description": "Customize server levels and rewards.",
+                    "popup": {
+                        "add-levels": "Add Levels",
+                        "title": "Add Levels",
+                        "description": "Add multiple levels at once.",
+                        "no-lvl": "Number of levels",
+                        "xp-between": "XP between levels",
+                        "increase": {
+                            "title": "Increase Rate",
+                            "description": "XP increase rate per level."
+                        }
+                    },
+                    "level": "Level",
+                    "role-reward": "Role Reward",
+                    "required-xp": "Required XP",
+                    "higher-reward": {
+                        "title": "Remove Previous Role",
+                        "description": "Remove role when higher level is reached."
+                    },
+                    "dm-message": {
+                        "title": "DM Message",
+                        "description": "Send DM on level-up."
+                    },
+                    "announce-message": {
+                        "title": "Announce Message",
+                        "description": "Announce level-up in channels."
+                    }
+                }
+            },
+            "toast": {
+                "success": {
+                    "saved": {
+                        "title": "Saved",
+                        "message": "Changes saved."
+                    }
+                },
+                "failed": {
+                    "unknown": {
+                        "title": "Error",
+                        "message": "Failed to save data."
+                    },
+                    "levels_exceed_200": {
+                        "title": "Level Limit",
+                        "message": "Maximum 200 levels."
+                    },
+                    "roles_channels_limit": {
+                        "title": "Limit Exceeded",
+                        "message": "Roles/channels ≤50."
+                    },
+                    "roles_rate_limit": {
+                        "title": "Rate Limit",
+                        "message": "Role rates ≤30."
+                    },
+                    "levels_xp_limit": {
+                        "title": "XP Limit",
+                        "message": "XP must be ≤100k."
+                    },
+                    "messages_length_limit": {
+                        "title": "Message Limit",
+                        "message": "Messages ≤2000 characters."
+                    },
+                    "update_leveling_failed": {
+                        "title": "Update Failed",
+                        "message": "Failed to update leveling."
+                    }
+                }
+            }
+        },
+        "automod-page": {
+            "wordsLabel": "Blocked words",
+            "wordsPlaceholder": "Add a word",
+            "addValue": "Add",
+            "removeValue": "Remove {value}",
+            "directoryTitle": "Moderation rules",
+            "directoryDescription": "Choose which message rules are active and configure how each one responds.",
+            "settings": "Settings",
+            "duration": "Duration",
+            "durationUnit": "Duration unit",
+            "channels": "Channels",
+            "roles": "Roles",
+            "loadError": "Could not load moderation settings. Please try again.",
+            "retry": "Try again",
+            "config-button": "Configurations",
+            "global": {
+                "time-selector": {
+                    "seconds": "Seconds",
+                    "minutes": "Minutes",
+                    "hours": "Hours",
+                    "days": "Days",
+                    "months": "Months"
+                },
+                "mod-settings": "Moderation Settings",
+                "message-action": "Message Action",
+                "delete-message": {
+                    "title": "Delete Message",
+                    "description": "Delete violating messages."
+                },
+                "user-action": "User Action",
+                "user-punishment": {
+                    "title": "User Punishment",
+                    "label": "Select Punishment"
+                },
+                "warn-user": {
+                    "title": "Warn User",
+                    "description": "Warn users for violations."
+                },
+                "punishments": {
+                    "kick": {
+                        "title": "Kick",
+                        "description": "Kick the user."
+                    },
+                    "ban": {
+                        "title": "Ban",
+                        "description": "Temporarily ban the user."
+                    },
+                    "timeout": {
+                        "title": "Timeout",
+                        "description": "Restrict user activity."
+                    },
+                    "mute": {
+                        "title": "Mute",
+                        "description": "Prevent user from messaging."
+                    }
+                },
+                "access-limit": "Moderation Target",
+                "toggles": {
+                    "channels": {
+                        "enabled": "Target all channels except",
+                        "disabled": "Ignore all channels except"
+                    },
+                    "roles": {
+                        "enabled": "Target all roles except",
+                        "disabled": "Ignore all roles except"
+                    }
+                }
+            },
+            "mods": {
+                "nsfw": {
+                    "title": "NSFW Moderation",
+                    "description": "Monitor and manage NSFW content."
+                },
+                "spam": {
+                    "title": "Spam Moderation",
+                    "description": "Detect and block spam messages."
+                },
+                "badwords": {
+                    "title": "Bad Words",
+                    "description": "Filter inappropriate language."
+                },
+                "duplicated_text": {
+                    "title": "Duplicated Text",
+                    "description": "Prevent repetitive text."
+                },
+                "repeated_message": {
+                    "title": "Repeated Messages",
+                    "description": "Block repeated messages."
+                },
+                "discord_invites": {
+                    "title": "Discord Invites",
+                    "description": "Block unauthorized invites."
+                },
+                "links": {
+                    "title": "Links",
+                    "description": "Restrict unapproved links."
+                },
+                "spammed_caps": {
+                    "title": "Excessive Caps",
+                    "description": "Block excessive capital letters."
+                },
+                "spammed_emoji": {
+                    "title": "Excessive Emojis",
+                    "description": "Limit emoji overuse."
+                },
+                "mass_mention": {
+                    "title": "Mass Mentions",
+                    "description": "Block excessive mentions."
+                },
+                "long_messages": {
+                    "title": "Long Messages",
+                    "description": "Restrict lengthy messages."
+                }
+            },
+            "pages": {
+                "nsfw": {
+                    "settings": {
+                        "level": "Protection Level",
+                        "level-holder": "Select Level",
+                        "levels": {
+                            "1": {
+                                "title": "Very Safe",
+                                "description": "No explicit content."
+                            },
+                            "2": {
+                                "title": "Safe",
+                                "description": "Minimal risk content."
+                            },
+                            "3": {
+                                "title": "Neutral",
+                                "description": "Neutral content requiring review."
+                            },
+                            "4": {
+                                "title": "Moderate",
+                                "description": "Content with some risk."
+                            },
+                            "5": {
+                                "title": "High Risk",
+                                "description": "Explicit/NSFW content."
+                            }
+                        }
+                    }
+                },
+                "spam": {
+                    "auto-cooldown": {
+                        "title": "Automatic Cooldown",
+                        "description": "Adjust cooldown based on spam rate."
+                    },
+                    "speed": {
+                        "veryslow": {
+                            "title": "Very Slow",
+                            "description": "Long cooldown for low activity."
+                        },
+                        "slow": {
+                            "title": "Slow",
+                            "description": "Steady-paced chat cooldown."
+                        },
+                        "moderate": {
+                            "title": "Moderate",
+                            "description": "Balanced cooldown."
+                        },
+                        "fast": {
+                            "title": "Fast",
+                            "description": "Short cooldown for active chats."
+                        },
+                        "veryfast": {
+                            "title": "Very Fast",
+                            "description": "Minimal cooldown."
+                        }
+                    },
+                    "speedtitle": "Select Speed",
+                    "announce-message": {
+                        "title": "Announce Cooldown",
+                        "description": "Notify members of cooldown changes."
+                    }
+                },
+                "duplicated_text": {
+                    "no-message": "Message Threshold",
+                    "period-time": "Time Interval (seconds)",
+                    "min-words": "Minimum Words"
+                },
+                "repeated_message": {
+                    "no-message": "Message Threshold",
+                    "period-time": "Time Interval (seconds)",
+                    "min-words": "Minimum Characters"
+                },
+                "discord_invites": {
+                    "allowed-links": "Allowed Links",
+                    "add-link": "Add Link"
+                },
+                "links": {
+                    "allowed-links": "Allowed Links",
+                    "add-link": "Add Link"
+                },
+                "spammed_caps": {
+                    "caps-percentage": "Caps Percentage",
+                    "no-characters": "Minimum Characters"
+                },
+                "spammed_emoji": {
+                    "emoji-percentage": "Emoji Percentage",
+                    "no-characters": "Minimum Characters"
+                },
+                "mass_mention": {
+                    "no-mentions": "Mention Threshold",
+                    "detect-roles": {
+                        "title": "Role Detection",
+                        "description": "Include role mentions."
+                    }
+                },
+                "long_messages": {
+                    "no-characters": "Maximum Characters"
+                }
+            }
+        },
+        "welcomer": {
+            "imageNeedsWelcome": "Enable the welcome message and choose its channel to send the image with or before it.",
+            "loadError": "Could not load welcomer settings. Please try again.",
+            "retry": "Try again",
+            "messageLabel": "Message",
+            "variablesTitle": "Message variables",
+            "variablesHint": "Select a variable to insert it into the message. Inviter details are available only when the invite can be identified.",
+            "imagePreview": "Image preview",
+            "dragHint": "Drag elements to reposition them",
+            "imageTools": "Image tools",
+            "backgroundType": "Background type",
+            "uploadBackground": "Upload background",
+            "backgroundSelected": "Background image selected.",
+            "backgroundMissing": "Choose an image to use as the background.",
+            "noImageText": "No text elements yet.",
+            "imageTextNumber": "Text {number}",
+            "removeImageText": "Remove text {number}",
+            "toast": {
+                "upload": {
+                    "warning": {
+                        "loading": {
+                            "title": "Uploading",
+                            "description": "Uploading image, please wait."
+                        }
+                    },
+                    "success": {
+                        "uploaded": {
+                            "title": "Uploaded",
+                            "description": "Image uploaded successfully."
+                        }
+                    },
+                    "failed": {
+                        "upload_failed": {
+                            "title": "Failed",
+                            "description": "Failed to upload image."
+                        }
+                    }
+                },
+                "success": {
+                    "saved": {
+                        "title": "Saved",
+                        "description": "Welcomer settings saved."
+                    }
+                },
+                "failed": {
+                    "sizes": {
+                        "title": "Invalid Sizes",
+                        "description": "Invalid canvas dimensions."
+                    },
+                    "length": {
+                        "title": "Character Limit",
+                        "description": "Exceeded character limit."
+                    },
+                    "unknown": {
+                        "title": "Error",
+                        "description": "Unknown error occurred."
+                    }
+                },
+                "warning": {
+                    "saving": {
+                        "title": "Saving",
+                        "description": "Saving settings, please wait."
+                    }
+                }
+            },
+            "texts": {
+                "channel": "Select Channel",
+                "type": "Select Welcomer Type"
+            },
+            "tabs": {
+                "welcomer": "Welcomer",
+                "goodbye": "Goodbye"
+            },
+            "types": {
+                "normal": {
+                    "title": "Normal Invite",
+                    "description": "Joined via regular invite with tracked inviter."
+                },
+                "unknown": {
+                    "title": "Unknown Invite",
+                    "description": "Joined via invite with unknown inviter."
+                },
+                "vanity": {
+                    "title": "Vanity Invite",
+                    "description": "Joined via custom vanity URL."
+                },
+                "self": {
+                    "title": "Self Invite",
+                    "description": "Joined via self-created invite."
+                },
+                "bot": {
+                    "title": "Bot Invite",
+                    "description": "Bot joined via invite."
+                }
+            },
+            "variables": {
+                "member": "Joined member",
+                "memberName": "Member's global name",
+                "memberUsername": "Member's username",
+                "memberId": "Member ID",
+                "memberCreated": "Account creation date",
+                "inviteCode": "Invite code used",
+                "inviter": "Inviter",
+                "inviterName": "Inviter's global name",
+                "inviterUsername": "Inviter's username",
+                "inviterId": "Inviter ID",
+                "inviterCreated": "Inviter account creation date",
+                "inviterJoined": "Inviter join date",
+                "fakeInvites": "Inviter's fake invites",
+                "leaves": "Inviter's leaves",
+                "guild": "Server name",
+                "guildCount": "Member count",
+                "invites": "Inviter's total invites"
+            },
+            "options": {
+                "welcomerText": {
+                    "title": "Welcomer Text",
+                    "description": "Send a message when a user joins."
+                },
+                "welcomerImage": {
+                    "title": "Welcomer Image",
+                    "description": "Send a custom image on join."
+                },
+                "dmWelcomer": {
+                    "title": "Direct Message",
+                    "description": "Send a DM to new members."
+                },
+                "goodbye": {
+                    "title": "Goodbye Text",
+                    "description": "Send a message when a user leaves."
+                }
+            },
+            "image": {
+                "title": "Welcomer Image",
+                "description": "Customize welcome images for new members.",
+                "editor": {
+                    "layers": "Elements",
+                    "layersHint": "Select an element to edit",
+                    "background": "Background",
+                    "coordinateHint": "Positions and sizes use the canvas’s original pixel coordinates, the same values used by the bot.",
+                    "preview": "Canvas preview",
+                    "previewData": "Preview sample data",
+                    "sampleMember": "Member name",
+                    "sampleUsername": "Member username",
+                    "sampleCount": "Server member count",
+                    "sampleAvatar": "Choose sample avatar",
+                    "replaceSampleAvatar": "Replace sample avatar",
+                    "previewOnly": "These values only affect this preview and are not saved.",
+                    "zoomOut": "Zoom out",
+                    "zoomIn": "Zoom in",
+                    "fit": "Fit canvas",
+                    "backgroundHint": "Set the canvas dimensions and its background image.",
+                    "backgroundType": "Background type",
+                    "replaceBackground": "Replace image",
+                    "removeBackground": "Remove background image",
+                    "backgroundReady": "Background image loaded",
+                    "canvasWidth": "Canvas width (px)",
+                    "canvasHeight": "Canvas height (px)",
+                    "backgroundScaleHint": "The bot stretches this image to the canvas dimensions.",
+                    "xPosition": "X position (px)",
+                    "yPosition": "Y position (px)",
+                    "width": "Width (px)",
+                    "height": "Height (px)",
+                    "cornerRadius": "Corner radius (%)",
+                    "radiusHint": "At 50% or higher, the bot clips the image to a circle.",
+                    "layerVisibility": "Show element in preview and bot image",
+                    "textLayer": "Text {number}",
+                    "textHint": "Text uses the same Rubik font and saved canvas coordinates as the bot image.",
+                    "fontSize": "Font size (px)",
+                    "deleteText": "Delete text",
+                    "untitledText": "Untitled text",
+                    "dragHint": "Drag an element to move it. Drag a corner to resize it, or enter exact pixel values."
+                },
+                "tabs": {
+                    "background": "Background",
+                    "text": "Text",
+                    "userimage": "Images",
+                    "settings": "Settings",
+                    "templates": "Templates"
+                },
+                "comps": {
+                    "background": {
+                        "list": {
+                            "background": {
+                                "title": "Image Background",
+                                "description": "Use an uploaded image as background."
+                            },
+                            "transparent": {
+                                "title": "Transparent Background",
+                                "description": "Use a transparent background."
+                            }
+                        },
+                        "transparent": {
+                            "height": "Height",
+                            "width": "Width"
+                        }
+                    },
+                    "texts": {
+                        "label": "Text Label",
+                        "color": "Text Color",
+                        "x": "X Position",
+                        "y": "Y Position",
+                        "width": "Text Width",
+                        "size": "Text Size",
+                        "wrap": "Text Wrap",
+                        "wrapDesc": "Wrap text if it exceeds width.",
+                        "add-text": "Add Text",
+                        "aligns": {
+                            "label": "Alignment",
+                            "left": {
+                                "title": "Left",
+                                "description": "Align text to the left."
+                            },
+                            "center": {
+                                "title": "Center",
+                                "description": "Center-align text."
+                            },
+                            "right": {
+                                "title": "Right",
+                                "description": "Align text to the right."
+                            }
+                        }
+                    },
+                    "images": {
+                        "user": {
+                            "title": "User Image",
+                            "description": "Display user's image.",
+                            "x": "X Position",
+                            "y": "Y Position",
+                            "width": "Width",
+                            "height": "Height",
+                            "radius": "Border Radius"
+                        },
+                        "guild": {
+                            "title": "Server Image",
+                            "description": "Display server's image."
+                        }
+                    },
+                    "settings": {
+                        "title": "Settings",
+                        "description": "Configure image delivery.",
+                        "sendingTypes": {
+                            "label": "Delivery Method",
+                            "title": "Method",
+                            "channel": "To Channel",
+                            "message": "With Welcomer Message",
+                            "before": "Before Welcomer Message"
+                        },
+                        "sendingChannel": "Image Channel"
+                    }
+                }
+            }
+        }
+    }
+}

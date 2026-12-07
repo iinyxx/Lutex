@@ -1,0 +1,178 @@
+[
+    {
+        "type": "ban",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "kick",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": false,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "role_create",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "role_update",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "role_delete",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "channel_delete",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "channel_create",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "channel_update",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "guild_name",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "guild_icon",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": false,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "prune",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": false,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "vanity",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": false,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "emoji_delete",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": false,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "emoji_create",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "emoji_update",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": false,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "invite_delete",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": false,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "mention_everyone",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "bot_add",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "dangerous_role",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "member_dangerous",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "message_pin",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    },
+    {
+        "type": "message_unpin",
+        "enabled": true,
+        "availablePunishments": ["roles", "admin_roles", "kick", "ban"],
+        "recover": true,
+        "minLimit": 1,
+        "maxLimit": 100
+    }
+]
