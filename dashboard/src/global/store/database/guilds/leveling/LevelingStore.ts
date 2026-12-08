@@ -1,6 +1,6 @@
 import { create } from "zustand";
 import UnitsToMilliseconds from "@/functions/javascript/numbers/UnitToMillieseconds";
-import axios, { AxiosError } from "axios";
+import type { AxiosError } from "axios";
 import API from "@/axios/api";
 import _ from "lodash";
 import { useTranslations } from "next-intl";

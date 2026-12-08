@@ -2,7 +2,7 @@
 
 import type { WelcomeText as TextElement } from "@lutex/contracts/welcomer-canvas";
 import { create } from "zustand";
-import axios, { AxiosError } from "axios";
+import type { AxiosError } from "axios";
 import API from "@axios/api";
 // import useSessionStore from "@/global/store/session/sessionStore";
 import _ from "lodash";

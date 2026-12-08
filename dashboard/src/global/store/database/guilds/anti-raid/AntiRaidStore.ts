@@ -1,6 +1,5 @@
 import API from "@/axios/api";
 import UnitsToMilliseconds from "@/functions/javascript/numbers/UnitToMillieseconds";
-import axios, { AxiosError } from "axios";
 import _ from "lodash";
 import { create } from "zustand";
 

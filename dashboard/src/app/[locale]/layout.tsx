@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Manrope, Noto_Sans_Arabic } from "next/font/google";
-// import localFont from "next/font/local";
 import "../globals.css";
 import { getMessages, getTranslations } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
@@ -24,30 +23,6 @@ const notoSansArabic = Noto_Sans_Arabic({
     variable: "--font-noto-sans-arabic",
     display: "swap",
 });
-
-// const geistSans = localFont({
-//   src: "../../fonts/GeistVF.woff",
-//   variable: "--font-geist-sans",
-//   weight: "100 900",
-// });
-
-// const geistMono = localFont({
-//   src: "../../fonts/GeistMonoVF.woff",
-//   variable: "--font-geist-mono",
-//   weight: "100 900",
-// });
-
-// const CairoLight = localFont({
-//   src: "../../fonts/cairo/static/Cairo-ExtraLight.ttf",
-//   variable: "--font-cairo-light",
-//   weight: "300",
-// });
-
-// const Tahwal = localFont({
-//   src: "../../fonts/Tajwal/Tajawal-Light.ttf",
-//   variable: "--font-tajwal-default",
-//   weight: "300"
-// })
 
 export async function generateMetadata(): Promise<Metadata> {
     const t = await getTranslations("metadata.main");

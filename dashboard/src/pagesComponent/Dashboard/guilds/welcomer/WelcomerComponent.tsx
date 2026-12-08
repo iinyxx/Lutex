@@ -1,7 +1,7 @@
 "use client";
 
 import useGuildWelcomer from "@/global/store/database/guilds/welcomer/welcomer.store";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import ErrorPreview from "@/components/utilities/errorPreview";
 import TabsSwitcher from "@/components/ui/tabSwitcher";
 import { useTranslations } from "next-intl";

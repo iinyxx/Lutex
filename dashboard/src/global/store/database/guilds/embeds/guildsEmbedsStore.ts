@@ -1,5 +1,3 @@
-import API from "@/axios/api";
-import axios, { AxiosError } from "axios";
 import { APIEmbed } from "discord-api-types/v10";
 import { create } from "zustand";
 

@@ -1,7 +1,6 @@
 import API from "@/axios/api";
 import UnitsToMilliseconds from "@/functions/javascript/numbers/UnitToMillieseconds";
 import useNotificationsStore from "@/global/store/ui/NotificationsStore";
-import axios, { AxiosError } from "axios";
 import _ from "lodash";
 import { useTranslations } from "next-intl";
 import { create } from "zustand";

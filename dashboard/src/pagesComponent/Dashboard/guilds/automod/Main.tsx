@@ -8,7 +8,7 @@ import AutomodLoadingUi from "./LoadingUi";
 import ErrorPreview from "@/components/utilities/errorPreview";
 import { useEffect } from "react";
 import { useQuery } from "@tanstack/react-query";
-import axios, { type AxiosError } from "axios";
+import type { AxiosError } from "axios";
 import {
     fetchGuildAutomod,
     guildAutomodQueryKey,

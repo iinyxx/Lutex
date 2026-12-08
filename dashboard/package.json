@@ -23,12 +23,10 @@
         ]
     },
     "dependencies": {
-        "@next/env": "16.4.6",
         "@lutex/config": "workspace:*",
         "@lutex/contracts": "workspace:*",
         "@radix-ui/react-direction": "^1.2.0",
         "@tanstack/react-query": "5.108.4",
-        "@tanstack/react-table": "^9.3.1",
         "@uiw/react-color": "^2.10.4",
         "aos": "^2.3.4",
         "axios": "^1.21.1",
@@ -61,11 +59,9 @@
         "discord-api-types": "^0.38.60",
         "eslint": "^10.16.0",
         "eslint-config-next": "16.4.6",
-        "javascript-obfuscator": "^5.11.0",
         "next-sitemap": "^4.2.3",
         "postcss": "^8.5.34",
         "tailwindcss": "^4.3.5",
-        "typescript": "^7.0.2",
-        "webpack": "^5.113.0"
+        "typescript": "^7.0.2"
     }
 }

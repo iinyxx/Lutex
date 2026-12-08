@@ -1,7 +1,7 @@
 "use client";
 
 import { create } from "zustand";
-import axios, { AxiosError } from "axios";
+import type { AxiosError } from "axios";
 import useNotificationsStore from "@store/ui/NotificationsStore";
 import { useTranslations } from "next-intl";
 import API from "@axios/api";

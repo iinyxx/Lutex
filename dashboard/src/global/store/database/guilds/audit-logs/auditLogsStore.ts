@@ -1,6 +1,5 @@
 import { create } from "zustand";
 import API from "@axios/api";
-import axios, { AxiosError } from "axios";
 import { useTranslations } from "next-intl";
 import useNotificationsStore from "@/global/store/ui/NotificationsStore";
 import _ from "lodash";

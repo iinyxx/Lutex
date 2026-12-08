@@ -1,7 +1,7 @@
 "use client";
 import { useGuildConfigQuery } from "@functions_api/queries/useGuildConfigQuery";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { ArrowLeft, Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";

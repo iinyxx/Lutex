@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button";
 import { useQuery } from "@tanstack/react-query";
 import useGuildStore from "@store/guild/guildStore";
 import API from "@axios/api";
-import axios, { type AxiosError } from "axios";
+import type { AxiosError } from "axios";
 
 export default function AutoRoleComponent() {
     const t = useTranslations("dashboard.auto-roles.toast");
