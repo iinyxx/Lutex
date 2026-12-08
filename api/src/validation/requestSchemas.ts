@@ -82,16 +82,6 @@ export const authCallbackQuerySchema = z.object({
     code: z.string().trim().min(1).max(2048),
 });
 
-export const userSettingsBodySchema = z
-    .object({
-        levelup: z.boolean().optional(),
-        private: z.boolean().optional(),
-        xp: z.boolean().optional(),
-    })
-    .refine((settings) => Object.values(settings).some((value) => value !== undefined), {
-        message: "At least one setting is required",
-    });
-
 const settingsDetailsSchema = z.object({
     prefix: z.string().max(3).optional(),
     language: z.string().max(2).optional(),

@@ -21,10 +21,6 @@ export const sessionUserSchema = z.object({
     email: z.string().email().nullable().optional(),
     verified: z.boolean().optional(),
     image_url: z.string().url().nullable(),
-    xp: z.number(),
-    rank: z.number(),
-    level: z.number(),
-    xpChange: z.number(),
 });
 
 export const currentUserResponseSchema = z.object({
