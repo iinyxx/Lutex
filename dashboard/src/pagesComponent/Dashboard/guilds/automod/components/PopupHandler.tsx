@@ -22,7 +22,6 @@ import ChannelsDropdown from "@/components/ui/dropdowns/discord/ChannelsDropdown
 import useAutoModStore, {
     type AutoModInterface,
 } from "@/global/store/database/guilds/automod/automod.store";
-import NSFWModeration from "./pages/NSFW";
 import SPAMModeration from "./pages/spam";
 import BadWordsModeration from "./pages/BadWords";
 import DuplicatedTextModeration from "./pages/DuplicatedText";
@@ -35,7 +34,6 @@ import MassMentionModeration from "./pages/Mention";
 import LongMessageModeration from "./pages/LongMessage";
 
 const ruleSettings: Record<keyof AutoModInterface, React.ComponentType> = {
-    nsfw: NSFWModeration,
     spam: SPAMModeration,
     badwords: BadWordsModeration,
     duplicated_text: DuplicatedTextModeration,

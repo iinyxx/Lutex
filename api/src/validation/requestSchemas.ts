@@ -333,9 +333,6 @@ const modConfigSchema = z.object({
 
 export const autoModBodySchema = z.object({
     automod: z.object({
-        nsfw: modConfigSchema.extend({ level: z.union([
-            z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5),
-        ]) }),
         spam: modConfigSchema.extend({
             autocooldown: z.boolean(),
             newcooldown: z.boolean(),

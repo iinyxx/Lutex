@@ -29,9 +29,6 @@ interface ModConfigs {
 }
 
 export interface AutoModInterface {
-    nsfw: ModConfigs & {
-        level: 1 | 2 | 3 | 4 | 5;
-    };
     spam: ModConfigs & {
         autocooldown: boolean;
         newcooldown: boolean;
@@ -92,10 +89,6 @@ const defaultModConfigs: ModConfigs = {
 };
 
 const defaultAutoModData: AutoModInterface = {
-    nsfw: {
-        ...defaultModConfigs,
-        level: 1,
-    },
     spam: {
         ...defaultModConfigs,
         autocooldown: false,
@@ -177,7 +170,6 @@ interface AutoModState {
     updateSpeed: (
         speed: "veryslow" | "slow" | "moderate" | "fast" | "veryfast",
     ) => void;
-    updateNsfwLevel: (level: 1 | 2 | 3 | 4 | 5) => void;
     updateBadwords: (word: string) => void;
     updateNoMessages: (
         modType: "duplicated_text" | "repeated_message",
@@ -434,18 +426,6 @@ const useAutoModStore = create<AutoModState>((set, get) => {
                 spam: {
                     ...state.automod.spam,
                     speed,
-                },
-            },
-        }));
-    };
-
-    const updateNsfwLevel = (level: 1 | 2 | 3 | 4 | 5) => {
-        set((state) => ({
-            automod: {
-                ...state.automod,
-                nsfw: {
-                    ...state.automod.nsfw,
-                    level,
                 },
             },
         }));
@@ -737,7 +717,6 @@ const useAutoModStore = create<AutoModState>((set, get) => {
         toggleAutoCooldown,
         toggleNewCooldown,
         updateSpeed,
-        updateNsfwLevel,
         updateBadwords,
         updateNoMessages,
         updateTime,

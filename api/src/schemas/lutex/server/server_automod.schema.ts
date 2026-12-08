@@ -20,9 +20,6 @@ interface ModConfigs {
 
 export interface AutoModInterface extends Document {
     guildId: string;
-    nsfw: ModConfigs & {
-        level: 1 | 2 | 3 | 4 | 5;
-    };
     spam: ModConfigs & {
         autocooldown: boolean;
         newcooldown: boolean;
@@ -67,24 +64,6 @@ export interface AutoModInterface extends Document {
 const AutoModModel = new Schema<AutoModInterface>(
     {
         guildId: { type: String, index: true, required: true },
-        nsfw: {
-            level: { type: Number, enum: [1, 2, 3, 4, 5], required: true },
-            enabled: { type: Boolean, required: true },
-            messageAction: {
-                delete: { type: Boolean, required: true },
-            },
-            userAction: {
-                warn: { type: Boolean, required: true },
-                punishment: { type: String, enum: ["ban", "kick", "timeout", "mute"], required: true },
-                time: { type: String, required: true },
-            },
-            targets: {
-                channel: { type: [String], required: true },
-                roles: { type: [String], required: true },
-                rolesState: { type: String, enum: ["enabled", "disabled"], required: true },
-                channelsState: { type: String, enum: ["enabled", "disabled"], required: true },
-            },
-        },
         spam: {
             autocooldown: { type: Boolean, required: true },
             newcooldown: { type: Boolean, required: true },

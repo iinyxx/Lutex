@@ -1819,10 +1819,6 @@
                 }
             },
             "mods": {
-                "nsfw": {
-                    "title": "NSFW Moderation",
-                    "description": "Monitor and manage NSFW content."
-                },
                 "spam": {
                     "title": "Spam Moderation",
                     "description": "Detect and block spam messages."
@@ -1865,34 +1861,6 @@
                 }
             },
             "pages": {
-                "nsfw": {
-                    "settings": {
-                        "level": "Protection Level",
-                        "level-holder": "Select Level",
-                        "levels": {
-                            "1": {
-                                "title": "Very Safe",
-                                "description": "No explicit content."
-                            },
-                            "2": {
-                                "title": "Safe",
-                                "description": "Minimal risk content."
-                            },
-                            "3": {
-                                "title": "Neutral",
-                                "description": "Neutral content requiring review."
-                            },
-                            "4": {
-                                "title": "Moderate",
-                                "description": "Content with some risk."
-                            },
-                            "5": {
-                                "title": "High Risk",
-                                "description": "Explicit/NSFW content."
-                            }
-                        }
-                    }
-                },
                 "spam": {
                     "auto-cooldown": {
                         "title": "Automatic Cooldown",
